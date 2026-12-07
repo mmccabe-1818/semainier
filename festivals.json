@@ -13,7 +13,7 @@
    ],
    "url": "https://www.biennale-cirque.com",
    "region": "marseille",
-   "note": "Contemporary circus across the region; next 4 Jan–28 Feb 2027"
+   "note": "2026-12-07: 2027 edition confirmed 21 Jan–21 Feb (biennale-cirque.com); \"4 Jan\" is a stale date in a tourist-office URL. Contemporary circus across the region; next 4 Jan–28 Feb 2027"
   },
   {
    "name": "Lecture par Nature",
@@ -1109,6 +1109,17 @@
    "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/",
    "region": "marseille",
    "note": "Added 2026-11-23: Nouvel An XXL (Cabaret Aléatoire x Omerta) and La Boum du 31 (Makeda) ran in 2025; 2026 editions not yet announced on 23 Nov — search again mid-December (madeinmarseille and marseille-tourisme round-ups appear ~20 Dec)."
+  },
+  {
+   "name": "Tournée départementale des Chants de Noël",
+   "from": "12-01",
+   "to": "12-22",
+   "cats": [
+    "music",
+    "festival"
+   ],
+   "url": "https://www.frequence-sud.fr/art-31284-24eme_edition_des_chants_de_noe",
+   "region": "marseille"
   }
  ]
 }

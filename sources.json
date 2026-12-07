@@ -314,12 +314,12 @@
   },
   {
    "name": "Le Gyptis",
-   "url": "https://cinemalegyptis.org/seances-et-evenements/?type=evenement",
+   "url": "https://cinemalegyptis.org/seances-et-evenements/",
    "type": "venue",
    "cats": [
     "cinema"
    ],
-   "note": "2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
+   "note": "2026-12-07: ?type=evenement URL refused; the URL without the parameter works. | 2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
   },
   {
    "name": "Alhambra Cinémarseille",
@@ -337,7 +337,7 @@
    "cats": [
     "cinema"
    ],
-   "note": "2026-11-16: Refused this week (provenance); not re-read. | 2026-11-09: fidmarseille.org/en/calendar is fetchable (CinéFID screenings, Collection Lambert series in Avignon)."
+   "note": "2026-12-07: CinéFID events at fidmarseille.org/agenda/<slug> (also /calendrier). | 2026-11-16: Refused this week (provenance); not re-read. | 2026-11-09: fidmarseille.org/en/calendar is fetchable (CinéFID screenings, Collection Lambert series in Avignon)."
   },
   {
    "name": "Bibliothèque de l'Alcazar – agenda",
@@ -1205,6 +1205,65 @@
    ],
    "region": "afield",
    "note": "Added 2026-11-23: full dated Noël à Aix programme; fetches cleanly."
+  },
+  {
+   "name": "Cabaret Aléatoire (Shotgun venue page)",
+   "url": "https://shotgun.live/en/venues/cabaretaleatoire",
+   "type": "venue",
+   "cats": [
+    "music"
+   ],
+   "note": "2026-12-07: added; club nights incl. NYE with own event pages."
+  },
+  {
+   "name": "Archives municipales de Marseille – expositions (myprovence)",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille",
+   "type": "aggregator",
+   "cats": [
+    "exhibition"
+   ],
+   "note": "2026-12-07: added for Archives municipales shows (Alter Ego, to 30 Apr 2027); own site not checked."
+  },
+  {
+   "name": "Théâtre Comœdia Aubagne – saison 26-27 (PDF)",
+   "url": "https://www.aubagne.fr/app/uploads/2026/08/Programme-du-theatre-Comoedia-2026-2027.pdf",
+   "type": "venue",
+   "cats": [
+    "theatre",
+    "family"
+   ],
+   "region": "afield",
+   "note": "2026-12-07: added."
+  },
+  {
+   "name": "Hôtel des Arts TPM (Toulon)",
+   "url": "https://metropoletpm.fr/lhotel-des-arts-tpm",
+   "type": "venue",
+   "cats": [
+    "exhibition"
+   ],
+   "region": "afield",
+   "note": "2026-12-07: added (Hans Silvester 11 Dec–27 Mar)."
+  },
+  {
+   "name": "Caumont – conférences",
+   "url": "https://www.caumont-centredart.com/en/conferences",
+   "type": "venue",
+   "cats": [
+    "talk"
+   ],
+   "region": "afield",
+   "note": "2026-12-07: added."
+  },
+  {
+   "name": "Aix metro concerts (Songkick)",
+   "url": "https://www.songkick.com/metro-areas/28837-france-aix-en-provence/2027",
+   "type": "aggregator",
+   "cats": [
+    "music"
+   ],
+   "region": "afield",
+   "note": "2026-12-07: used instead of the venue calendars, which were refused."
   }
  ]
 }
