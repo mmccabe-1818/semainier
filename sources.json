@@ -226,7 +226,7 @@
     "opera",
     "classical"
    ],
-   "note": "2026-11-23: Nothing 14 Dec–10 Jan except La Périchole (27 Dec–5 Jan); Concerts du Nouvel An 10 Jan 2027. | 2026-11-16: ?page=0 to 12 Dec, ?page=1 from 13 Dec; La Périchole opens 27 Dec 14:30. | 2026-11-09: Listing is paginated from ?page=0; ?page=1 covers 12 Dec to end of January."
+   "note": "2026-12-14: ?page=0 covers 12 Dec–30 Jan; ?page=1 starts 30 Jan. | 2026-11-23: Nothing 14 Dec–10 Jan except La Périchole (27 Dec–5 Jan); Concerts du Nouvel An 10 Jan 2027. | 2026-11-16: ?page=0 to 12 Dec, ?page=1 from 13 Dec; La Périchole opens 27 Dec 14:30. | 2026-11-09: Listing is paginated from ?page=0; ?page=1 covers 12 Dec to end of January."
   },
   {
    "name": "GMEM",
@@ -319,7 +319,7 @@
    "cats": [
     "cinema"
    ],
-   "note": "2026-12-07: ?type=evenement URL refused; the URL without the parameter works. | 2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
+   "note": "2026-12-14: Fetch blocked both with and without ?type=evenement; nothing after 12 Dec. | 2026-12-07: ?type=evenement URL refused; the URL without the parameter works. | 2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
   },
   {
    "name": "Alhambra Cinémarseille",
@@ -328,7 +328,7 @@
    "cats": [
     "cinema"
    ],
-   "note": "2026-11-23: No Nov–Dec 2026 PDF surfaced by search. | 2026-11-16: alhambracine.com/evenement/ fetches after allowed_domains search but shows no dated event after 4 Nov; programme is a PDF (11 Nov–15 Dec). | 2026-11-09: Not reached again (provenance refusals, search budget)."
+   "note": "2026-12-14: /evenement/ pages fetch; the events page links the current PDF programme (16 Dec–2 Feb). | 2026-11-23: No Nov–Dec 2026 PDF surfaced by search. | 2026-11-16: alhambracine.com/evenement/ fetches after allowed_domains search but shows no dated event after 4 Nov; programme is a PDF (11 Nov–15 Dec). | 2026-11-09: Not reached again (provenance refusals, search budget)."
   },
   {
    "name": "FIDMarseille – agenda",
@@ -905,7 +905,7 @@
    "cats": [
     "music"
    ],
-   "note": "Added 2026-11-09: own programme beyond the Espace Julien agenda; JS-rendered, use tourist-office / myprovence event pages."
+   "note": "2026-12-14: Le Makeda's Shotgun venue page lists all its dates; check the year (past-year events reuse URLs). | Added 2026-11-09: own programme beyond the Espace Julien agenda; JS-rendered, use tourist-office / myprovence event pages."
   },
   {
    "name": "La Meson",
@@ -1264,6 +1264,15 @@
    ],
    "region": "afield",
    "note": "2026-12-07: used instead of the venue calendars, which were refused."
+  },
+  {
+   "name": "La Place des Canailles / Makeda / Cabaret (Shotgun)",
+   "url": "https://shotgun.live/en/venues/le-makeda",
+   "type": "venue",
+   "cats": [
+    "music"
+   ],
+   "note": "2026-12-14: added; club line-ups appear only on Shotgun/RA/dice."
   }
  ]
 }

@@ -1,61 +1,6 @@
 {
  "events": [
   {
-   "title": "Populaire ? Les trésors des collections du Mucem",
-   "venue": "Mucem",
-   "category": "exhibition",
-   "start": "2023-12-13",
-   "end": "2026-12-31",
-   "url": "https://mucem.org/en/expositions/popular/",
-   "confidence": "medium",
-   "note": "Semi-permanent hang of the museum's popular-art collections; listings give 31 Dec 2026 or 2030 as end.",
-   "region": "marseille"
-  },
-  {
-   "title": "30 ans de collection – La collection et ses invités",
-   "venue": "[mac] Musée d'art contemporain",
-   "category": "exhibition",
-   "start": "2024-10-26",
-   "end": "2026-12-31",
-   "url": "https://musees.marseille.fr/30-ans-de-collection-la-collection-et-ses-invites-collection-permanente",
-   "confidence": "medium",
-   "note": "Hang of the [mac] permanent collection for its 30th anniversary, listed by the Marseille museums as a permanent exhibition with no end date.",
-   "region": "marseille"
-  },
-  {
-   "title": "Les statues de l'escalier de la Gare Saint-Charles",
-   "venue": "Musée d'Histoire de Marseille",
-   "category": "exhibition",
-   "start": "2025-07-02",
-   "end": "2027-01-03",
-   "url": "https://musees.marseille.fr/les-statues-de-lescalier-de-la-gare-saint-charles",
-   "confidence": "high",
-   "note": "Free presentation on the statues of the monumental staircase of Gare Saint-Charles, 2 Jul 2025 to 3 Jan 2027.",
-   "region": "marseille"
-  },
-  {
-   "title": "Marseille vue par les Detaille – 164 ans de photos",
-   "venue": "Musée d'Histoire de Marseille",
-   "category": "exhibition",
-   "start": "2025-10-31",
-   "end": "2027-06-20",
-   "url": "https://musees.marseille.fr/marseille-vue-par-les-detaille-164-ans-de-photos",
-   "confidence": "high",
-   "note": "Three generations of the Detaille photography studio, 1860s to today, from a newly acquired archive; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Méditerranées – Inventions et représentations",
-   "venue": "Mucem",
-   "category": "exhibition",
-   "start": "2025-12-04",
-   "end": "2030-01-04",
-   "url": "https://mucem.org/en/expositions/mediterranean/",
-   "confidence": "medium",
-   "note": "Semi-permanent exhibition (episode 1) on Mediterranean imaginaries from antiquity to today.",
-   "region": "marseille"
-  },
-  {
    "title": "Angela Detanico et Rafael Lain : Champ étoilé",
    "venue": "Frac Sud",
    "category": "exhibition",
@@ -78,17 +23,6 @@
    "region": "marseille"
   },
   {
-   "title": "Amphibie par-ci, par-là",
-   "venue": "Cabane Georgina",
-   "category": "exhibition",
-   "start": "2026-03-28",
-   "end": "2027-03-28",
-   "url": "https://www.myprovence.fr/agenda/exposition/marseille/amphibie-par-ci-par-la",
-   "confidence": "medium",
-   "note": "14th chapter of the 'Saga de la Cabane Georgina' (2 chemin du Mauvais Pas, 8e): about 50 artists including Gilles Barbier, Gérard Fromanger, Julia Gat and Matthias Olmeta, around the Marseille tarot; free, some periods open access and others by appointment (hours on the venue's social media).",
-   "region": "marseille"
-  },
-  {
    "title": "Sea, Pop & Sun",
    "venue": "Villa Carmignac",
    "town": "Porquerolles",
@@ -101,133 +35,6 @@
    "region": "afield"
   },
   {
-   "title": "100 Years of Cahiers d'Art and LUMA Arles",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-03-31",
-   "url": "https://luma.org/en/arles/whats-on/100-years-of-cahiers-d-art",
-   "confidence": "high",
-   "note": "Exhibition marking the centenary of the Cahiers d'Art review and publishing house founded by Christian Zervos in 1926.",
-   "region": "afield"
-  },
-  {
-   "title": "Camille Henrot — In the Veins",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-04-04",
-   "url": "https://luma.org/en/arles/whats-on/in-the-veins-camille-henrot",
-   "confidence": "high",
-   "note": "Shown in The Tower, Glassroom, level -2; run extended to 4 April 2027.",
-   "region": "afield"
-  },
-  {
-   "title": "Gerhard Richter — Overpainted Photographs",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-01-10",
-   "url": "https://luma.org/en/arles/whats-on/overpainted-photographs-gerhard-richter",
-   "confidence": "high",
-   "note": "Gerhard Richter's small-format photographs overpainted with oil paint, shown at LUMA until 10 January.",
-   "region": "afield"
-  },
-  {
-   "title": "Hans Ulrich Obrist Archives, Chapter 6: Zaha Hadid",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-03-31",
-   "url": "https://luma.org/en/arles/whats-on/archives-zaha-hadid",
-   "confidence": "high",
-   "note": "Sixth chapter of the Hans Ulrich Obrist archive series, devoted to the architect Zaha Hadid.",
-   "region": "afield"
-  },
-  {
-   "title": "Julianknxx — In Search of… Incredible",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-04-04",
-   "url": "https://luma.org/en/arles/whats-on/in-search-of-incredible-julianknxx",
-   "confidence": "medium",
-   "note": "The Tower, Underground level -3; practical info gives 4 April 2027 (artist bio still says January 2027).",
-   "region": "afield"
-  },
-  {
-   "title": "Verena Paravel — Delta",
-   "venue": "LUMA Arles, Parc des Ateliers",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-05-01",
-   "end": "2027-04-04",
-   "url": "https://luma.org/en/arles/whats-on/delta-verena-paravel",
-   "confidence": "high",
-   "note": "Shown in The Tower, East Gallery, level 0; LUMA now lists it to 4 April 2027.",
-   "region": "afield"
-  },
-  {
-   "title": "Napoléon, l'épopée immersive",
-   "venue": "Les Docks Village",
-   "category": "exhibition",
-   "start": "2026-05-06",
-   "end": "2026-12-31",
-   "url": "https://www.napoleonvr.com/city/marseille",
-   "note": "360° virtual-reality experience on the life of Napoleon Bonaparte; 19 €, ages 8 and up, closing 31 Dec.",
-   "confidence": "medium",
-   "region": "marseille"
-  },
-  {
-   "title": "Art nouveau – Art déco. Marseille au cœur des styles",
-   "venue": "Château Borély",
-   "category": "exhibition",
-   "start": "2026-05-08",
-   "end": "2027-04-25",
-   "url": "https://musees.marseille.fr/art-nouveau-art-deco-marseille-au-coeur-des-styles",
-   "confidence": "high",
-   "note": "About 180 works from 1889 to 1937 on Marseille's Art Nouveau and Art Déco decorative and industrial heritage; 6 €.",
-   "region": "marseille"
-  },
-  {
-   "title": "Par une langue échappée – nouveau parcours des collections",
-   "venue": "Musée Cantini",
-   "category": "exhibition",
-   "start": "2026-05-08",
-   "end": "2027-04-25",
-   "url": "https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-des-collections-modernes-et-contemporaines",
-   "confidence": "high",
-   "note": "New hang of the modern and contemporary collections read from Marseille, its port and its diasporas (Lam, Matta, Baya, Cherkaoui, Choucair, Tàpies, Attia); free.",
-   "region": "marseille"
-  },
-  {
-   "title": "AFRICA – Louisa Babari",
-   "venue": "[mac] Musée d'art contemporain",
-   "category": "exhibition",
-   "start": "2026-05-15",
-   "end": "2027-01-03",
-   "url": "https://musees.marseille.fr/africa-louisa-babari",
-   "confidence": "high",
-   "note": "New works combining photography, visual art and sound, linking Antiquity, North Africa and Berber and Numidian cultures; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Dormir comme le soleil – Adrien Vescovi",
-   "venue": "Centre de la Vieille Charité",
-   "category": "exhibition",
-   "start": "2026-05-16",
-   "end": "2027-01-10",
-   "url": "https://musees.marseille.fr/adrien-vescovi",
-   "confidence": "high",
-   "note": "Site-specific textile installation in the chapel and galleries made from old sheets and natural dyes; free.",
-   "region": "marseille"
-  },
-  {
    "title": "Mossi Traoré, la mode aussi",
    "venue": "Mucem",
    "category": "exhibition",
@@ -236,28 +43,6 @@
    "url": "https://mucem.org/en/expositions/mossi/",
    "confidence": "high",
    "note": "105 pieces by the couturier Mossi Traoré, with a reconstruction of his studio; last weeks before closing 16 Nov.",
-   "region": "marseille"
-  },
-  {
-   "title": "Carte blanche à Ernest Pignon-Ernest – Les Arbrorigènes",
-   "venue": "Musée Ziem, Martigues",
-   "category": "exhibition",
-   "start": "2026-05-23",
-   "end": "2026-12-31",
-   "url": "https://www.myprovence.fr/agenda/exposition/martigues/exposition-carte-blanche-ernest-pignon-ernest-laisser-des-traces",
-   "note": "Carte blanche to Ernest Pignon-Ernest marking sixty years of his work in public space, extended to 31 December 2026 (myprovence and frequence-sud agree).",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Rendez-vous manqués ?",
-   "venue": "MAAOA, Centre de la Vieille Charité",
-   "category": "exhibition",
-   "start": "2026-05-28",
-   "end": "2026-12-31",
-   "url": "https://musees.marseille.fr/rendez-vous-manques",
-   "note": "The absence of collection objects lent to other institutions is the exhibition's subject, with a digital trail on the collections, restitution and memory.",
-   "confidence": "high",
    "region": "marseille"
   },
   {
@@ -284,29 +69,6 @@
    "region": "marseille"
   },
   {
-   "title": "Sempé – Rêver le monde",
-   "venue": "Château de la Buzine",
-   "category": "exhibition",
-   "start": "2026-06-26",
-   "end": "2027-03-30",
-   "url": "https://labuzine.marseille.fr/expositions-temporaires/sempe-rever-le-monde",
-   "confidence": "high",
-   "note": "Exhibition on the cartoonist Jean-Jacques Sempé at the Château de la Buzine, 26 Jun 2026 to 30 Mar 2027, €5.",
-   "region": "marseille"
-  },
-  {
-   "title": "Les Choses Divines – Inventaire fantaisiste (Macha Makeïeff)",
-   "venue": "Palais des Papes",
-   "town": "Avignon",
-   "category": "exhibition",
-   "start": "2026-06-27",
-   "end": "2027-01-03",
-   "url": "https://avignon-tourisme.com/en/offres/les-choses-divines-fantasy-inventory-an-exhibition-by-macha-makeieff-avignon-en-6259774",
-   "confidence": "medium",
-   "note": "Theatrical walk-through by Macha Makeïeff with reconstructed stage sets and works from southern collections.",
-   "region": "afield"
-  },
-  {
    "title": "Suivez le fil ! Design & textile",
    "venue": "Hôtel des Arts",
    "town": "Toulon",
@@ -316,17 +78,6 @@
    "url": "https://www.centrepompidou.fr/fr/programme/agenda/evenement/iYnG8IC",
    "confidence": "high",
    "note": "About 100 works by some 40 designers from the Centre Pompidou's design collection; closes Saturday 31 October.",
-   "region": "afield"
-  },
-  {
-   "title": "Alain Clément : exposition d'une donation",
-   "venue": "Carré d'Art",
-   "category": "exhibition",
-   "start": "2026-07-03",
-   "end": "2027-05-31",
-   "url": "https://www.carreartmusee.com/fr/expositions/alain-clement-236",
-   "note": "Collection display of works by Alain Clément given to the museum, on view in the collection galleries.",
-   "confidence": "high",
    "region": "afield"
   },
   {
@@ -351,65 +102,6 @@
    "url": "https://luma.org/en/arles/whats-on/CORRESPONDENCES",
    "confidence": "high",
    "note": "Immersive walk through sound, film, poetry and archives by Soundwalk Collective and Patti Smith, with two new works made in the Camargue; last two weeks.",
-   "region": "afield"
-  },
-  {
-   "title": "Paul McCartney photographe, 1963-64 : Eyes of the Storm",
-   "venue": "Musée Granet",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-07-04",
-   "end": "2027-01-03",
-   "url": "https://www.museegranet-aixenprovence.fr/expositions/paul-mccartney-photographe-1963-64-eyes-of-the-storm/",
-   "confidence": "high",
-   "note": "Over 250 photographs taken by McCartney during the Beatles' 1963–64 tour, in its first French showing.",
-   "region": "afield"
-  },
-  {
-   "title": "Saodat Ismailova — Amanat, The Sacred Forest",
-   "venue": "LUMA Arles, Les Forges",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-07-04",
-   "end": "2027-01-10",
-   "url": "https://luma.org/en/arles/whats-on/amanat",
-   "confidence": "high",
-   "note": "Film installation by the Uzbek artist Saodat Ismailova, shown in Les Forges.",
-   "region": "afield"
-  },
-  {
-   "title": "Stan Douglas — Bodies Never Lie",
-   "venue": "LUMA Arles, La Mécanique Générale",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-07-04",
-   "end": "2027-01-10",
-   "url": "https://luma.org/en/arles/whats-on/bodies-never-lie",
-   "confidence": "high",
-   "note": "Video installation and photography by the Canadian artist Stan Douglas.",
-   "region": "afield"
-  },
-  {
-   "title": "Rashid Johnson",
-   "venue": "Château La Coste, Auditorium Oscar Niemeyer",
-   "town": "Le Puy-Sainte-Réparade",
-   "category": "exhibition",
-   "start": "2026-07-05",
-   "end": "2027-01-17",
-   "url": "https://chateau-la-coste.com/fr/actualites/expo-rashid-johnson-sheree-hovsepian.html",
-   "confidence": "high",
-   "note": "Paintings, new sculptures including bronzes made for the estate, and a film filling the Auditorium Oscar Niemeyer.",
-   "region": "afield"
-  },
-  {
-   "title": "Sean Scully — Stack",
-   "venue": "Château La Coste",
-   "category": "exhibition",
-   "start": "2026-08-23",
-   "end": "2027-01-31",
-   "url": "https://chateau-la-coste.com/fr/actualites/expo-stack-scully.html",
-   "note": "First showing of Scully's recent Stack series in the Galerie des Anciens Chais, alongside the painting Cactus and recent prints.",
-   "confidence": "high",
    "region": "afield"
   },
   {
@@ -443,17 +135,6 @@
    "url": "https://p-a-c.fr/les-membres/digitale-zone/evenements/julien-creuzet",
    "confidence": "high",
    "note": "Video 'It's you' (2020) and a paravent installation, visible from the street.",
-   "region": "marseille"
-  },
-  {
-   "title": "La Saison du dessin 2026",
-   "venue": "Château de Servières and partner venues",
-   "category": "festival",
-   "start": "2026-08-28",
-   "end": "2026-12-31",
-   "url": "https://p-a-c.fr/les-membres/chateau-de-servieres/festivals/la-saison-du-dessin-2026",
-   "note": "Autumn season devoted to contemporary drawing coordinated by the Château de Servières, running from the Paréidolie fair (28 August) to 31 December with exhibitions in Marseille and the region, including DÉJÀ – À l'heure du dessin, 13e temps (to 12 December).",
-   "confidence": "medium",
    "region": "marseille"
   },
   {
@@ -512,17 +193,6 @@
    "region": "marseille"
   },
   {
-   "title": "L'Art de grandir – Visages d'enfants",
-   "venue": "Préau des Accoules – Musée des enfants",
-   "category": "family",
-   "start": "2026-09-01",
-   "end": "2026-12-31",
-   "url": "https://musees.marseille.fr/lart-de-grandir-visages-denfants-dans-les-collections-des-musees-de-marseille",
-   "confidence": "high",
-   "note": "Depictions of children from Antiquity to today drawn from the city's museum collections, shown at the children's museum; visits are by reservation only (Tue–Sat 10:00 and 14:00), free.",
-   "region": "marseille"
-  },
-  {
    "title": "Opposons, résistons !",
    "venue": "Centre d'art Fernand Léger",
    "town": "Port-de-Bouc",
@@ -532,62 +202,6 @@
    "url": "https://www.frequence-sud.fr/art-109009-la_biennale_des_imaginaires_numeriques_revient_en_grand_cet_automne_bouches_du_rhone",
    "confidence": "medium",
    "note": "Port-de-Bouc exhibition associated with the Chroniques biennale's 'Résistances' theme.",
-   "region": "afield"
-  },
-  {
-   "title": "Mister Freeze",
-   "venue": "L'Aérosol – La Tulipe (15e)",
-   "category": "exhibition",
-   "start": "2026-09-12",
-   "end": "2026-12-20",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/mister-freeze-marseille-15eme-fr-6659647/",
-   "confidence": "medium",
-   "note": "First Marseille edition of the Mister Freeze graffiti and street-art festival, made with local artists Nyota and Braga: murals and installations on more than 1,500 m² of walls in the former La Tulipe soap factory (5 bd Romieu, 15e); Sat 11am–10pm and Sun 11am–8pm, €5.",
-   "region": "marseille"
-  },
-  {
-   "title": "NOUS, Sorcière & Sauvage",
-   "venue": "Archives et Bibliothèque départementales Gaston Defferre",
-   "category": "exhibition",
-   "start": "2026-09-16",
-   "end": "2027-03-13",
-   "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
-   "confidence": "high",
-   "note": "130 works by ten artists (Charles Fréger, Julien Salaud, Edi Dubien, Katia Bourdarel, Anaïs Tondeur…) on the witch and the wild man, curated by Céline du Chéné; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Marie de Villepin — Chimera",
-   "venue": "Château La Coste, Pavillon Renzo Piano",
-   "category": "exhibition",
-   "start": "2026-09-19",
-   "end": "2027-01-22",
-   "url": "https://chateau-la-coste.com/fr/actualites/expo-marie-de-villepin.html",
-   "note": "Exhibition of works by Marie de Villepin in the Pavillon Renzo Piano, 19 September 2026 to 22 January 2027.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Voix Publiques – Louisa Babari",
-   "venue": "[mac], Vieille Charité, Cantini, CIPM",
-   "category": "exhibition",
-   "start": "2026-09-19",
-   "end": "2027-01-03",
-   "url": "https://musees.marseille.fr/voix-publiques-louisa-babari",
-   "confidence": "high",
-   "note": "Outdoor sound installation of poetry by African and diaspora artists across four sites; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Dans les collections : Richard Tuttle, La délicatesse du monde / Richard Long, Au-delà du paysage",
-   "venue": "Collection Lambert",
-   "town": "Avignon",
-   "category": "exhibition",
-   "start": "2026-09-23",
-   "end": "2027-01-03",
-   "url": "https://collectionlambert.com/exposition/recollection/",
-   "confidence": "medium",
-   "note": "Two collection displays devoted to Richard Tuttle and Richard Long, recalling Yvon Lambert's early support for American and British artists; the museum's page gives only the 23 September opening, the Vaucluse tourism listing gives 3 January 2027 as the end.",
    "region": "afield"
   },
   {
@@ -602,17 +216,6 @@
    "region": "marseille"
   },
   {
-   "title": "Au cœur de la Provence – Collection FRAOP",
-   "venue": "Musée Regards de Provence",
-   "category": "exhibition",
-   "start": "2026-09-26",
-   "end": "2027-03-28",
-   "url": "https://www.museeregardsdeprovence.com/exposition/au-coeur-de-la-provence",
-   "confidence": "high",
-   "note": "About sixty paintings (1840–1950) of Provençal landscape, ports and daily life.",
-   "region": "marseille"
-  },
-  {
    "title": "Le mauvais œil 88 : Kikifruit",
    "venue": "Le Dernier Cri, Friche la Belle de Mai",
    "category": "exhibition",
@@ -622,63 +225,6 @@
    "confidence": "high",
    "note": "Drawings mixing sci-fi and office life, clown work and a Tarot de Marseille; free.",
    "region": "marseille"
-  },
-  {
-   "title": "Écho et Zéphyr",
-   "venue": "Collection Lambert",
-   "category": "exhibition",
-   "start": "2026-09-26",
-   "end": "2027-01-03",
-   "url": "https://collectionlambert.com/exposition/festival-cest-pas-du-luxe/",
-   "note": "Exhibition presented as part of the festival C'est pas du Luxe !, on view until 3 January 2027.",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Défi Dino Dessins",
-   "venue": "Muséum d'histoire naturelle",
-   "category": "family",
-   "start": "2026-09-29",
-   "end": "2027-04-11",
-   "url": "https://musees.marseille.fr/defi-dino-dessins",
-   "confidence": "high",
-   "note": "Free young-audience exhibition at the Muséum, shown alongside Dinosaures de Provence, 29 Sep 2026 to 11 Apr 2027.",
-   "region": "marseille"
-  },
-  {
-   "title": "Regards Croisés – collection photographique",
-   "venue": "Musée Regards de Provence",
-   "category": "exhibition",
-   "start": "2026-10-01",
-   "end": "2027-04-07",
-   "url": "https://www.museeregardsdeprovence.com/exposition/regards-croises",
-   "confidence": "high",
-   "note": "29 photographers from the collection on Marseille, the Mediterranean, landscape and the body.",
-   "region": "marseille"
-  },
-  {
-   "title": "(Dé)jouer les mondes",
-   "venue": "Grenier à sel",
-   "town": "Avignon",
-   "category": "exhibition",
-   "start": "2026-10-03",
-   "end": "2027-01-17",
-   "url": "https://www.frequence-sud.fr/art-109009-la_biennale_des_imaginaires_numeriques_revient_en_grand_cet_automne_bouches_du_rhone",
-   "confidence": "medium",
-   "note": "Avignon exhibition of the Chroniques biennale at the Grenier à sel digital-arts centre.",
-   "region": "afield"
-  },
-  {
-   "title": "Éclats d'âmes",
-   "venue": "Bonisson Art Center",
-   "town": "Rognes",
-   "category": "exhibition",
-   "start": "2026-10-03",
-   "end": "2027-01-31",
-   "url": "https://p-a-c.fr/les-membres/bonisson-art-center/evenements/eclats-d-ames",
-   "confidence": "medium",
-   "note": "Exhibition at the Bonisson Art Center, 3 Oct 2026–31 Jan 2027 (PAC network listing).",
-   "region": "afield"
   },
   {
    "title": "Je passe des frontières – Alain Andrade",
@@ -738,17 +284,6 @@
    "region": "afield"
   },
   {
-   "title": "Dinosaures de Provence",
-   "venue": "Muséum d'histoire naturelle",
-   "category": "family",
-   "start": "2026-10-10",
-   "end": "2027-06-20",
-   "url": "https://musees.marseille.fr/dinosaures-de-provence",
-   "confidence": "high",
-   "note": "Family exhibition on the dinosaurs that lived in Provence 73 million years ago, at the Palais Longchamp (6 € / 3 €, free first Sunday of the month).",
-   "region": "marseille"
-  },
-  {
    "title": "El color del polvo – Marion Ellena",
    "venue": "sissi club",
    "category": "exhibition",
@@ -769,18 +304,6 @@
    "confidence": "high",
    "note": "Young-audience festival of puppetry and object arts created in 2014 by Théâtre Massalia and La Criée, in several towns of the Bouches-du-Rhône.",
    "region": "marseille"
-  },
-  {
-   "title": "Julio González — Dessiner dans l'espace",
-   "venue": "Château La Coste, Galerie Bastide",
-   "town": "Le Puy-Sainte-Réparade",
-   "category": "exhibition",
-   "start": "2026-10-10",
-   "end": "2027-01-31",
-   "url": "https://chateau-la-coste.com/fr/actualites/expo-julion-gonzalez.html",
-   "confidence": "high",
-   "note": "Julio González sculpture and drawing show in the Galerie Bastide; the estate's exhibitions page gives 10 Oct 2026 – 31 Jan 2027.",
-   "region": "afield"
   },
   {
    "title": "Lignes en tension",
@@ -818,17 +341,6 @@
    "region": "marseille"
   },
   {
-   "title": "Mina H. contre Dracula",
-   "venue": "American Gallery, Malmousque",
-   "category": "exhibition",
-   "start": "2026-10-11",
-   "end": "2027-04-11",
-   "url": "https://p-a-c.fr/les-membres/american-gallery/evenements/mina-h-contre-dracula",
-   "confidence": "high",
-   "note": "Deprez / Pazzottu, 2026.",
-   "region": "marseille"
-  },
-  {
    "title": "Behind The Burning Sun – Eugénie Baccot",
    "venue": "Maupetit, côté Galerie",
    "category": "exhibition",
@@ -851,18 +363,6 @@
    "region": "marseille"
   },
   {
-   "title": "Festival d'Hyères, 41e édition — expositions",
-   "venue": "Villa Noailles",
-   "town": "Hyères",
-   "category": "festival",
-   "start": "2026-10-15",
-   "end": "2027-02-28",
-   "url": "https://villanoailles.com/en/festivals/41e-festival-international-de-mode-de-photographie-et-d-accessoires-hyeres",
-   "confidence": "high",
-   "note": "Exhibitions of the fashion, photography and accessories festival (juries led by Chemena Kamali, Camille Vivier, Cecilie Bahnsen) including Sébastien Meunier 'Re·Authored' and Noémie Ninot '22 Loggerstraat, Zaandam', open to 28 February.",
-   "region": "afield"
-  },
-  {
    "title": "Fêlures – Quentin Destieu",
    "venue": "Medusa (art-cade)",
    "category": "exhibition",
@@ -883,29 +383,6 @@
    "confidence": "high",
    "note": "Drawing by the ten young artists of the DÉJA 2026 programme; part of La Saison du dessin.",
    "region": "marseille"
-  },
-  {
-   "title": "Le voyage du Cachemire",
-   "venue": "Musée de la Mode et du Costume Fragonard",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-10-17",
-   "end": "2027-01-03",
-   "url": "https://www.myprovence.fr/ca-s-agite-dans-le-local/a-moi-la-culture/top/arles/arles-cet-automne-3-expos-glisser-dans-votre-agenda",
-   "confidence": "medium",
-   "note": "Traces the boteh (paisley) motif from northern India to Provençal costume, with newly acquired and previously unseen pieces.",
-   "region": "afield"
-  },
-  {
-   "title": "Where Landscape Become Colour — Mit Jai Inn, Parvit Pichienrangsan, Apichaya Wannakit",
-   "venue": "Château La Coste, Galerie Richard Rogers",
-   "category": "exhibition",
-   "start": "2026-10-17",
-   "end": "2027-01-17",
-   "url": "https://chateau-la-coste.com/en/art-architecture/exhibitions.html",
-   "note": "Group show of three Thai painters in the Galerie Richard Rogers; the estate's exhibitions page gives the run as 17 Oct 2026 – 17 Jan 2027 (end dates were swapped with González).",
-   "confidence": "high",
-   "region": "afield"
   },
   {
    "title": "Festival Voix des Suds 2026",
@@ -942,18 +419,6 @@
    "region": "afield"
   },
   {
-   "title": "39e Festival Les Instants Vidéo",
-   "venue": "Friche la Belle de Mai + Vidéodrome 2 and others",
-   "category": "festival",
-   "start": "2026-10-22",
-   "end": "2027-01-17",
-   "time": "14:00",
-   "url": "https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/",
-   "confidence": "medium",
-   "note": "Video-art and digital-poetry festival; the festival days ran 22–25 Oct, and its exhibition 'Ce que nous voyons nous regarde' remains open at the Friche in the afternoons, 14:00–19:00.",
-   "region": "marseille"
-  },
-  {
    "title": "Cartographie sensible et mémoires recomposées",
    "venue": "Friche la Belle de Mai – Le Panorama",
    "category": "exhibition",
@@ -962,28 +427,6 @@
    "url": "https://www.lafriche.org/evenements/cartographie-sensible-et-memoires-recomposees/",
    "confidence": "high",
    "note": "Biennale des Imaginaires Numériques group show: images as landscapes shaped by memory, exile and conflict; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Ce que nous voyons nous regarde",
-   "venue": "Friche la Belle de Mai – La Tour",
-   "category": "exhibition",
-   "start": "2026-10-24",
-   "end": "2027-01-17",
-   "url": "https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/",
-   "confidence": "high",
-   "note": "39th Instants Vidéo: 16 video installations from eight Mediterranean countries on images, silenced archives and erased names; free.",
-   "region": "marseille"
-  },
-  {
-   "title": "Chroniques – Biennale des Imaginaires Numériques 2026 : Résistances",
-   "venue": "Friche la Belle de Mai, Aix-en-Provence and other venues",
-   "category": "festival",
-   "start": "2026-10-24",
-   "end": "2027-01-17",
-   "url": "https://chroniques-biennale.org/",
-   "confidence": "high",
-   "note": "5th edition on resistance, hacktivism and digital disobedience; Marseille venues: Vieille Charité (Souffles terrestres), Friche la Belle de Mai (Désobéir à l'ère numérique, Cartographie sensible), Medusa (Fêlures); Aix shows open 30 Oct; closing night Sat 16 Jan.",
    "region": "marseille"
   },
   {
@@ -1075,17 +518,6 @@
    "url": "https://www.videodrome2.fr/cycle-cinema-cinema-experimental-cinedanse/",
    "confidence": "high",
    "note": "Three-evening experimental-film cycle on dance: 'Grâce et déploiement' (27), 'Les couleurs mènent la danse' (28) and 'Syncopes et glissements' (29).",
-   "region": "marseille"
-  },
-  {
-   "title": "Manger les images",
-   "venue": "Mucem",
-   "category": "exhibition",
-   "start": "2026-10-28",
-   "end": "2027-04-12",
-   "url": "https://mucem.org/en/expositions/the-taste-of-images/",
-   "confidence": "high",
-   "note": "Curated by Jérémie Koering and Raphaël Bories (J4, level 2): the ingestion of images from metaphorical absorption to literal eating, about 435 works, 250 from the Mucem collections.",
    "region": "marseille"
   },
   {
@@ -1255,29 +687,6 @@
    "region": "marseille"
   },
   {
-   "title": "Fables of Faubus – Paul Reas",
-   "venue": "Centre Photographique Marseille",
-   "category": "exhibition",
-   "start": "2026-10-30",
-   "end": "2027-01-30",
-   "url": "https://p-a-c.fr/les-membres/centre-photographique-marseille/evenements/fables-of-faubus-paul-reas",
-   "confidence": "high",
-   "note": "British documentary photographer Paul Reas on how deindustrialisation, neoliberalism and consumerism reshaped social life; opening Fri 30 Oct 18h.",
-   "region": "marseille"
-  },
-  {
-   "title": "Fabulations – reprendre la parole, réinventer le langage",
-   "venue": "21 bis Mirabeau",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-10-30",
-   "end": "2027-01-17",
-   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
-   "confidence": "medium",
-   "note": "Interactive video installation in the Chroniques biennale, Wed–Sun 11:30–18:30; opening Friday 30 Oct at 18:00.",
-   "region": "afield"
-  },
-  {
    "title": "Futurs solaires",
    "venue": "Galerie de la Manufacture",
    "town": "Aix-en-Provence",
@@ -1287,30 +696,6 @@
    "url": "https://p-a-c.fr/les-membres/chroniques/evenements/futurs-solaires",
    "confidence": "medium",
    "note": "Exhibition of the Biennale des Imaginaires Numériques presented by Chroniques at Galerie de la Manufacture (Aix), 30 Oct to 12 Dec 2026.",
-   "region": "afield"
-  },
-  {
-   "title": "La structure des voix",
-   "venue": "Musée des Tapisseries",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-10-30",
-   "end": "2027-01-17",
-   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
-   "confidence": "medium",
-   "note": "Sound installation in the Chroniques biennale at the Palais de l'Archevêché; daily except Tuesday 10:00–12:30 and 13:30–17:00.",
-   "region": "afield"
-  },
-  {
-   "title": "Voix méditerranéennes",
-   "venue": "Musée du Pavillon de Vendôme",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-10-30",
-   "end": "2027-01-17",
-   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
-   "confidence": "medium",
-   "note": "Video installation in the Chroniques biennale; daily except Tuesday 10:00–12:30 and 13:30–17:00.",
    "region": "afield"
   },
   {
@@ -1408,18 +793,6 @@
    "confidence": "medium",
    "note": "First exhibition devoted solely to Charles Burratti: portraits of celebrities, relatives and anonymous sitters, and urban landscapes; free, Mon, Tue, Thu, Fri 14h–18h, Sat–Sun 13h–19h. The address in the 6e differs by source (51 rue Edmond Rostand or 59 rue du Docteur Escat).",
    "region": "marseille"
-  },
-  {
-   "title": "La responsabilité des rêves – Sacha Rey",
-   "venue": "3 bis F – Centre d'arts contemporains",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-10-31",
-   "end": "2027-03-20",
-   "url": "https://p-a-c.fr/les-membres/3-bis-f/evenements/sacha-rey-la-responsabilite-des-reves",
-   "confidence": "medium",
-   "note": "Video installation in the Chroniques biennale at the 3 bis F (Montperrin hospital site), Tue–Sat 14:00–18:00; opening 30 Oct 17:00–22:00.",
-   "region": "afield"
   },
   {
    "title": "The Walking Bass – Halloween : Vladimir Cauchemar, Mandragora, Yoshiko",
@@ -1585,17 +958,6 @@
    "url": "https://www.2e-bureau.com/wp-content/uploads/2026/08/cp_NOUVELLES_RENCONTRES_DAVERROES_2026.pdf",
    "confidence": "medium",
    "note": "Closing Averroès table ronde with historian Leyla Dakhli, political scientist Youssef El Chazli and anthropologist Chowra Makaremi.",
-   "region": "marseille"
-  },
-  {
-   "title": "Défense d'effacer",
-   "venue": "MAV PACA – Maison de l'Architecture et de la Ville",
-   "category": "exhibition",
-   "start": "2026-11-02",
-   "end": "2026-12-18",
-   "url": "https://www.myprovence.fr/agenda/exposition/marseille/defense-deffacer",
-   "confidence": "high",
-   "note": "Temporary urban posters, banners and tags on housing rights and anti-gentrification, reactivated and reprinted, co-produced with researcher Angéline Capon (ensa•m / amU); Mon–Fri 9:00–13:00 and 14:00–17:00, free.",
    "region": "marseille"
   },
   {
@@ -1821,18 +1183,6 @@
    "region": "marseille"
   },
   {
-   "title": "Henri Cartier-Bresson",
-   "venue": "Caumont Centre d'Art",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-11-05",
-   "end": "2027-03-21",
-   "url": "https://www.caumont-centredart.com/en/henri-cartier-bresson",
-   "confidence": "high",
-   "note": "Curated by Clément Chéroux, more than 200 photographs tracing Cartier-Bresson's travels across Europe through the 20th century.",
-   "region": "afield"
-  },
-  {
    "title": "La Liesse — Pierre Pontvianne",
    "venue": "Théâtre d'Arles",
    "category": "dance",
@@ -1900,30 +1250,6 @@
    "confidence": "medium",
    "note": "Rapper Josman's DPC tour at Le Dôme.",
    "region": "marseille"
-  },
-  {
-   "title": "Sur les traces de Vasarely",
-   "venue": "Fondation Vasarely",
-   "town": "Aix-en-Provence",
-   "category": "exhibition",
-   "start": "2026-11-06",
-   "end": "2026-12-16",
-   "url": "https://www.fondationvasarely.org/events/novembre-2026/",
-   "confidence": "high",
-   "note": "Group show of works by young artists and students from Pécs and Aix-en-Provence, 6 November to 16 December 2026.",
-   "region": "afield"
-  },
-  {
-   "title": "Une brève histoire du même",
-   "venue": "Collection Lambert",
-   "town": "Avignon",
-   "category": "exhibition",
-   "start": "2026-11-06",
-   "end": "2027-02-28",
-   "url": "https://collectionlambert.com/exposition/une-breve-histoire-du-meme/",
-   "confidence": "high",
-   "note": "Curatorial residency by Bruno Marchand drawing on the collection; opening Thursday 5 November at 18:00.",
-   "region": "afield"
   },
   {
    "title": "Nina Uzan",
@@ -2058,18 +1384,6 @@
    "region": "marseille"
   },
   {
-   "title": "Collection photographique & Jacqueline Salmon — nouvel accrochage",
-   "venue": "Musée Réattu",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-11-07",
-   "end": "2027-03-28",
-   "url": "https://www.myprovence.fr/agenda/exposition/arles/le-musee-arlesien-de-la-photographie-nouvel-accrochage-des",
-   "confidence": "medium",
-   "note": "New hang of the museum's photography collection (over 200 prints by some fifty photographers) with Jacqueline Salmon's Arles skies and Roman crypts in the Galerie gothique.",
-   "region": "afield"
-  },
-  {
    "title": "Live set d'Isam Elias",
    "venue": "Mucem",
    "category": "music",
@@ -2079,29 +1393,6 @@
    "confidence": "low",
    "note": "Free electronic live set by Isam Elias at the Mucem.",
    "region": "marseille"
-  },
-  {
-   "title": "Malices et simulacres",
-   "venue": "Polaris, centre d'art (Istres)",
-   "category": "exhibition",
-   "start": "2026-11-07",
-   "end": "2027-01-31",
-   "url": "https://p-a-c.fr/les-membres/polaris-centre-d-art-metropole-aix-marseille-provence/evenements/malices-et-simulacres",
-   "note": "New exhibition at the Polaris art centre (Istres), 7 Nov 2026 to 31 Jan 2027 (PAC agenda).",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Marie-Ange Guilleminot — MA, l'espace qui relie",
-   "venue": "Carré d'Art",
-   "town": "Nîmes",
-   "category": "exhibition",
-   "start": "2026-11-07",
-   "end": "2027-03-14",
-   "url": "https://www.carreartmusee.com/fr/expositions/prochainement/",
-   "confidence": "high",
-   "note": "Retrospective of the French artist and performer from the 1980s to today, combining sculpture, installation, performance, video and drawing; opening 6 November at 18:00.",
-   "region": "afield"
   },
   {
    "title": "Moya",
@@ -2318,17 +1609,6 @@
    "region": "marseille"
   },
   {
-   "title": "L'Horizon de Khéops",
-   "venue": "Les Terrasses du Port",
-   "category": "exhibition",
-   "start": "2026-11-09",
-   "end": "2027-03-07",
-   "url": "https://eclipso-entertainment.com/marseille/horizon-de-kheops/",
-   "note": "Immersive virtual-reality expedition inside the Great Pyramid of Khufu, at level -1 of the shopping centre; 29,50 €, ages 8 and up.",
-   "confidence": "medium",
-   "region": "marseille"
-  },
-  {
    "title": "MÆSHY – Saphir Belkheir",
    "venue": "SOMA",
    "category": "exhibition",
@@ -2541,17 +1821,6 @@
    "region": "marseille"
   },
   {
-   "title": "Dominique Angel – J.C. Ruggirello",
-   "venue": "Galerie Béa-Ba",
-   "category": "exhibition",
-   "start": "2026-11-12",
-   "end": "2026-12-19",
-   "url": "https://www.galeriebeaba.com/en-cours",
-   "confidence": "high",
-   "note": "Two-person show of recent sculpture by Dominique Angel (flat polychrome sculpture projects) and guest J.C. Ruggirello (Galerie Papillon, Paris). Vernissage Thu 12 Nov, 18h–20h30, with the artists. Thu–Sat 14h30–18h30, 25 rue Consolat.",
-   "region": "marseille"
-  },
-  {
    "title": "Dreamachine Festival – 1re édition",
    "venue": "La Cômerie, Le Dodu and other venues",
    "category": "festival",
@@ -2560,17 +1829,6 @@
    "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/dreamachine-festival-marseille-1er-fr-6851822/",
    "confidence": "high",
    "note": "First edition of a queer festival of electronic music, club and performance: six events in six venues on 12, 13, 14, 15, 20 and 21 Nov, €5-15, tickets via HelloAsso.",
-   "region": "marseille"
-  },
-  {
-   "title": "Exposition des artistes des Ateliers de la Ville de Marseille",
-   "venue": "Château de Servières & Vidéochroniques",
-   "category": "exhibition",
-   "start": "2026-11-12",
-   "end": "2027-01-26",
-   "url": "https://p-a-c.fr/les-membres/chateau-de-servieres/evenements/exposition-collective-des-artistes-des-ateliers-de-la-ville-de-marseille",
-   "note": "Collective show in two parts (Château de Servières 12 Nov–26 Jan, Vidéochroniques 13 Nov–23 Jan) of artists hosted by the City's Ateliers d'Artistes programme: Kiana Hubert Low, Elias Kurdy, Adrien Menu, Elvire Ménétrier, Anastasia Simonin, Kazuo Yagi Marsden and Louise-Susan Nicollon des Abbayes.",
-   "confidence": "high",
    "region": "marseille"
   },
   {
@@ -2702,28 +1960,6 @@
    "end": "2026-11-14",
    "url": "https://www.theatre-arles.com/evenement/article-353-du-code-penal/",
    "note": "Stage adaptation of Tanguy Viel's novel, directed by Emmanuel Noblet.",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Group Show #1 — Les cœurs brisé·es ont la couleur des fleurs qu'on ne cueille pas",
-   "venue": "MadmaX",
-   "category": "exhibition",
-   "start": "2026-11-13",
-   "end": "2026-12-19",
-   "url": "https://madmax.art/group-show-1-les-c-urs-brise-es-ont-la-couleur-des-fleurs-qu-on-ne-cueille-pas-13-november-19-december-2026",
-   "note": "Group show with Lucile Boutin, Lisa Bravi, Matouš Háša, Garance Matton, Giancarlo Pirelli, Pam Puck, Anastasia Simonin & Kazuo Yagi Marsden, Victor Siret and Sonja Yakovleva; no vernissage date or opening hours published.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Marché de Noël d'Aix-en-Provence – Les Chalets",
-   "venue": "Cours Mirabeau, Aix-en-Provence",
-   "category": "family",
-   "start": "2026-11-13",
-   "end": "2026-12-31",
-   "url": "https://www.aixenprovencetourism.com/en/fiche/marche-de-noel-d-aix-en-provence-les-chalets-5471241",
-   "note": "Christmas-market chalets on the Cours Mirabeau from 13 November to 31 December, alongside the Foire aux santons held over the same dates.",
    "confidence": "high",
    "region": "afield"
   },
@@ -2882,28 +2118,6 @@
    "region": "marseille"
   },
   {
-   "title": "Quartiers Nord – Pierre Mazzella",
-   "venue": "Pôle Chezanne (L'Estaque)",
-   "category": "exhibition",
-   "start": "2026-11-14",
-   "end": "2026-12-19",
-   "url": "https://www.myprovence.fr/agenda/exposition/marseille/quartiers-nord",
-   "note": "Acrylic paintings by Pierre Mazzella, who grew up in the Quartiers Nord, on anger and a changing society; open Thursday, Friday and weekends 11h–19h30, free.",
-   "confidence": "medium",
-   "region": "marseille"
-  },
-  {
-   "title": "Salon international des santonniers",
-   "venue": "Chapelle Sainte-Anne, Arles",
-   "category": "exhibition",
-   "start": "2026-11-14",
-   "end": "2027-01-10",
-   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/le-salon-des-santonniers-arles-fr-4224962/",
-   "note": "Santon makers' salon founded in 1958, held at the Chapelle Sainte-Anne from 14 November to 10 January as part of the Calend'Arles Christmas season.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
    "title": "Tableaux d'une exposition",
    "venue": "Grand Théâtre de Provence",
    "category": "classical",
@@ -2947,42 +2161,6 @@
    "url": "https://www.marseille-tourisme.com/en/vivez-marseille/events-in-marseille/o-mama-o-marseille-5eme-en-6690829/",
    "note": "Young-audience show by Théâtre Badaboum hosted at the Divadlo (13005), five sessions: 9:30am, 10:30am, 11:30am, 3pm and 4pm; €8/€6.",
    "confidence": "medium",
-   "region": "marseille"
-  },
-  {
-   "title": "224e Foire aux santons et aux crèches de Marseille",
-   "venue": "Quai du Port, Vieux-Port",
-   "category": "festival",
-   "start": "2026-11-14",
-   "end": "2027-01-03",
-   "time": "10:00",
-   "url": "https://www.myprovence.fr/agenda/foire-salon/marseille/224e-foire-aux-santons-et-aux-creches-de-marseille",
-   "confidence": "high",
-   "note": "Provençal santon-makers' fair held since 1803, free entry, daily from 10:00 to 19:00 (20:00 Fri–Sat per myprovence); official inauguration Sun 15 Nov at 12:00 after the santonniers' mass at 10:30 at Saint-Ferréol les Augustins.",
-   "region": "marseille"
-  },
-  {
-   "title": "La Commission d'enquête",
-   "venue": "Mucem",
-   "category": "talk",
-   "start": "2026-11-14",
-   "end": "2027-03-13",
-   "time": "14:00",
-   "url": "https://mucem.org/evenement/la-commission-denquete/",
-   "note": "Free Saturday afternoon workshops (14:00–18:00, MucemLab, Fort Saint-Jean) on debate and public speaking tied to Les Procès du siècle, with sessions on 21 Nov, 5 and 12 Dec; participants may present testimonies at the Monday evening trial sessions (20 people, booking at reservation@mucem.org).",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Pulsations ! Entrez dans la danse",
-   "venue": "Mucem",
-   "category": "dance",
-   "start": "2026-11-14",
-   "end": "2027-03-13",
-   "time": "14:30",
-   "url": "https://mucem.org/en/temps-fort/pulsations-enter-the-dance/",
-   "confidence": "high",
-   "note": "Saturday-afternoon introductory dance workshops for beginners (14:30-17:00), developed with Les Suds, Arles and with the Ballet national de Marseille: Gaga (14 Nov), coupé-décalé (21 Nov), Tunisian traditional dance (28 Nov), contemporary with Nawal Aït Benalla (5 Dec), contemporary and Georgian traditions with Natia Chikvaidze (12 Dec), dabké with Mohanad Smama (19 Dec); series continues to 13 Mar 2027.",
    "region": "marseille"
   },
   {
@@ -3203,18 +2381,6 @@
    "region": "marseille"
   },
   {
-   "title": "Les Procès du siècle #6 – À notre humanité !",
-   "venue": "Mucem",
-   "category": "talk",
-   "start": "2026-11-16",
-   "end": "2026-12-14",
-   "time": "19:00",
-   "url": "https://mucem.org/en/temps-fort/trials-of-the-century-to-our-humanity/",
-   "confidence": "high",
-   "note": "Sixth season of the Mucem's Monday-evening mock-trial debates (auditorium, 19:00–20:30, free): 16 Nov communication and debate, 23 Nov media pluralism, 7 Dec human trafficking and slavery, 14 Dec « IA, on n'arrête (pas) le progrès »; hosted by Nora Hamadi and François Saltiel; the season continues to 15 Mar 2027.",
-   "region": "marseille"
-  },
-  {
    "title": "Je veux bien – séance spéciale",
    "venue": "Les Variétés",
    "category": "cinema",
@@ -3332,17 +2498,6 @@
    "note": "New York drummer Ari Hoenig in trio, Jazz sur la Ville concert in Salon-de-Provence.",
    "confidence": "high",
    "region": "afield"
-  },
-  {
-   "title": "130 messages et une colère",
-   "venue": "La Compagnie, lieu de création",
-   "category": "exhibition",
-   "start": "2026-11-18",
-   "end": "2026-12-19",
-   "url": "https://p-a-c.fr/les-membres/la-compagnie-lieu-de-creation/evenements/130-messages-et-une-colere-exposition-des-ateliers-de-la-compagnie",
-   "confidence": "high",
-   "note": "Group exhibition of work from La Compagnie's year-round workshops with Belsunce residents, on manual skill and unrecognised everyday work; participants include Cathryn Boch, Dalila Mahdjoub, Raed Issa and Paul-Emmanuel Odin. No vernissage date published; opens Wed 18 Nov. Wed–Sat 14h–19h, 19 rue Francis de Pressensé.",
-   "region": "marseille"
   },
   {
    "title": "Elephanz",
@@ -3471,17 +2626,6 @@
    "url": "https://jazzsurlaville.org/evenement/stephanie-trick-paolo-alderighi/",
    "confidence": "high",
    "note": "Stride and swing piano duo Stéphanie Trick and Paolo Alderighi for Jazz sur la Ville.",
-   "region": "marseille"
-  },
-  {
-   "title": "Clément Petibon",
-   "venue": "Nendo Galerie",
-   "category": "exhibition",
-   "start": "2026-11-19",
-   "end": "2027-01-16",
-   "url": "https://p-a-c.fr/les-membres/nendo-galerie/evenements/clement-petibon",
-   "note": "Ceramic sculptures by Clément Petibon made from hay ash and Saint-Amand stoneware with engobes and partial glaze, at the gallery on rue Sylvabelle (6e); open Thursday to Saturday 11h–13h and 14h–18h.",
-   "confidence": "medium",
    "region": "marseille"
   },
   {
@@ -3759,17 +2903,6 @@
    "region": "marseille"
   },
   {
-   "title": "Ruminations – Daria Krotova",
-   "venue": "Le 33 (fonds Carta)",
-   "category": "exhibition",
-   "start": "2026-11-20",
-   "end": "2027-01-21",
-   "url": "https://p-a-c.fr/les-membres/le-33/evenements/ruminations",
-   "note": "Installation of sculptures and drawings by Daria Krotova, taking William Blake's illustrations for Milton's Paradise Lost as its starting point; organic forms spread through the space. Vernissage Thu 19 Nov, 18h–21h. Free, visits by appointment only (33 rue Saint-Jacques, 6e).",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
    "title": "Un entre-deux – 31e salon d'automne",
    "venue": "Centre d'Arts Plastiques Fernand Léger, Port-de-Bouc",
    "category": "exhibition",
@@ -3779,17 +2912,6 @@
    "note": "31st autumn salon of the Centre d'arts plastiques Fernand Léger. Vernissage Fri 20 Nov, 18h. Free, Mon–Fri 14h–17h30.",
    "confidence": "medium",
    "region": "afield"
-  },
-  {
-   "title": "Under Pressure",
-   "venue": "Double V Gallery",
-   "category": "exhibition",
-   "start": "2026-11-20",
-   "end": "2027-01-30",
-   "url": "https://p-a-c.fr/les-membres/double-v-gallery/evenements/under-pressure",
-   "note": "Group show with Maty Biayenda, Elvire Bonduelle, B.D. Graft, Alice Guittard, Thomas Mailaender, Francis Picabia, Maximilien Pellet, Pace Taylor, Sophie Vallance Cantor and Arsène Welkin at 28 rue Saint-Jacques (6e). Vernissage Thu 19 Nov, 18h. Free.",
-   "confidence": "high",
-   "region": "marseille"
   },
   {
    "title": "Vado è vengo",
@@ -4222,18 +3344,6 @@
    "region": "marseille"
   },
   {
-   "title": "Moissons – Le Musée imaginaire, c'est l'esprit des artistes",
-   "venue": "Fondation Vincent van Gogh Arles",
-   "town": "Arles",
-   "category": "exhibition",
-   "start": "2026-11-22",
-   "end": "2027-04-04",
-   "url": "https://www.fondation-vincentvangogh-arles.org/exposition/moissons-le-musee-imaginaire-cest-lesprit-des-artistes/",
-   "confidence": "high",
-   "note": "Van Gogh shown with Tatiana Trouvé, Fiona Tan, Ryan Gander, Matt Mullican and others around Malraux's 'musée imaginaire'; the Fondation is closed until 21 November while it is installed.",
-   "region": "afield"
-  },
-  {
    "title": "Beethoven, les grands concertos pour piano",
    "venue": "Auditorium du Pharo",
    "category": "classical",
@@ -4301,18 +3411,6 @@
    "note": "Molière's L'école des femmes in the Scènes et Cinés 26-27 season, 23 and 24 November 2026; the listing files it under L'Usine and gives no time.",
    "region": "afield",
    "confidence": "medium"
-  },
-  {
-   "title": "Costumes de scènes – Voyage à fleur de peaux #1/4",
-   "venue": "KLAP Maison pour la danse",
-   "category": "exhibition",
-   "start": "2026-11-23",
-   "end": "2027-06-04",
-   "url": "https://www.kelemenis.fr/fr/les-expositions/1748/costumes-de-scenes",
-   "confidence": "medium",
-   "note": "First of four exhibition chapters for Kelemenis & cie's 40th season showing stage costumes by Agatha Ruiz de la Prada and Philippe Combeau for Pasodoble, Henriette & Matisse and Collector, before their donation to the CNCS in Moulins; opening evening 23 Nov 18:00, final parade 4 June 2027.",
-   "region": "marseille",
-   "time": "18:00"
   },
   {
    "title": "Les Procès du siècle #6 – Infos, médias : où est passé le pluralisme ?",
@@ -4588,17 +3686,6 @@
    "time": "20:30"
   },
   {
-   "title": "6 + (1+1+1) / Morellet mis à neuf",
-   "venue": "[mac] Musée d'art contemporain",
-   "category": "exhibition",
-   "start": "2026-11-26",
-   "end": "2028-01-30",
-   "url": "https://musees.marseille.fr/morellet",
-   "confidence": "high",
-   "note": "Free new presentation on François Morellet at the [mac], 26 Nov 2026 to 30 Jan 2028.",
-   "region": "marseille"
-  },
-  {
    "title": "Au pays des blessures – Ciné-club grec",
    "venue": "Les Variétés",
    "category": "cinema",
@@ -4630,17 +3717,6 @@
    "note": "Concert by the rock band Eiffel, with Cyril Mokaiesh on the same bill; no time given on the listing.",
    "region": "afield",
    "confidence": "medium"
-  },
-  {
-   "title": "Le mauvais œil 89 : Daisuke Ichiba",
-   "venue": "Le Dernier Cri, Friche la Belle de Mai",
-   "category": "exhibition",
-   "start": "2026-11-26",
-   "end": "2027-01-25",
-   "url": "https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/",
-   "confidence": "high",
-   "note": "89th 'Mauvais œil' show at Le Dernier Cri's gallery: drawings by Tokyo artist Daisuke Ichiba (b. 1963), between manga, underground comics and dark poetry; free, Mon–Thu 10–12 and 14–17, Fri 10–18, Sat–Sun 14–17.",
-   "region": "marseille"
   },
   {
    "title": "Atlante dispiegato – Giorgio Mattia",
@@ -4836,17 +3912,6 @@
    "region": "marseille"
   },
   {
-   "title": "Ecologia de Guerrilha – Alex Oliveira",
-   "venue": "Friche la Belle de Mai",
-   "category": "exhibition",
-   "start": "2026-11-27",
-   "end": "2027-01-16",
-   "url": "https://www.lafriche.org/evenements/guerrilha-ecologica/",
-   "note": "Photo exhibition from Alex Oliveira's residency, using discarded electronics and urban plants to show the physical costs of the digital world; Galerie La Salle des machines, free.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
    "title": "Festival d'Histoire de Marseille",
    "venue": "Musée d'Histoire de Marseille",
    "category": "festival",
@@ -4869,17 +3934,6 @@
    "confidence": "medium"
   },
   {
-   "title": "La Maison Diamantée, témoin du quartier Saint-Jean",
-   "venue": "Maison Diamantée",
-   "category": "exhibition",
-   "start": "2026-11-27",
-   "end": "2027-05-23",
-   "url": "https://www.myprovence.fr/agenda/exposition/marseille/festival-dhistoire-de-marseille-premiere-edition-2026",
-   "note": "Photographs and models tracing the north shore of the Vieux-Port from its history through its destruction in 1943 to its reconstruction, opened for the Festival d'Histoire de Marseille; free.",
-   "confidence": "medium",
-   "region": "marseille"
-  },
-  {
    "title": "Le Carnaval des animaux...",
    "venue": "Grand Théâtre de Provence",
    "category": "dance",
@@ -4889,28 +3943,6 @@
    "note": "Choreographic piece by Émilie Lalande (Compagnie (1)Promptu) based on Saint-Saëns.",
    "confidence": "high",
    "region": "afield"
-  },
-  {
-   "title": "Marseille, porte du monde ?",
-   "venue": "Musée d'Histoire de Marseille",
-   "category": "exhibition",
-   "start": "2026-11-27",
-   "end": "2027-05-23",
-   "url": "https://musees.marseille.fr/marseille-porte-du-monde",
-   "confidence": "high",
-   "note": "Free exhibition inaugurating the museum's new photography space, with photographs by Pierre Ciot, Robert Terzian, Mathieu Do Duc and Alain Sauvan; opens 27 Nov 2026 with the Festival d'Histoire de Marseille.",
-   "region": "marseille"
-  },
-  {
-   "title": "Nous, Marseillais de Bassens 2",
-   "venue": "Musée d'Histoire de Marseille",
-   "category": "exhibition",
-   "start": "2026-11-27",
-   "end": "2027-05-23",
-   "url": "https://musees.marseille.fr/nous-marseillais-de-bassens-2",
-   "confidence": "high",
-   "note": "Second photographic chapter on the residents of the Bassens housing estate, free exhibition from 27 Nov 2026 to 23 May 2027.",
-   "region": "marseille"
   },
   {
    "title": "#Plus20 – Marseille, ville coopérative ?",
@@ -5173,17 +4205,6 @@
    "confidence": "medium"
   },
   {
-   "title": "Noël à Aix 2026",
-   "venue": "Centre-ville, Aix-en-Provence",
-   "category": "festival",
-   "start": "2026-11-28",
-   "end": "2027-01-03",
-   "url": "https://www.aixenprovencetourism.com/en/events/christmas-in-aix-en-provence",
-   "note": "Festivities open on 28 November with projection mapping on the Halle aux Grains at 17:30 and the lighting of the Cours Mirabeau at 18:00, then run to 3 January with the Advent-calendar projections (1–24 Dec), the Pegoulado (12 Dec), the Bravade calendale (13 Dec) and the Veillée calendale (19 Dec).",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
    "title": "Panorama des cinémas du Maghreb",
    "venue": "Scènes et Cinés cinemas (Istres, Miramas, Grans…)",
    "category": "festival",
@@ -5216,18 +4237,6 @@
    "confidence": "medium",
    "note": "British rock band The Stranglers.",
    "region": "afield"
-  },
-  {
-   "title": "Le Noël Marseillais – Marché de Noël",
-   "venue": "Quai de la Fraternité, Vieux-Port",
-   "category": "festival",
-   "start": "2026-11-28",
-   "end": "2027-01-03",
-   "time": "10:30",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/",
-   "confidence": "medium",
-   "note": "City Christmas market, daily 10:30–20:00 (21:00 Fri–Sat), free. Sat 28 Nov: illuminations switch-on and aerial show Nexus by Compagnie Zenit in front of the Hôtel de Ville; Sat 12 Dec: surprise concert at the Hôtel de Ville, pedestrianised centre, luge run and ice rink open at the J4 (to 3 Jan); Sat 19 Dec: drone show and fireworks over the Vieux-Port. Full programme still to be published on 4 Nov.",
-   "region": "marseille"
   },
   {
    "title": "PriMed – Prix du public : courts-métrages",
@@ -5490,17 +4499,6 @@
    "region": "afield"
   },
   {
-   "title": "Festival Tous en Sons ! 2026",
-   "venue": "Mucem, La Criée, Opéra, Le Silo, Cité de la Musique and other venues",
-   "category": "festival",
-   "start": "2026-12-01",
-   "end": "2026-12-23",
-   "url": "https://tousensons.fr/",
-   "confidence": "high",
-   "note": "8th edition of the young-audience music festival: 12 public shows, 1–23 Dec, in ten Marseille venues (La Criée, Le Silo, Opéra, Mucem, Cité de la Musique, Théâtre Massalia and others) and in Lourmarin, La Tour-d'Aigues, Venelles and Pertuis; opens with Le Carnaval des animaux at La Criée on 1 Dec.",
-   "region": "marseille"
-  },
-  {
    "title": "Le cartable rouge",
    "venue": "Théâtre d'Arles",
    "category": "family",
@@ -5554,18 +4552,6 @@
    "url": "https://festivaltouscourts.com/festival-2026/films-en-region-2026/",
    "note": "Programme of short films produced or shot in the Provence-Alpes-Côte d'Azur region.",
    "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Calendrier de l'Avent — spectacle de projection",
-   "venue": "Place de l'Hôtel de Ville, Aix-en-Provence",
-   "category": "family",
-   "start": "2026-12-01",
-   "end": "2026-12-24",
-   "time": "18:00",
-   "url": "https://www.aixenprovencetourism.com/en/events/christmas-in-aix-en-provence",
-   "note": "Five-minute projection show on the Halle aux Grains every evening from 1 to 24 December at 18:00, 19:00 and 20:00.",
-   "confidence": "medium",
    "region": "afield"
   },
   {
@@ -5853,17 +4839,6 @@
    "region": "afield"
   },
   {
-   "title": "Un noël au Divadlo",
-   "venue": "Divadlo Théâtre",
-   "category": "festival",
-   "start": "2026-12-03",
-   "end": "2026-12-30",
-   "url": "https://divadlo-theatre.fr/festival/week-end-noel/",
-   "note": "Divadlo Théâtre's Christmas festival of 14 children's shows (Noël à la fête foraine, Greli grelo, Au creux de l'hiver, Casse-Noisette, Alice au pays des merveilles, etc.) running through December at 69 rue Sainte-Cécile.",
-   "confidence": "medium",
-   "region": "marseille"
-  },
-  {
    "title": "La petite fabrique de Noël",
    "venue": "Divadlo Théâtre",
    "category": "family",
@@ -6041,29 +5016,6 @@
    "note": "Concert by the psytrance-tribal band La P'tite Fumée at 6MIC; no time given on the listing.",
    "region": "afield",
    "confidence": "medium"
-  },
-  {
-   "title": "Les Calend'Arles",
-   "venue": "Centre-ville",
-   "town": "Arles",
-   "category": "festival",
-   "start": "2026-12-04",
-   "end": "2026-12-30",
-   "url": "https://www.myprovence.fr/agenda/festival/arles/les-calendarles",
-   "confidence": "medium",
-   "note": "City of Arles Christmas season programme, daily from 4 to 30 December; the detailed programme (including the Drôles de Noëls street-arts days) was still awaiting validation on the listing.",
-   "region": "afield"
-  },
-  {
-   "title": "Noëlisation 12",
-   "venue": "Espace d'exposition GT (à l'Atelier Séruse)",
-   "category": "exhibition",
-   "start": "2026-12-04",
-   "end": "2027-01-08",
-   "url": "https://p-a-c.fr/les-membres/espace-d-exposition-gt/evenements/noelisation-12",
-   "note": "Espace GT's annual end-of-year group exhibition, held off-site at Atelier Séruse (25 rue d'Isoard, 1er), curated by Antje Poppinga. No vernissage date published; opens Fri 4 Dec. Thu–Sat 15h–19h.",
-   "confidence": "high",
-   "region": "marseille"
   },
   {
    "title": "Quand la neige fond entre mes cuisses",
@@ -6351,17 +5303,6 @@
    "region": "marseille"
   },
   {
-   "title": "Agenda – Paul Cox",
-   "venue": "Studio Fotokino",
-   "category": "exhibition",
-   "start": "2026-12-05",
-   "end": "2027-02-20",
-   "url": "https://fotokino.org/en/agenda/agenda-paul-cox/",
-   "confidence": "high",
-   "note": "Exhibition by illustrator and designer Paul Cox, Sat 5 Dec 2026–Sat 20 Feb 2027; opening on Sat 5 Dec (time not given in Fotokino's agenda).",
-   "region": "marseille"
-  },
-  {
    "title": "Boom Disco Queer",
    "venue": "Le Liberté, Toulon",
    "category": "music",
@@ -6382,39 +5323,6 @@
    "note": "Concert by the masked singer-pianist Cascadeur at 6MIC; no time given on the listing.",
    "region": "afield",
    "confidence": "medium"
-  },
-  {
-   "title": "Eleonas",
-   "venue": "sissi club",
-   "category": "exhibition",
-   "start": "2026-12-05",
-   "end": "2027-01-30",
-   "url": "https://p-a-c.fr/les-membres/sissi-club/evenements/groupshow-eleonas",
-   "confidence": "high",
-   "note": "Group show: Cham Lavant, Inès Di Folco Jemni, Winnie Mo Rielly, curated by Alkinois Athens.",
-   "region": "marseille"
-  },
-  {
-   "title": "Je suis le fantôme de mon propre opéra",
-   "venue": "MO.CO",
-   "category": "exhibition",
-   "start": "2026-12-05",
-   "end": "2027-05-02",
-   "url": "https://www.moco.art/fr/exposition/je-suis-le-fantome-de-mon-propre-opera",
-   "note": "Winter group show at MO.CO. Hôtel des collections mixing art brut and contemporary art (Louise Bourgeois, Henry Darger, David Lynch, Miriam Cahn, Adolf Wölfli, Rose Wylie); title from a 1983 Daniel Johnston song; opening Saturday 5 December at 12:00.",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "June Crespo. Pulsation",
-   "venue": "MO.CO",
-   "category": "exhibition",
-   "start": "2026-12-05",
-   "end": "2027-05-02",
-   "url": "https://www.moco.art/fr/exposition/june-crespo-pulsation",
-   "note": "Solo exhibition by Basque sculptor June Crespo at MO.CO. Panacée, opening the same day as the Hôtel des collections winter show.",
-   "confidence": "high",
-   "region": "afield"
   },
   {
    "title": "La Bola Negra",
@@ -6451,18 +5359,6 @@
    "region": "marseille"
   },
   {
-   "title": "Noël pour un loup",
-   "venue": "Badaboum Théâtre",
-   "category": "family",
-   "start": "2026-12-05",
-   "end": "2026-12-23",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/noel-pour-un-loup-marseille-7eme-fr-6686145/",
-   "confidence": "medium",
-   "note": "Dès 3 ans : un loup quitte sa cabane de montagne pour découvrir Noël en ville (mer./sam. jusqu'au 19, puis tous les jours 21–23 déc.).",
-   "region": "marseille",
-   "time": "14:30"
-  },
-  {
    "title": "Saez – La tournée des maudits",
    "venue": "Arena du Pays d'Aix",
    "category": "music",
@@ -6481,18 +5377,6 @@
    "end": "2026-12-05",
    "url": "https://www.theatremassalia.com/spectacles/%C3%A0-quoi-r%C3%AAvent-les-m%C3%A9duses",
    "note": "Dance for toddlers from age 2 (25 min) by Compagnie en attendant…: a man asleep on a bed of blank pages sees the sheets slide and take on colour; sessions at 10am and 4pm at the Petit Plateau, sold out.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Le Noël Marseillais – Village des enfants",
-   "venue": "Parvis de l'Opéra et bas de La Canebière",
-   "category": "family",
-   "start": "2026-12-12",
-   "end": "2026-12-19",
-   "time": "10:00",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/",
-   "note": "Samedis 12 et 19 déc., 10h–19h : maquillage, ateliers déco, jeux en bois géants, bulles, ballons et déambulation (12 déc. aussi place Castellane, place de Rome, cours Saint-Louis).",
    "confidence": "high",
    "region": "marseille"
   },
@@ -6715,10 +5599,10 @@
    "venue": "Musée Granet",
    "category": "exhibition",
    "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.museegranet-aixenprovence.fr/expositions/lheritage-cezannien-1",
-   "note": "About a hundred contemporary works by 27 artists from the Granet, Tapisseries and Pavillon de Vendôme collections, at Granet XXe (Chapelle des Pénitents blancs); no closing date published.",
-   "confidence": "low",
+   "end": "2027-06-18",
+   "url": "https://www.myprovence.fr/agenda/exposition/aix-en-provence/exposition-lheritage-cezannien",
+   "note": "Une centaine d'œuvres contemporaines de 27 artistes issues des collections du musée Granet, du musée des Tapisseries et du Pavillon de Vendôme ; aucune œuvre de Cézanne exposée.",
+   "confidence": "medium",
    "region": "afield"
   },
   {
@@ -6839,18 +5723,6 @@
    "note": "Third edition of the trans film festival: opening night at Café Julien on 9 Dec, then screenings, cartes blanches (South Asian Gang, festival 9issassna, ArcHIVivantEs), workshops and Radio Galère live sets at Vidéodrome 2, most sessions with LSF interpretation.",
    "confidence": "high",
    "region": "marseille"
-  },
-  {
-   "title": "KINOKO",
-   "venue": "Badaboum Théâtre",
-   "category": "family",
-   "start": "2026-12-09",
-   "end": "2026-12-16",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/kinoko-marseille-7eme-fr-5958516/",
-   "confidence": "medium",
-   "note": "Théâtre d'objets pop-up de 30 min pour les 4 mois–6 ans : un petit champignon sort de la poche d'un musicien-marionnettiste (séances 10h, 11h, 16h).",
-   "region": "marseille",
-   "time": "10:00"
   },
   {
    "title": "Les Filles d'Abraham – avant-première",
@@ -7338,18 +6210,6 @@
    "region": "marseille"
   },
   {
-   "title": "Les Fourberies de Scapin",
-   "venue": "Théâtre du Carré Rond",
-   "category": "theatre",
-   "start": "2026-12-12",
-   "end": "2026-12-20",
-   "url": "https://lecarrerond.fr/produit/les-fourberies-de-scapin-moliere/",
-   "confidence": "high",
-   "note": "Molière's comedy directed by Michel Adjriou with nine performers; sessions Sat 12 Dec 20:30, Sun 13 Dec 16:00, Fri 18 Dec 20:30, Sat 19 Dec 20:30 and Sun 20 Dec 16:00 (20.80 €, reduced 16.60 €).",
-   "region": "marseille",
-   "time": "20:30"
-  },
-  {
    "title": "RISC – Avant-première et séance de clôture",
    "venue": "La Baleine",
    "category": "cinema",
@@ -7371,17 +6231,6 @@
    "url": "https://www.videodrome2.fr/festival-trans-gaze-hija-de-perra-tan-inmunda-y-tan-feliz-homecoming-queenz-lsf/",
    "note": "French premiere of Wincy Oyarce's documentary Hija de Perra: tan inmunda y tan feliz (Chile, 2022, 1h28) preceded by Elias Wakeem's short Homecoming Queenz (Palestine, 2012), with LSF.",
    "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Fiat Lux « La lumière est sur le monde »",
-   "venue": "Abbaye Saint-Victor",
-   "category": "exhibition",
-   "start": "2026-12-13",
-   "end": "2027-01-22",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/fiat-lux-la-lumiere-est-sur-le-monde-marseille-7eme-fr-6748232/",
-   "note": "Calendal-season exhibition on light in the abbey crypts: a private collection of lamps and night-lights alongside santons, the Christmas tree and the Christmas star; daily 9:00–18:00, crypt entry 3 €.",
-   "confidence": "medium",
    "region": "marseille"
   },
   {
@@ -7429,6 +6278,1598 @@
    "time": "16:00",
    "url": "https://opera-odeon.marseille.fr/programmation/fleurette",
    "note": "One-act Offenbach operetta presented and conducted by Jean-Christophe Keck, Diego Mingolla on piano, with Louise Pingeot, Charles Mesrine and Dominique Desmons.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Vernissage – PETZI POLITICUS",
+   "venue": "Galerie La Nave Va",
+   "category": "exhibition",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "time": "18:00",
+   "url": "https://p-a-c.fr/les-membres/galerie-la-nave-va/evenements/petzi-politicus",
+   "note": "Opening of the drawing and painting show running to 26 Dec.",
+   "confidence": "high"
+  },
+  {
+   "title": "Opinión general – Laura Astorga-Monestel",
+   "venue": "Dos Mares",
+   "category": "exhibition",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "time": "17:00",
+   "url": "https://p-a-c.fr/les-membres/dos-mares/evenements/opinion-general-laura-astorga-monestel",
+   "note": "Vernissage, 17:00–20:00, showing work from the Costa Rican artist's Dos Mares research residency (2 Nov–5 Dec).",
+   "confidence": "high"
+  },
+  {
+   "title": "Quels enjeux pour la Nature en Ville à Marseille !",
+   "venue": "Muséum d'histoire naturelle",
+   "category": "talk",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "time": "18:30",
+   "url": "https://musees.marseille.fr/sites/default/files/2026-09/V7WEB_Prog'%20OCT-NOV-DEC%202026.pdf",
+   "note": "Talk by Jean-Baptiste Guy and Magali Deschamps Cottin (Société Linnéenne de Provence); 1h30, age 12+, free, booking advised at museum-publics@marseille.fr. No event page found; URL is the museums' Oct–Dec programme PDF.",
+   "confidence": "high"
+  },
+  {
+   "title": "Visite du samedi",
+   "venue": "Centre Photographique Marseille",
+   "category": "talk",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "15:00",
+   "url": "https://p-a-c.fr/les-membres/la-programmation/festivals/visite-du-samedi-12-decembre-2026",
+   "note": "PAC network Saturday guided visit (15:00–17:00), listed with the Centre Photographique Marseille.",
+   "confidence": "medium"
+  },
+  {
+   "title": "Répétitions publiques – Crossover",
+   "venue": "Ballet national de Marseille",
+   "category": "dance",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "url": "https://www.ballet-de-marseille.com/en/activites/repetitions-publiques",
+   "note": "Public rehearsal of Crossover, the Ballet national de Marseille's new creation, at its studios.",
+   "confidence": "medium"
+  },
+  {
+   "title": "Concert de Noël",
+   "venue": "Centre de culture provençale de Château-Gombert (Roudelet Felibren)",
+   "category": "music",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "17:00",
+   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/concert-de-noel-marseille-13eme-fr-6880031/",
+   "note": "Traditional Provençal Christmas songs and music by the Roudelet Felibren musicians and choir, followed by a tasting of the thirteen desserts with vin cuit (45 bd Barra, 13e).",
+   "confidence": "medium"
+  },
+  {
+   "title": "OSK FEST",
+   "venue": "Le Molotov",
+   "category": "music",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "time": "19:00",
+   "url": "https://lemolotov.com/events/osk-fest/",
+   "note": "Multi-act concert night listed on the Molotov agenda, doors 19:00.",
+   "confidence": "medium"
+  },
+  {
+   "title": "Butch Party Marseille : Carte Blanche Shä Kazuko",
+   "venue": "Le Molotov",
+   "category": "music",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "time": "21:00",
+   "url": "https://lemolotov.com/events/butch-party-marseille-carte-blanche-sha-kazuko/",
+   "note": "Butch Party club night with a carte blanche to DJ Shä Kazuko.",
+   "confidence": "high"
+  },
+  {
+   "title": "Butch Party soutien anti-rèp lycéenne",
+   "venue": "Le Molotov",
+   "category": "music",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "21:00",
+   "url": "https://lemolotov.com/events/butch-party-soutien-anti-rep-lyceenne/",
+   "note": "Butch Party club night raising support for school students facing repression.",
+   "confidence": "high"
+  },
+  {
+   "title": "Élection Miss Cagole Nomade",
+   "venue": "Espace Julien",
+   "category": "music",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "url": "https://espace-julien.com/agenda/election-miss-cagole-nomade",
+   "note": "Élection-performance de Miss Cagole Nomade, listée à l'agenda de l'Espace Julien (salle non précisée).",
+   "confidence": "medium"
+  },
+  {
+   "title": "Festival Les Passions Marseillaises",
+   "venue": "La Magalone (Cité de la Musique)",
+   "category": "festival",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "url": "https://www.citemusique-marseille.com/evenement/festival-les-passions-marseillaises/",
+   "note": "Two-day festival at La Magalone listed in the Cité de la Musique programme.",
+   "confidence": "medium"
+  },
+  {
+   "title": "Double Vision : Carnets de Sanrizuka",
+   "venue": "Vidéodrome 2",
+   "category": "cinema",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "19:30",
+   "url": "https://www.videodrome2.fr/double-vision-carnets-de-sanrizuka-4-les-recueils-dune-coupeuse-dherbe/",
+   "note": "Ogawa Productions' Sanrizuka documentaries: part 4 on 5 Dec 19:30, parts 2 and 3 on 6 Dec 18:00.",
+   "confidence": "high"
+  },
+  {
+   "title": "Festival RISC 17e édition – séances au Vidéodrome 2",
+   "venue": "Vidéodrome 2",
+   "category": "cinema",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "time": "18:00",
+   "url": "https://www.videodrome2.fr/festival-risc-17e-edition/",
+   "note": "Two RISC science-and-cinema sessions: Fifi est parti + Hold My Hand + Dormir à Noailles depuis (18:00), In the Beginning + Singe (20:30).",
+   "confidence": "high"
+  },
+  {
+   "title": "Atelier autour de l'image 16mm",
+   "venue": "Vidéodrome 2",
+   "category": "family",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "time": "14:00",
+   "url": "https://www.videodrome2.fr/%E2%98%85-jeune-public-atelier-autour-de-limage-16mm-%E2%98%85-2/",
+   "note": "Young-audience workshop on 16mm film images, ages 7+.",
+   "confidence": "high"
+  },
+  {
+   "title": "Crimson Peak – séance spéciale",
+   "venue": "Les Variétés",
+   "category": "cinema",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "19:45",
+   "url": "https://lesvarietes-marseille.com/FR/fiche-film-cinema/MVPZPU/crimson-peak.html",
+   "note": "Special screening of Guillermo del Toro's gothic film in VOST.",
+   "confidence": "medium"
+  },
+  {
+   "title": "Au-delà du virus : comprendre et faire face aux épidémies mondiales",
+   "venue": "Friche la Belle de Mai",
+   "category": "talk",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "time": "18:00",
+   "url": "https://www.lafriche.org/evenements/au-dela-du-virus-comprendre-et-faire-face-aux-epidemies-mondiales/",
+   "note": "IRD evening on understanding and responding to global epidemics; free, Eventbrite sign-up.",
+   "confidence": "high"
+  },
+  {
+   "title": "De la banalité du bien",
+   "venue": "Friche la Belle de Mai",
+   "category": "talk",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "time": "18:00",
+   "url": "https://www.lafriche.org/evenements/de-la-banalite-du-bien/",
+   "note": "Author talk at the Friche; free.",
+   "confidence": "high"
+  },
+  {
+   "title": "Produire la fête !",
+   "venue": "Friche la Belle de Mai – librairie",
+   "category": "talk",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "time": "18:00",
+   "url": "https://www.lafriche.org/evenements/produire-la-fete/",
+   "note": "Book launch at the Friche bookshop; free.",
+   "confidence": "high"
+  },
+  {
+   "title": "Le Rigoloto de Marsatac",
+   "venue": "Friche la Belle de Mai",
+   "category": "family",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "14:30",
+   "url": "https://www.lafriche.org/evenements/le-rigoloto-de-marsatac/",
+   "note": "Marsatac's free Christmas lotto afternoon, 14:30–19:00.",
+   "confidence": "high"
+  },
+  {
+   "title": "Atelier de danse contemporaine autour d'Impressions",
+   "venue": "Pavillon Noir",
+   "category": "dance",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "11:00",
+   "url": "https://preljocaj.org/en/rdv/atelier-de-danse-contemporaine-impressions/",
+   "note": "Two-hour contemporary dance workshop (11:00–13:00) in the Pavillon Noir studio, built around the Impressions programme.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Studio créatif — Embarquement pour le Japon : initiation à l'estampe",
+   "venue": "Fondation Vincent van Gogh Arles",
+   "category": "family",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "time": "14:00",
+   "url": "https://www.fondation-vincentvangogh-arles.org/wp-content/uploads/2026/11/Programme_Exposition_Moissons_nov26—avril27.pdf",
+   "note": "Visit plus Japanese-print workshop for ages 7–12, 14:00–16:00 (€5, booking required).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Mini-mercredi — Collecter, assembler, superposer",
+   "venue": "Fondation Vincent van Gogh Arles",
+   "category": "family",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "time": "15:30",
+   "url": "https://www.fondation-vincentvangogh-arles.org/wp-content/uploads/2026/11/Programme_Exposition_Moissons_nov26—avril27.pdf",
+   "note": "Hour-long layering and painting workshop for ages 4–6 inspired by Gaspar Willmann (€5, snack included, booking required).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Le livre d'artiste depuis 1960 — conférence de Françoise Lonardoni",
+   "venue": "Carré d'Art",
+   "category": "talk",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
+   "url": "https://www.carreartmusee.com/fr/agenda/francoise-lonardoni-817336",
+   "note": "Lecture by Françoise Lonardoni on the artist's book since 1960.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Déambulation musicale (Festival des Volques)",
+   "venue": "Carré d'Art",
+   "category": "music",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "url": "https://www.carreartmusee.com/fr/agenda/deambulation-musicale-81557",
+   "note": "Musical walk-through performance in the museum, part of the Festival des Volques.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "L'âme du romantisme",
+   "venue": "Palais Neptune, Toulon (Opéra de Toulon)",
+   "category": "classical",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "url": "https://www.operadetoulon.fr/spectacles/l-opera-et-son-territoire-festival-de-musique-de-toulon-et-sa-region/738.htm",
+   "note": "Opéra de Toulon concert within the Festival de musique de Toulon et sa région.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Trio violon, contrebasse, accordéon — Les Classiques du Pasino",
+   "venue": "Pasino de Hyères (Opéra de Toulon)",
+   "category": "classical",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-les-classiques-du-pasino/714.htm",
+   "note": "Chamber concert by Opéra de Toulon musicians: violin, double bass and accordion trio.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Jo & the Cox",
+   "venue": "Cargo de Nuit, Arles",
+   "category": "music",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "url": "https://songkick.com/concerts/43358873-jo-and-the-cox-at-cargo-de-nuit",
+   "note": "Concert listed on Songkick for Cargo de Nuit, Saturday 12 Dec.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Afterwork #1 — France Duclairoir 4tet",
+   "venue": "AJMi, Avignon",
+   "category": "music",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "time": "18:30",
+   "url": "https://avignon-tourisme.com/en/offres/afterwork-1-france-duclairoir-4tet-avignon-en-6694583/",
+   "note": "Early-evening jazz set by singer France Duclairoir's quartet at the AJMi club.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Jam session #2",
+   "venue": "AJMi, Avignon",
+   "category": "music",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "20:30",
+   "url": "https://avignon-tourisme.com/en/offres/jam-session-2-avignon-en-6694575/",
+   "note": "Open jazz jam session at the AJMi.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Le chemin de Noël en Provence",
+   "venue": "Centre historique, Istres",
+   "category": "family",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "16:30",
+   "url": "https://www.frequence-sud.fr/art-114623-le_chemin_de_noel_en_provence_istres",
+   "note": "Free evening walk through the old town with Provençal Christmas traditions, dance and a 19:00 concert at Notre-Dame de Beauvoir.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Natasha St Pier — concert de Noël",
+   "venue": "Église Saint-Louis, Hyères",
+   "category": "music",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "time": "20:30",
+   "url": "https://www.frequence-sud.fr/art-31519-les_festivites_de_noel_a_hyeres__le_programme_2026_hyeres",
+   "note": "Natasha St Pier concert in the Église Saint-Louis, part of Hyères' Christmas programme.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Les Chérubins gospel à la bougie (Festival Sacrée Musique)",
+   "venue": "Église Saint-Vincent-de-Paul (Les Réformés)",
+   "category": "music",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.frequence-sud.fr/art-114013-les_cherubins_gospel_a_la_bougie_marseille",
+   "note": "Concert gospel aux chandelles par une vingtaine de chanteurs et musiciens, dans le cadre du festival Sacrée Musique (3–13 déc.).",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Petites îles, grands rêves – séance spéciale",
+   "venue": "Le Gyptis",
+   "category": "cinema",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "time": "17:50",
+   "url": "https://cinemalegyptis.org/films/petites-iles-grands-reves/",
+   "note": "Séance spéciale en présence des réalisateurs Martin Kadem et Julien Soncarrieu.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Geographies of Solitude – rencontre",
+   "venue": "Le Gyptis",
+   "category": "cinema",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "time": "19:45",
+   "url": "https://cinemalegyptis.org/films/geographies-of-solitude/",
+   "note": "Film de Jacquelyn Mills suivi d'une rencontre avec la paysagiste Eugénie Denarnaud et le philosophe Matthieu Duperrex, dans le cadre d'un colloque.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "On vient pour la visite – débat",
+   "venue": "Le Gyptis",
+   "category": "cinema",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "16:00",
+   "url": "https://cinemalegyptis.org/films/on-vient-pour-la-visite/",
+   "note": "Projection suivie d'un débat organisé par le collectif d'habitants CHO3.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "CinéFID – Mathieu Amalric : Morceaux choisis",
+   "venue": "FIDMarseille",
+   "category": "cinema",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "20:00",
+   "url": "https://fidmarseille.org/agenda/cinefid-mathieu-amalric",
+   "note": "Mathieu Amalric présente des extraits inédits de ses films en cours et répond au public (14 allée Léon Gambetta, 4 €).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival Trans Gaze : Ecotransféminismes",
+   "venue": "Vidéodrome 2",
+   "category": "talk",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "18:00",
+   "url": "https://www.videodrome2.fr/festival-trans-gaze-ecotransfeminismes/",
+   "note": "Séance-discussion du festival Trans Gaze autour des écotransféminismes, traduite en LSF.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival Trans Gaze : No Ordinary Man + Cherchez le garçon",
+   "venue": "Vidéodrome 2",
+   "category": "cinema",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "16:00",
+   "url": "https://www.videodrome2.fr/festival-trans-gaze-no-ordinary-man-cherchez-le-garcon-lsf/",
+   "note": "Double programme du festival Trans Gaze, séance traduite en LSF.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Gustave Eiffel – En fer et contre tous",
+   "venue": "Théâtre Comœdia, Aubagne",
+   "category": "theatre",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.myprovence.fr/agenda/theatre/aubagne/gustave-eiffel-en-fer-et-contre-tous-theatre",
+   "note": "Alexandre Delimoges's play set during the 1888 workers' strike, months before the Eiffel Tower opens.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Populaire ? Les trésors des collections du Mucem",
+   "venue": "Mucem",
+   "category": "exhibition",
+   "start": "2023-12-13",
+   "end": "2030-09-01",
+   "url": "https://mucem.org/en/expositions/popular/",
+   "confidence": "high",
+   "note": "Long-term display of the Mucem collections, J4 first floor; the Mucem page labels it a permanent exhibition (end date from the PAC agenda).",
+   "region": "marseille"
+  },
+  {
+   "title": "30 ans de collection – La collection et ses invités",
+   "venue": "[mac] Musée d'art contemporain",
+   "category": "exhibition",
+   "start": "2024-10-26",
+   "end": "2026-12-31",
+   "url": "https://musees.marseille.fr/30-ans-de-collection-la-collection-et-ses-invites-collection-permanente",
+   "confidence": "medium",
+   "note": "Hang of the [mac] permanent collection for its 30th anniversary, listed by the Marseille museums as a permanent exhibition with no end date.",
+   "region": "marseille"
+  },
+  {
+   "title": "Les statues de l'escalier de la Gare Saint-Charles",
+   "venue": "Musée d'Histoire de Marseille",
+   "category": "exhibition",
+   "start": "2025-07-02",
+   "end": "2027-01-03",
+   "url": "https://musees.marseille.fr/les-statues-de-lescalier-de-la-gare-saint-charles",
+   "confidence": "high",
+   "note": "Free presentation on the statues of the monumental staircase of Gare Saint-Charles, 2 Jul 2025 to 3 Jan 2027.",
+   "region": "marseille"
+  },
+  {
+   "title": "Marseille vue par les Detaille – 164 ans de photos",
+   "venue": "Musée d'Histoire de Marseille",
+   "category": "exhibition",
+   "start": "2025-10-31",
+   "end": "2027-06-20",
+   "url": "https://musees.marseille.fr/marseille-vue-par-les-detaille-164-ans-de-photos",
+   "confidence": "high",
+   "note": "Three generations of the Detaille photography studio, 1860s to today, from a newly acquired archive; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Méditerranées – Inventions et représentations",
+   "venue": "Mucem",
+   "category": "exhibition",
+   "start": "2025-12-04",
+   "end": "2030-01-04",
+   "url": "https://mucem.org/en/expositions/mediterranean/",
+   "confidence": "medium",
+   "note": "Semi-permanent exhibition (episode 1) on Mediterranean imaginaries from antiquity to today.",
+   "region": "marseille"
+  },
+  {
+   "title": "Amphibie par-ci, par-là",
+   "venue": "Cabane Georgina",
+   "category": "exhibition",
+   "start": "2026-03-28",
+   "end": "2027-03-28",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/amphibie-par-ci-par-la",
+   "confidence": "medium",
+   "note": "14th chapter of the 'Saga de la Cabane Georgina' (2 chemin du Mauvais Pas, 8e): about 50 artists including Gilles Barbier, Gérard Fromanger, Julia Gat and Matthias Olmeta, around the Marseille tarot; free, some periods open access and others by appointment (hours on the venue's social media).",
+   "region": "marseille"
+  },
+  {
+   "title": "100 Years of Cahiers d'Art and LUMA Arles",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-03-31",
+   "url": "https://luma.org/en/arles/whats-on/100-years-of-cahiers-d-art",
+   "confidence": "high",
+   "note": "Exhibition marking the centenary of the Cahiers d'Art review and publishing house founded by Christian Zervos in 1926.",
+   "region": "afield"
+  },
+  {
+   "title": "Camille Henrot — In the Veins",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-04-04",
+   "url": "https://luma.org/en/arles/whats-on/in-the-veins-camille-henrot",
+   "confidence": "high",
+   "note": "Shown in The Tower, Glassroom, level -2; run extended to 4 April 2027.",
+   "region": "afield"
+  },
+  {
+   "title": "Gerhard Richter — Overpainted Photographs",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-01-10",
+   "url": "https://luma.org/en/arles/whats-on/overpainted-photographs-gerhard-richter",
+   "confidence": "high",
+   "note": "Gerhard Richter's small-format photographs overpainted with oil paint, shown at LUMA until 10 January.",
+   "region": "afield"
+  },
+  {
+   "title": "Hans Ulrich Obrist Archives, Chapter 6: Zaha Hadid",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-03-31",
+   "url": "https://luma.org/en/arles/whats-on/archives-zaha-hadid",
+   "confidence": "high",
+   "note": "Sixth chapter of the Hans Ulrich Obrist archive series, devoted to the architect Zaha Hadid.",
+   "region": "afield"
+  },
+  {
+   "title": "Julianknxx — In Search of… Incredible",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-04-04",
+   "url": "https://luma.org/en/arles/whats-on/in-search-of-incredible-julianknxx",
+   "confidence": "medium",
+   "note": "The Tower, Underground level -3; practical info gives 4 April 2027 (artist bio still says January 2027).",
+   "region": "afield"
+  },
+  {
+   "title": "Verena Paravel — Delta",
+   "venue": "LUMA Arles, Parc des Ateliers",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-05-01",
+   "end": "2027-04-04",
+   "url": "https://luma.org/en/arles/whats-on/delta-verena-paravel",
+   "confidence": "high",
+   "note": "Shown in The Tower, East Gallery, level 0; LUMA now lists it to 4 April 2027.",
+   "region": "afield"
+  },
+  {
+   "title": "Napoléon, l'épopée immersive",
+   "venue": "Les Docks Village",
+   "category": "exhibition",
+   "start": "2026-05-06",
+   "end": "2026-12-31",
+   "url": "https://www.napoleonvr.com/city/marseille",
+   "note": "360° virtual-reality experience on the life of Napoleon Bonaparte; 19 €, ages 8 and up, closing 31 Dec.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Art nouveau – Art déco. Marseille au cœur des styles",
+   "venue": "Château Borély",
+   "category": "exhibition",
+   "start": "2026-05-08",
+   "end": "2027-04-25",
+   "url": "https://musees.marseille.fr/art-nouveau-art-deco-marseille-au-coeur-des-styles",
+   "confidence": "high",
+   "note": "About 180 works from 1889 to 1937 on Marseille's Art Nouveau and Art Déco decorative and industrial heritage; 6 €.",
+   "region": "marseille"
+  },
+  {
+   "title": "Par une langue échappée – nouveau parcours des collections",
+   "venue": "Musée Cantini",
+   "category": "exhibition",
+   "start": "2026-05-08",
+   "end": "2027-04-25",
+   "url": "https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-des-collections-modernes-et-contemporaines",
+   "confidence": "high",
+   "note": "New hang of the modern and contemporary collections read from Marseille, its port and its diasporas (Lam, Matta, Baya, Cherkaoui, Choucair, Tàpies, Attia); free.",
+   "region": "marseille"
+  },
+  {
+   "title": "AFRICA – Louisa Babari",
+   "venue": "[mac] Musée d'art contemporain",
+   "category": "exhibition",
+   "start": "2026-05-15",
+   "end": "2027-01-03",
+   "url": "https://musees.marseille.fr/africa-louisa-babari",
+   "confidence": "high",
+   "note": "New works combining photography, visual art and sound, linking Antiquity, North Africa and Berber and Numidian cultures; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Dormir comme le soleil – Adrien Vescovi",
+   "venue": "Centre de la Vieille Charité",
+   "category": "exhibition",
+   "start": "2026-05-16",
+   "end": "2027-01-10",
+   "url": "https://musees.marseille.fr/adrien-vescovi",
+   "confidence": "high",
+   "note": "Site-specific textile installation in the chapel and galleries made from old sheets and natural dyes; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Carte blanche à Ernest Pignon-Ernest – Les Arbrorigènes",
+   "venue": "Musée Ziem, Martigues",
+   "category": "exhibition",
+   "start": "2026-05-23",
+   "end": "2026-12-31",
+   "url": "https://www.myprovence.fr/agenda/exposition/martigues/exposition-carte-blanche-ernest-pignon-ernest-laisser-des-traces",
+   "note": "Carte blanche to Ernest Pignon-Ernest marking sixty years of his work in public space, extended to 31 December 2026 (myprovence and frequence-sud agree).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Rendez-vous manqués ?",
+   "venue": "MAAOA, Centre de la Vieille Charité",
+   "category": "exhibition",
+   "start": "2026-05-28",
+   "end": "2026-12-31",
+   "url": "https://musees.marseille.fr/rendez-vous-manques",
+   "note": "The absence of collection objects lent to other institutions is the exhibition's subject, with a digital trail on the collections, restitution and memory.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Sempé – Rêver le monde",
+   "venue": "Château de la Buzine",
+   "category": "exhibition",
+   "start": "2026-06-26",
+   "end": "2027-03-30",
+   "url": "https://labuzine.marseille.fr/expositions-temporaires/sempe-rever-le-monde",
+   "confidence": "high",
+   "note": "Exhibition on the cartoonist Jean-Jacques Sempé at the Château de la Buzine, 26 Jun 2026 to 30 Mar 2027, €5.",
+   "region": "marseille"
+  },
+  {
+   "title": "Les Choses Divines – Inventaire fantaisiste (Macha Makeïeff)",
+   "venue": "Palais des Papes",
+   "town": "Avignon",
+   "category": "exhibition",
+   "start": "2026-06-27",
+   "end": "2027-01-03",
+   "url": "https://avignon-tourisme.com/en/offres/les-choses-divines-fantasy-inventory-an-exhibition-by-macha-makeieff-avignon-en-6259774",
+   "confidence": "medium",
+   "note": "Theatrical walk-through by Macha Makeïeff with reconstructed stage sets and works from southern collections.",
+   "region": "afield"
+  },
+  {
+   "title": "Alain Clément : exposition d'une donation",
+   "venue": "Carré d'Art",
+   "category": "exhibition",
+   "start": "2026-07-03",
+   "end": "2027-05-31",
+   "url": "https://www.carreartmusee.com/fr/expositions/alain-clement-236",
+   "note": "Collection display of works by Alain Clément given to the museum, on view in the collection galleries.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Paul McCartney photographe, 1963-64 : Eyes of the Storm",
+   "venue": "Musée Granet",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-07-04",
+   "end": "2027-01-03",
+   "url": "https://www.museegranet-aixenprovence.fr/expositions/paul-mccartney-photographe-1963-64-eyes-of-the-storm/",
+   "confidence": "high",
+   "note": "Over 250 photographs taken by McCartney during the Beatles' 1963–64 tour, in its first French showing.",
+   "region": "afield"
+  },
+  {
+   "title": "Saodat Ismailova — Amanat, The Sacred Forest",
+   "venue": "LUMA Arles, Les Forges",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-07-04",
+   "end": "2027-01-10",
+   "url": "https://luma.org/en/arles/whats-on/amanat",
+   "confidence": "high",
+   "note": "Film installation by the Uzbek artist Saodat Ismailova, shown in Les Forges.",
+   "region": "afield"
+  },
+  {
+   "title": "Stan Douglas — Bodies Never Lie",
+   "venue": "LUMA Arles, La Mécanique Générale",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-07-04",
+   "end": "2027-01-10",
+   "url": "https://luma.org/en/arles/whats-on/bodies-never-lie",
+   "confidence": "high",
+   "note": "Video installation and photography by the Canadian artist Stan Douglas.",
+   "region": "afield"
+  },
+  {
+   "title": "Rashid Johnson",
+   "venue": "Château La Coste, Auditorium Oscar Niemeyer",
+   "town": "Le Puy-Sainte-Réparade",
+   "category": "exhibition",
+   "start": "2026-07-05",
+   "end": "2027-01-17",
+   "url": "https://chateau-la-coste.com/fr/actualites/expo-rashid-johnson-sheree-hovsepian.html",
+   "confidence": "high",
+   "note": "Paintings, new sculptures including bronzes made for the estate, and a film filling the Auditorium Oscar Niemeyer.",
+   "region": "afield"
+  },
+  {
+   "title": "Sean Scully — Stack",
+   "venue": "Château La Coste",
+   "category": "exhibition",
+   "start": "2026-08-23",
+   "end": "2027-01-31",
+   "url": "https://chateau-la-coste.com/fr/actualites/expo-stack-scully.html",
+   "note": "First showing of Scully's recent Stack series in the Galerie des Anciens Chais, alongside the painting Cactus and recent prints.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "La Saison du dessin 2026",
+   "venue": "Château de Servières and partner venues",
+   "category": "festival",
+   "start": "2026-08-28",
+   "end": "2026-12-31",
+   "url": "https://p-a-c.fr/les-membres/chateau-de-servieres/festivals/la-saison-du-dessin-2026",
+   "note": "Autumn season devoted to contemporary drawing coordinated by the Château de Servières, running from the Paréidolie fair (28 August) to 31 December with exhibitions in Marseille and the region, including DÉJÀ – À l'heure du dessin, 13e temps (to 12 December).",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "L'Art de grandir – Visages d'enfants",
+   "venue": "Préau des Accoules – Musée des enfants",
+   "category": "family",
+   "start": "2026-09-01",
+   "end": "2026-12-31",
+   "url": "https://musees.marseille.fr/lart-de-grandir-visages-denfants-dans-les-collections-des-musees-de-marseille",
+   "confidence": "high",
+   "note": "Depictions of children from Antiquity to today drawn from the city's museum collections, shown at the children's museum; visits are by reservation only (Tue–Sat 10:00 and 14:00), free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Mister Freeze",
+   "venue": "L'Aérosol – La Tulipe (15e)",
+   "category": "exhibition",
+   "start": "2026-09-12",
+   "end": "2026-12-20",
+   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/mister-freeze-marseille-15eme-fr-6659647/",
+   "confidence": "medium",
+   "note": "First Marseille edition of the Mister Freeze graffiti and street-art festival, made with local artists Nyota and Braga: murals and installations on more than 1,500 m² of walls in the former La Tulipe soap factory (5 bd Romieu, 15e); Sat 11am–10pm and Sun 11am–8pm, €5.",
+   "region": "marseille"
+  },
+  {
+   "title": "NOUS, Sorcière & Sauvage",
+   "venue": "Archives et Bibliothèque départementales Gaston Defferre",
+   "category": "exhibition",
+   "start": "2026-09-16",
+   "end": "2027-03-13",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/exposition-nous-sorciere-sauvage",
+   "confidence": "high",
+   "note": "130 works by ten artists (Charles Fréger, Julien Salaud, Edi Dubien, Katia Bourdarel, Anaïs Tondeur…) on the witch and the wild man, curated by Céline du Chéné; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Marie de Villepin — Chimera",
+   "venue": "Château La Coste, Pavillon Renzo Piano",
+   "category": "exhibition",
+   "start": "2026-09-19",
+   "end": "2027-01-22",
+   "url": "https://chateau-la-coste.com/fr/actualites/expo-marie-de-villepin.html",
+   "note": "Exhibition of works by Marie de Villepin in the Pavillon Renzo Piano, 19 September 2026 to 22 January 2027.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Voix Publiques – Louisa Babari",
+   "venue": "[mac], Vieille Charité, Cantini, CIPM",
+   "category": "exhibition",
+   "start": "2026-09-19",
+   "end": "2027-01-03",
+   "url": "https://musees.marseille.fr/voix-publiques-louisa-babari",
+   "confidence": "high",
+   "note": "Outdoor sound installation of poetry by African and diaspora artists across four sites; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Dans les collections : Richard Tuttle, La délicatesse du monde / Richard Long, Au-delà du paysage",
+   "venue": "Collection Lambert",
+   "town": "Avignon",
+   "category": "exhibition",
+   "start": "2026-09-23",
+   "end": "2027-01-03",
+   "url": "https://collectionlambert.com/exposition/recollection/",
+   "confidence": "medium",
+   "note": "Two collection displays devoted to Richard Tuttle and Richard Long, recalling Yvon Lambert's early support for American and British artists; the museum's page gives only the 23 September opening, the Vaucluse tourism listing gives 3 January 2027 as the end.",
+   "region": "afield"
+  },
+  {
+   "title": "Au cœur de la Provence – Collection FRAOP",
+   "venue": "Musée Regards de Provence",
+   "category": "exhibition",
+   "start": "2026-09-26",
+   "end": "2027-03-28",
+   "url": "https://www.museeregardsdeprovence.com/exposition/au-coeur-de-la-provence",
+   "confidence": "high",
+   "note": "About sixty paintings (1840–1950) of Provençal landscape, ports and daily life.",
+   "region": "marseille"
+  },
+  {
+   "title": "Écho et Zéphyr",
+   "venue": "Collection Lambert",
+   "category": "exhibition",
+   "start": "2026-09-26",
+   "end": "2027-01-03",
+   "url": "https://collectionlambert.com/exposition/festival-cest-pas-du-luxe/",
+   "note": "Exhibition presented as part of the festival C'est pas du Luxe !, on view until 3 January 2027.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Défi Dino Dessins",
+   "venue": "Muséum d'histoire naturelle",
+   "category": "family",
+   "start": "2026-09-29",
+   "end": "2027-04-11",
+   "url": "https://musees.marseille.fr/defi-dino-dessins",
+   "confidence": "high",
+   "note": "Free young-audience exhibition at the Muséum, shown alongside Dinosaures de Provence, 29 Sep 2026 to 11 Apr 2027.",
+   "region": "marseille"
+  },
+  {
+   "title": "Regards Croisés – collection photographique",
+   "venue": "Musée Regards de Provence",
+   "category": "exhibition",
+   "start": "2026-10-01",
+   "end": "2027-04-07",
+   "url": "https://www.museeregardsdeprovence.com/exposition/regards-croises",
+   "confidence": "high",
+   "note": "29 photographers from the collection on Marseille, the Mediterranean, landscape and the body.",
+   "region": "marseille"
+  },
+  {
+   "title": "(Dé)jouer les mondes",
+   "venue": "Grenier à sel",
+   "town": "Avignon",
+   "category": "exhibition",
+   "start": "2026-10-03",
+   "end": "2027-01-17",
+   "url": "https://www.frequence-sud.fr/art-109009-la_biennale_des_imaginaires_numeriques_revient_en_grand_cet_automne_bouches_du_rhone",
+   "confidence": "medium",
+   "note": "Avignon exhibition of the Chroniques biennale at the Grenier à sel digital-arts centre.",
+   "region": "afield"
+  },
+  {
+   "title": "Éclats d'âmes",
+   "venue": "Bonisson Art Center",
+   "town": "Rognes",
+   "category": "exhibition",
+   "start": "2026-10-03",
+   "end": "2027-01-31",
+   "url": "https://p-a-c.fr/les-membres/bonisson-art-center/evenements/eclats-d-ames",
+   "confidence": "medium",
+   "note": "Exhibition at the Bonisson Art Center, 3 Oct 2026–31 Jan 2027 (PAC network listing).",
+   "region": "afield"
+  },
+  {
+   "title": "Dinosaures de Provence",
+   "venue": "Muséum d'histoire naturelle",
+   "category": "family",
+   "start": "2026-10-10",
+   "end": "2027-06-20",
+   "url": "https://musees.marseille.fr/dinosaures-de-provence",
+   "confidence": "high",
+   "note": "Family exhibition on the dinosaurs that lived in Provence 73 million years ago, at the Palais Longchamp (6 € / 3 €, free first Sunday of the month).",
+   "region": "marseille"
+  },
+  {
+   "title": "Julio González — Dessiner dans l'espace",
+   "venue": "Château La Coste, Galerie Bastide",
+   "town": "Le Puy-Sainte-Réparade",
+   "category": "exhibition",
+   "start": "2026-10-10",
+   "end": "2027-01-31",
+   "url": "https://chateau-la-coste.com/fr/actualites/expo-julion-gonzalez.html",
+   "confidence": "high",
+   "note": "Julio González sculpture and drawing show in the Galerie Bastide; the estate's exhibitions page gives 10 Oct 2026 – 31 Jan 2027.",
+   "region": "afield"
+  },
+  {
+   "title": "Mina H. contre Dracula",
+   "venue": "American Gallery, Malmousque",
+   "category": "exhibition",
+   "start": "2026-10-11",
+   "end": "2027-04-11",
+   "url": "https://p-a-c.fr/les-membres/american-gallery/evenements/mina-h-contre-dracula",
+   "confidence": "high",
+   "note": "Deprez / Pazzottu, 2026.",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival d'Hyères, 41e édition — expositions",
+   "venue": "Villa Noailles",
+   "town": "Hyères",
+   "category": "festival",
+   "start": "2026-10-15",
+   "end": "2027-02-28",
+   "url": "https://villanoailles.com/en/festivals/41e-festival-international-de-mode-de-photographie-et-d-accessoires-hyeres",
+   "confidence": "high",
+   "note": "Exhibitions of the fashion, photography and accessories festival (juries led by Chemena Kamali, Camille Vivier, Cecilie Bahnsen) including Sébastien Meunier 'Re·Authored' and Noémie Ninot '22 Loggerstraat, Zaandam', open to 28 February.",
+   "region": "afield"
+  },
+  {
+   "title": "Le voyage du Cachemire",
+   "venue": "Musée de la Mode et du Costume Fragonard",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-10-17",
+   "end": "2027-01-03",
+   "url": "https://www.myprovence.fr/ca-s-agite-dans-le-local/a-moi-la-culture/top/arles/arles-cet-automne-3-expos-glisser-dans-votre-agenda",
+   "confidence": "medium",
+   "note": "Traces the boteh (paisley) motif from northern India to Provençal costume, with newly acquired and previously unseen pieces.",
+   "region": "afield"
+  },
+  {
+   "title": "Where Landscape Become Colour — Mit Jai Inn, Parvit Pichienrangsan, Apichaya Wannakit",
+   "venue": "Château La Coste, Galerie Richard Rogers",
+   "category": "exhibition",
+   "start": "2026-10-17",
+   "end": "2027-01-17",
+   "url": "https://chateau-la-coste.com/en/art-architecture/exhibitions.html",
+   "note": "Group show of three Thai painters in the Galerie Richard Rogers; the estate's exhibitions page gives the run as 17 Oct 2026 – 17 Jan 2027 (end dates were swapped with González).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "39e Festival Les Instants Vidéo",
+   "venue": "Friche la Belle de Mai + Vidéodrome 2 and others",
+   "category": "festival",
+   "start": "2026-10-22",
+   "end": "2027-01-17",
+   "time": "14:00",
+   "url": "https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/",
+   "confidence": "medium",
+   "note": "Video-art and digital-poetry festival; the festival days ran 22–25 Oct, and its exhibition 'Ce que nous voyons nous regarde' remains open at the Friche in the afternoons, 14:00–19:00.",
+   "region": "marseille"
+  },
+  {
+   "title": "Ce que nous voyons nous regarde",
+   "venue": "Friche la Belle de Mai – La Tour",
+   "category": "exhibition",
+   "start": "2026-10-24",
+   "end": "2027-01-17",
+   "url": "https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/",
+   "confidence": "high",
+   "note": "39th Instants Vidéo: 16 video installations from eight Mediterranean countries on images, silenced archives and erased names; free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Chroniques – Biennale des Imaginaires Numériques 2026 : Résistances",
+   "venue": "Friche la Belle de Mai, Aix-en-Provence and other venues",
+   "category": "festival",
+   "start": "2026-10-24",
+   "end": "2027-01-17",
+   "url": "https://chroniques-biennale.org/",
+   "confidence": "high",
+   "note": "5th edition on resistance, hacktivism and digital disobedience; Marseille venues: Vieille Charité (Souffles terrestres), Friche la Belle de Mai (Désobéir à l'ère numérique, Cartographie sensible), Medusa (Fêlures); Aix shows open 30 Oct; closing night Sat 16 Jan.",
+   "region": "marseille"
+  },
+  {
+   "title": "Manger les images",
+   "venue": "Mucem",
+   "category": "exhibition",
+   "start": "2026-10-28",
+   "end": "2027-04-12",
+   "url": "https://mucem.org/en/expositions/the-taste-of-images/",
+   "confidence": "high",
+   "note": "Curated by Jérémie Koering and Raphaël Bories (J4, level 2): the ingestion of images from metaphorical absorption to literal eating, about 435 works, 250 from the Mucem collections.",
+   "region": "marseille"
+  },
+  {
+   "title": "Fables of Faubus – Paul Reas",
+   "venue": "Centre Photographique Marseille",
+   "category": "exhibition",
+   "start": "2026-10-30",
+   "end": "2027-01-30",
+   "url": "https://p-a-c.fr/les-membres/centre-photographique-marseille/evenements/fables-of-faubus-paul-reas",
+   "confidence": "high",
+   "note": "British documentary photographer Paul Reas on how deindustrialisation, neoliberalism and consumerism reshaped social life; opening Fri 30 Oct 18h.",
+   "region": "marseille"
+  },
+  {
+   "title": "Fabulations – reprendre la parole, réinventer le langage",
+   "venue": "21 bis Mirabeau",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-10-30",
+   "end": "2027-01-17",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
+   "confidence": "medium",
+   "note": "Interactive video installation in the Chroniques biennale, Wed–Sun 11:30–18:30; opening Friday 30 Oct at 18:00.",
+   "region": "afield"
+  },
+  {
+   "title": "La structure des voix",
+   "venue": "Musée des Tapisseries",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-10-30",
+   "end": "2027-01-17",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
+   "confidence": "medium",
+   "note": "Sound installation in the Chroniques biennale at the Palais de l'Archevêché; daily except Tuesday 10:00–12:30 and 13:30–17:00.",
+   "region": "afield"
+  },
+  {
+   "title": "Voix méditerranéennes",
+   "venue": "Musée du Pavillon de Vendôme",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-10-30",
+   "end": "2027-01-17",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/chroniques-ouverture-biennale-des-imaginaires-numeriques-aix-en-provence-fr-6704979/",
+   "confidence": "medium",
+   "note": "Video installation in the Chroniques biennale; daily except Tuesday 10:00–12:30 and 13:30–17:00.",
+   "region": "afield"
+  },
+  {
+   "title": "La responsabilité des rêves – Sacha Rey",
+   "venue": "3 bis F – Centre d'arts contemporains",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-10-31",
+   "end": "2027-03-20",
+   "url": "https://p-a-c.fr/les-membres/3-bis-f/evenements/sacha-rey-la-responsabilite-des-reves",
+   "confidence": "medium",
+   "note": "Video installation in the Chroniques biennale at the 3 bis F (Montperrin hospital site), Tue–Sat 14:00–18:00; opening 30 Oct 17:00–22:00.",
+   "region": "afield"
+  },
+  {
+   "title": "Défense d'effacer",
+   "venue": "MAV PACA – Maison de l'Architecture et de la Ville",
+   "category": "exhibition",
+   "start": "2026-11-02",
+   "end": "2026-12-18",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/defense-deffacer",
+   "confidence": "high",
+   "note": "Temporary urban posters, banners and tags on housing rights and anti-gentrification, reactivated and reprinted, co-produced with researcher Angéline Capon (ensa•m / amU); Mon–Fri 9:00–13:00 and 14:00–17:00, free.",
+   "region": "marseille"
+  },
+  {
+   "title": "Henri Cartier-Bresson",
+   "venue": "Caumont Centre d'Art",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-11-05",
+   "end": "2027-03-21",
+   "url": "https://www.caumont-centredart.com/en/henri-cartier-bresson",
+   "confidence": "high",
+   "note": "Curated by Clément Chéroux, more than 200 photographs tracing Cartier-Bresson's travels across Europe through the 20th century.",
+   "region": "afield"
+  },
+  {
+   "title": "Sur les traces de Vasarely",
+   "venue": "Fondation Vasarely",
+   "town": "Aix-en-Provence",
+   "category": "exhibition",
+   "start": "2026-11-06",
+   "end": "2026-12-16",
+   "url": "https://www.fondationvasarely.org/events/novembre-2026/",
+   "confidence": "high",
+   "note": "Group show of works by young artists and students from Pécs and Aix-en-Provence, 6 November to 16 December 2026.",
+   "region": "afield"
+  },
+  {
+   "title": "Une brève histoire du même",
+   "venue": "Collection Lambert",
+   "town": "Avignon",
+   "category": "exhibition",
+   "start": "2026-11-06",
+   "end": "2027-02-28",
+   "url": "https://collectionlambert.com/exposition/une-breve-histoire-du-meme/",
+   "confidence": "high",
+   "note": "Curatorial residency by Bruno Marchand drawing on the collection; opening Thursday 5 November at 18:00.",
+   "region": "afield"
+  },
+  {
+   "title": "Collection photographique & Jacqueline Salmon — nouvel accrochage",
+   "venue": "Musée Réattu",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-11-07",
+   "end": "2027-03-28",
+   "url": "https://www.myprovence.fr/agenda/exposition/arles/le-musee-arlesien-de-la-photographie-nouvel-accrochage-des",
+   "confidence": "medium",
+   "note": "New hang of the museum's photography collection (over 200 prints by some fifty photographers) with Jacqueline Salmon's Arles skies and Roman crypts in the Galerie gothique.",
+   "region": "afield"
+  },
+  {
+   "title": "Malices et simulacres",
+   "venue": "Polaris, centre d'art (Istres)",
+   "category": "exhibition",
+   "start": "2026-11-07",
+   "end": "2027-01-31",
+   "url": "https://p-a-c.fr/les-membres/polaris-centre-d-art-metropole-aix-marseille-provence/evenements/malices-et-simulacres",
+   "note": "New exhibition at the Polaris art centre (Istres), 7 Nov 2026 to 31 Jan 2027 (PAC agenda).",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Marie-Ange Guilleminot — MA, l'espace qui relie",
+   "venue": "Carré d'Art",
+   "town": "Nîmes",
+   "category": "exhibition",
+   "start": "2026-11-07",
+   "end": "2027-03-14",
+   "url": "https://www.carreartmusee.com/fr/expositions/prochainement/",
+   "confidence": "high",
+   "note": "Retrospective of the French artist and performer from the 1980s to today, combining sculpture, installation, performance, video and drawing; opening 6 November at 18:00.",
+   "region": "afield"
+  },
+  {
+   "title": "L'Horizon de Khéops",
+   "venue": "Les Terrasses du Port",
+   "category": "exhibition",
+   "start": "2026-11-09",
+   "end": "2027-03-07",
+   "url": "https://eclipso-entertainment.com/marseille/horizon-de-kheops/",
+   "note": "Immersive virtual-reality expedition inside the Great Pyramid of Khufu, at level -1 of the shopping centre; 29,50 €, ages 8 and up.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Dominique Angel – J.C. Ruggirello",
+   "venue": "Galerie Béa-Ba",
+   "category": "exhibition",
+   "start": "2026-11-12",
+   "end": "2026-12-19",
+   "url": "https://www.galeriebeaba.com/en-cours",
+   "confidence": "high",
+   "note": "Two-person show of recent sculpture by Dominique Angel (flat polychrome sculpture projects) and guest J.C. Ruggirello (Galerie Papillon, Paris). Vernissage Thu 12 Nov, 18h–20h30, with the artists. Thu–Sat 14h30–18h30, 25 rue Consolat.",
+   "region": "marseille"
+  },
+  {
+   "title": "Exposition des artistes des Ateliers de la Ville de Marseille",
+   "venue": "Château de Servières & Vidéochroniques",
+   "category": "exhibition",
+   "start": "2026-11-12",
+   "end": "2027-01-26",
+   "url": "https://p-a-c.fr/les-membres/chateau-de-servieres/evenements/exposition-collective-des-artistes-des-ateliers-de-la-ville-de-marseille",
+   "note": "Collective show in two parts (Château de Servières 12 Nov–26 Jan, Vidéochroniques 13 Nov–23 Jan) of artists hosted by the City's Ateliers d'Artistes programme: Kiana Hubert Low, Elias Kurdy, Adrien Menu, Elvire Ménétrier, Anastasia Simonin, Kazuo Yagi Marsden and Louise-Susan Nicollon des Abbayes.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Group Show #1 — Les cœurs brisé·es ont la couleur des fleurs qu'on ne cueille pas",
+   "venue": "MadmaX",
+   "category": "exhibition",
+   "start": "2026-11-13",
+   "end": "2026-12-19",
+   "url": "https://madmax.art/group-show-1-les-c-urs-brise-es-ont-la-couleur-des-fleurs-qu-on-ne-cueille-pas-13-november-19-december-2026",
+   "note": "Group show with Lucile Boutin, Lisa Bravi, Matouš Háša, Garance Matton, Giancarlo Pirelli, Pam Puck, Anastasia Simonin & Kazuo Yagi Marsden, Victor Siret and Sonja Yakovleva; no vernissage date or opening hours published.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Marché de Noël d'Aix-en-Provence – Les Chalets",
+   "venue": "Cours Mirabeau, Aix-en-Provence",
+   "category": "family",
+   "start": "2026-11-13",
+   "end": "2026-12-31",
+   "url": "https://www.aixenprovencetourism.com/en/fiche/marche-de-noel-d-aix-en-provence-les-chalets-5471241",
+   "note": "Christmas-market chalets on the Cours Mirabeau from 13 November to 31 December, alongside the Foire aux santons held over the same dates.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Quartiers Nord – Pierre Mazzella",
+   "venue": "Pôle Chezanne (L'Estaque)",
+   "category": "exhibition",
+   "start": "2026-11-14",
+   "end": "2026-12-19",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/quartiers-nord",
+   "note": "Acrylic paintings by Pierre Mazzella, who grew up in the Quartiers Nord, on anger and a changing society; open Thursday, Friday and weekends 11h–19h30, free.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Salon international des santonniers",
+   "venue": "Chapelle Sainte-Anne, Arles",
+   "category": "exhibition",
+   "start": "2026-11-14",
+   "end": "2027-01-10",
+   "url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/le-salon-des-santonniers-arles-fr-4224962/",
+   "note": "Santon makers' salon founded in 1958, held at the Chapelle Sainte-Anne from 14 November to 10 January as part of the Calend'Arles Christmas season.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "224e Foire aux santons et aux crèches de Marseille",
+   "venue": "Quai du Port, Vieux-Port",
+   "category": "festival",
+   "start": "2026-11-14",
+   "end": "2027-01-03",
+   "time": "10:00",
+   "url": "https://www.myprovence.fr/agenda/foire-salon/marseille/224e-foire-aux-santons-et-aux-creches-de-marseille",
+   "confidence": "high",
+   "note": "Provençal santon-makers' fair held since 1803, free entry, daily from 10:00 to 19:00 (20:00 Fri–Sat per myprovence); official inauguration Sun 15 Nov at 12:00 after the santonniers' mass at 10:30 at Saint-Ferréol les Augustins.",
+   "region": "marseille"
+  },
+  {
+   "title": "La Commission d'enquête",
+   "venue": "Mucem",
+   "category": "talk",
+   "start": "2026-11-14",
+   "end": "2027-03-13",
+   "time": "14:00",
+   "url": "https://mucem.org/evenement/la-commission-denquete/",
+   "note": "Free Saturday afternoon workshops (14:00–18:00, MucemLab, Fort Saint-Jean) on debate and public speaking tied to Les Procès du siècle, with sessions on 21 Nov, 5 and 12 Dec; participants may present testimonies at the Monday evening trial sessions (20 people, booking at reservation@mucem.org).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Pulsations ! Entrez dans la danse",
+   "venue": "Mucem",
+   "category": "dance",
+   "start": "2026-11-14",
+   "end": "2027-03-13",
+   "time": "14:30",
+   "url": "https://mucem.org/en/temps-fort/pulsations-enter-the-dance/",
+   "confidence": "high",
+   "note": "Saturday-afternoon introductory dance workshops for beginners (14:30-17:00), developed with Les Suds, Arles and with the Ballet national de Marseille: Gaga (14 Nov), coupé-décalé (21 Nov), Tunisian traditional dance (28 Nov), contemporary with Nawal Aït Benalla (5 Dec), contemporary and Georgian traditions with Natia Chikvaidze (12 Dec), dabké with Mohanad Smama (19 Dec); series continues to 13 Mar 2027.",
+   "region": "marseille"
+  },
+  {
+   "title": "Les Procès du siècle #6 – À notre humanité !",
+   "venue": "Mucem",
+   "category": "talk",
+   "start": "2026-11-16",
+   "end": "2026-12-14",
+   "time": "19:00",
+   "url": "https://mucem.org/en/temps-fort/trials-of-the-century-to-our-humanity/",
+   "confidence": "high",
+   "note": "Sixth season of the Mucem's Monday-evening mock-trial debates (auditorium, 19:00–20:30, free): 16 Nov communication and debate, 23 Nov media pluralism, 7 Dec human trafficking and slavery, 14 Dec « IA, on n'arrête (pas) le progrès »; hosted by Nora Hamadi and François Saltiel; the season continues to 15 Mar 2027.",
+   "region": "marseille"
+  },
+  {
+   "title": "130 messages et une colère",
+   "venue": "La Compagnie, lieu de création",
+   "category": "exhibition",
+   "start": "2026-11-18",
+   "end": "2026-12-19",
+   "url": "https://p-a-c.fr/les-membres/la-compagnie-lieu-de-creation/evenements/130-messages-et-une-colere-exposition-des-ateliers-de-la-compagnie",
+   "confidence": "high",
+   "note": "Group exhibition of work from La Compagnie's year-round workshops with Belsunce residents, on manual skill and unrecognised everyday work; participants include Cathryn Boch, Dalila Mahdjoub, Raed Issa and Paul-Emmanuel Odin. No vernissage date published; opens Wed 18 Nov. Wed–Sat 14h–19h, 19 rue Francis de Pressensé.",
+   "region": "marseille"
+  },
+  {
+   "title": "Clément Petibon",
+   "venue": "Nendo Galerie",
+   "category": "exhibition",
+   "start": "2026-11-19",
+   "end": "2027-01-16",
+   "url": "https://p-a-c.fr/les-membres/nendo-galerie/evenements/clement-petibon",
+   "note": "Clément Petibon solo show at the ceramics and sculpture gallery, 31 rue Sylvabelle (6e).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Ruminations – Daria Krotova",
+   "venue": "Le 33 (fonds Carta)",
+   "category": "exhibition",
+   "start": "2026-11-20",
+   "end": "2027-01-21",
+   "url": "https://p-a-c.fr/les-membres/le-33/evenements/ruminations",
+   "note": "Installation of sculptures and drawings by Daria Krotova, taking William Blake's illustrations for Milton's Paradise Lost as its starting point; organic forms spread through the space. Vernissage Thu 19 Nov, 18h–21h. Free, visits by appointment only (33 rue Saint-Jacques, 6e).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Under Pressure",
+   "venue": "Double V Gallery",
+   "category": "exhibition",
+   "start": "2026-11-20",
+   "end": "2027-01-30",
+   "url": "https://p-a-c.fr/les-membres/double-v-gallery/evenements/under-pressure",
+   "note": "Group show with Maty Biayenda, Elvire Bonduelle, B.D. Graft, Alice Guittard, Thomas Mailaender, Francis Picabia, Maximilien Pellet, Pace Taylor, Sophie Vallance Cantor and Arsène Welkin at 28 rue Saint-Jacques (6e). Vernissage Thu 19 Nov, 18h. Free.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Moissons – Le Musée imaginaire, c'est l'esprit des artistes",
+   "venue": "Fondation Vincent van Gogh Arles",
+   "town": "Arles",
+   "category": "exhibition",
+   "start": "2026-11-22",
+   "end": "2027-04-04",
+   "url": "https://www.fondation-vincentvangogh-arles.org/exposition/moissons-le-musee-imaginaire-cest-lesprit-des-artistes/",
+   "confidence": "high",
+   "note": "Van Gogh shown with Tatiana Trouvé, Fiona Tan, Ryan Gander, Matt Mullican and others around Malraux's 'musée imaginaire'; the Fondation is closed until 21 November while it is installed.",
+   "region": "afield"
+  },
+  {
+   "title": "Costumes de scènes – Voyage à fleur de peaux #1/4",
+   "venue": "KLAP Maison pour la danse",
+   "category": "exhibition",
+   "start": "2026-11-23",
+   "end": "2027-06-04",
+   "url": "https://www.kelemenis.fr/fr/les-expositions/1748/costumes-de-scenes",
+   "confidence": "medium",
+   "note": "First of four exhibition chapters for Kelemenis & cie's 40th season showing stage costumes by Agatha Ruiz de la Prada and Philippe Combeau for Pasodoble, Henriette & Matisse and Collector, before their donation to the CNCS in Moulins; opening evening 23 Nov 18:00, final parade 4 June 2027.",
+   "region": "marseille",
+   "time": "18:00"
+  },
+  {
+   "title": "6 + (1+1+1) / Morellet mis à neuf",
+   "venue": "[mac] Musée d'art contemporain",
+   "category": "exhibition",
+   "start": "2026-11-26",
+   "end": "2028-01-30",
+   "url": "https://musees.marseille.fr/morellet",
+   "confidence": "high",
+   "note": "Free new presentation on François Morellet at the [mac], 26 Nov 2026 to 30 Jan 2028.",
+   "region": "marseille"
+  },
+  {
+   "title": "Le mauvais œil 89 : Daisuke Ichiba",
+   "venue": "Le Dernier Cri, Friche la Belle de Mai",
+   "category": "exhibition",
+   "start": "2026-11-26",
+   "end": "2027-01-25",
+   "url": "https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/",
+   "confidence": "high",
+   "note": "89th 'Mauvais œil' show at Le Dernier Cri's gallery: drawings by Tokyo artist Daisuke Ichiba (b. 1963), between manga, underground comics and dark poetry; free, Mon–Thu 10–12 and 14–17, Fri 10–18, Sat–Sun 14–17.",
+   "region": "marseille"
+  },
+  {
+   "title": "Ecologia de Guerrilha – Alex Oliveira",
+   "venue": "Friche la Belle de Mai",
+   "category": "exhibition",
+   "start": "2026-11-27",
+   "end": "2027-01-16",
+   "url": "https://www.lafriche.org/evenements/guerrilha-ecologica/",
+   "note": "Photo exhibition from Alex Oliveira's residency, using discarded electronics and urban plants to show the physical costs of the digital world; Galerie La Salle des machines, free.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "La Maison Diamantée, témoin du quartier Saint-Jean",
+   "venue": "Maison Diamantée",
+   "category": "exhibition",
+   "start": "2026-11-27",
+   "end": "2027-05-23",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/festival-dhistoire-de-marseille-premiere-edition-2026",
+   "note": "Photographs and models tracing the north shore of the Vieux-Port from its history through its destruction in 1943 to its reconstruction, opened for the Festival d'Histoire de Marseille; free.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Marseille, porte du monde ?",
+   "venue": "Musée d'Histoire de Marseille",
+   "category": "exhibition",
+   "start": "2026-11-27",
+   "end": "2027-05-23",
+   "url": "https://musees.marseille.fr/marseille-porte-du-monde",
+   "confidence": "high",
+   "note": "Free exhibition inaugurating the museum's new photography space, with photographs by Pierre Ciot, Robert Terzian, Mathieu Do Duc and Alain Sauvan; opens 27 Nov 2026 with the Festival d'Histoire de Marseille.",
+   "region": "marseille"
+  },
+  {
+   "title": "Nous, Marseillais de Bassens 2",
+   "venue": "Musée d'Histoire de Marseille",
+   "category": "exhibition",
+   "start": "2026-11-27",
+   "end": "2027-05-23",
+   "url": "https://musees.marseille.fr/nous-marseillais-de-bassens-2",
+   "confidence": "high",
+   "note": "Second photographic chapter on the residents of the Bassens housing estate, free exhibition from 27 Nov 2026 to 23 May 2027.",
+   "region": "marseille"
+  },
+  {
+   "title": "Noël à Aix 2026",
+   "venue": "Centre-ville, Aix-en-Provence",
+   "category": "festival",
+   "start": "2026-11-28",
+   "end": "2027-01-03",
+   "url": "https://www.aixenprovencetourism.com/en/events/christmas-in-aix-en-provence",
+   "note": "Festivities open on 28 November with projection mapping on the Halle aux Grains at 17:30 and the lighting of the Cours Mirabeau at 18:00, then run to 3 January with the Advent-calendar projections (1–24 Dec), the Pegoulado (12 Dec), the Bravade calendale (13 Dec) and the Veillée calendale (19 Dec).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Le Noël Marseillais – Marché de Noël",
+   "venue": "Quai de la Fraternité, Vieux-Port",
+   "category": "festival",
+   "start": "2026-11-28",
+   "end": "2027-01-03",
+   "time": "10:30",
+   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/",
+   "confidence": "medium",
+   "note": "City Christmas market, daily 10:30–20:00 (21:00 Fri–Sat), free. Sat 28 Nov: illuminations switch-on and aerial show Nexus by Compagnie Zenit in front of the Hôtel de Ville; Sat 12 Dec: surprise concert at the Hôtel de Ville, pedestrianised centre, luge run and ice rink open at the J4 (to 3 Jan); Sat 19 Dec: drone show and fireworks over the Vieux-Port. Full programme still to be published on 4 Nov.",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival Tous en Sons ! 2026",
+   "venue": "Mucem, La Criée, Opéra, Le Silo, Cité de la Musique and other venues",
+   "category": "festival",
+   "start": "2026-12-01",
+   "end": "2026-12-23",
+   "url": "https://tousensons.fr/",
+   "confidence": "high",
+   "note": "8th edition of the young-audience music festival: 12 public shows, 1–23 Dec, in ten Marseille venues (La Criée, Le Silo, Opéra, Mucem, Cité de la Musique, Théâtre Massalia and others) and in Lourmarin, La Tour-d'Aigues, Venelles and Pertuis; opens with Le Carnaval des animaux at La Criée on 1 Dec.",
+   "region": "marseille"
+  },
+  {
+   "title": "Calendrier de l'Avent — spectacle de projection",
+   "venue": "Place de l'Hôtel de Ville, Aix-en-Provence",
+   "category": "family",
+   "start": "2026-12-01",
+   "end": "2026-12-24",
+   "time": "18:00",
+   "url": "https://www.aixenprovencetourism.com/en/events/christmas-in-aix-en-provence",
+   "note": "Five-minute projection show on the Halle aux Grains every evening from 1 to 24 December at 18:00, 19:00 and 20:00.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Un noël au Divadlo",
+   "venue": "Divadlo Théâtre",
+   "category": "festival",
+   "start": "2026-12-03",
+   "end": "2026-12-30",
+   "url": "https://divadlo-theatre.fr/festival/week-end-noel/",
+   "note": "Divadlo Théâtre's Christmas festival of 14 children's shows (Noël à la fête foraine, Greli grelo, Au creux de l'hiver, Casse-Noisette, Alice au pays des merveilles, etc.) running through December at 69 rue Sainte-Cécile.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Les Calend'Arles",
+   "venue": "Centre-ville",
+   "town": "Arles",
+   "category": "festival",
+   "start": "2026-12-04",
+   "end": "2026-12-30",
+   "url": "https://www.myprovence.fr/agenda/festival/arles/les-calendarles",
+   "confidence": "medium",
+   "note": "City of Arles Christmas season programme, daily from 4 to 30 December; the detailed programme (including the Drôles de Noëls street-arts days) was still awaiting validation on the listing.",
+   "region": "afield"
+  },
+  {
+   "title": "Noëlisation 12",
+   "venue": "Espace d'exposition GT (à l'Atelier Séruse)",
+   "category": "exhibition",
+   "start": "2026-12-04",
+   "end": "2027-01-08",
+   "url": "https://p-a-c.fr/les-membres/espace-d-exposition-gt/evenements/noelisation-12",
+   "note": "Espace GT's annual end-of-year group exhibition, held off-site at Atelier Séruse (25 rue d'Isoard, 1er), curated by Antje Poppinga. No vernissage date published; opens Fri 4 Dec. Thu–Sat 15h–19h.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Agenda – Paul Cox",
+   "venue": "Studio Fotokino",
+   "category": "exhibition",
+   "start": "2026-12-05",
+   "end": "2027-02-20",
+   "url": "https://fotokino.org/en/agenda/agenda-paul-cox/",
+   "confidence": "high",
+   "note": "Exhibition by illustrator and designer Paul Cox, Sat 5 Dec 2026–Sat 20 Feb 2027; opening on Sat 5 Dec (time not given in Fotokino's agenda).",
+   "region": "marseille"
+  },
+  {
+   "title": "Eleonas",
+   "venue": "sissi club",
+   "category": "exhibition",
+   "start": "2026-12-05",
+   "end": "2027-01-30",
+   "url": "https://p-a-c.fr/les-membres/sissi-club/evenements/groupshow-eleonas",
+   "confidence": "high",
+   "note": "Group show: Cham Lavant, Inès Di Folco Jemni, Winnie Mo Rielly, curated by Alkinois Athens.",
+   "region": "marseille"
+  },
+  {
+   "title": "Je suis le fantôme de mon propre opéra",
+   "venue": "MO.CO",
+   "category": "exhibition",
+   "start": "2026-12-05",
+   "end": "2027-05-02",
+   "url": "https://www.moco.art/fr/exposition/je-suis-le-fantome-de-mon-propre-opera",
+   "note": "Winter group show at MO.CO. Hôtel des collections mixing art brut and contemporary art (Louise Bourgeois, Henry Darger, David Lynch, Miriam Cahn, Adolf Wölfli, Rose Wylie); title from a 1983 Daniel Johnston song; opening Saturday 5 December at 12:00.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "June Crespo. Pulsation",
+   "venue": "MO.CO",
+   "category": "exhibition",
+   "start": "2026-12-05",
+   "end": "2027-05-02",
+   "url": "https://www.moco.art/fr/exposition/june-crespo-pulsation",
+   "note": "Solo exhibition by Basque sculptor June Crespo at MO.CO. Panacée, opening the same day as the Hôtel des collections winter show.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Noël pour un loup",
+   "venue": "Badaboum Théâtre",
+   "category": "family",
+   "start": "2026-12-05",
+   "end": "2026-12-23",
+   "url": "https://www.badaboum-theatre.com/noel-pour-un-loup/",
+   "confidence": "high",
+   "note": "Christmas show for ages 3 and up; dates confirmed on the Badaboum season page, which links this own page.",
+   "region": "marseille",
+   "time": "14:30"
+  },
+  {
+   "title": "Le Noël Marseillais – Village des enfants",
+   "venue": "Parvis de l'Opéra et bas de La Canebière",
+   "category": "family",
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "time": "10:00",
+   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/",
+   "note": "Samedis 12 et 19 déc., 10h–19h : maquillage, ateliers déco, jeux en bois géants, bulles, ballons et déambulation (12 déc. aussi place Castellane, place de Rome, cours Saint-Louis).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "KINOKO",
+   "venue": "Badaboum Théâtre",
+   "category": "family",
+   "start": "2026-12-09",
+   "end": "2026-12-16",
+   "url": "https://www.badaboum-theatre.com/kinoko/",
+   "confidence": "high",
+   "note": "Show for babies from 4 months; dates confirmed on the Badaboum season page, which links this own page.",
+   "region": "marseille",
+   "time": "10:00"
+  },
+  {
+   "title": "Les Fourberies de Scapin",
+   "venue": "Théâtre du Carré Rond",
+   "category": "theatre",
+   "start": "2026-12-12",
+   "end": "2026-12-20",
+   "url": "https://lecarrerond.fr/produit/les-fourberies-de-scapin-moliere/",
+   "confidence": "high",
+   "note": "Molière's comedy directed by Michel Adjriou with nine performers; sessions Sat 12 Dec 20:30, Sun 13 Dec 16:00, Fri 18 Dec 20:30, Sat 19 Dec 20:30 and Sun 20 Dec 16:00 (20.80 €, reduced 16.60 €).",
+   "region": "marseille",
+   "time": "20:30"
+  },
+  {
+   "title": "Fiat Lux « La lumière est sur le monde »",
+   "venue": "Abbaye Saint-Victor",
+   "category": "exhibition",
+   "start": "2026-12-13",
+   "end": "2027-01-22",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/fiat-lux-la-lumiere-est-sur-le-monde",
+   "note": "Private collection of lamps and night lights in the crypts, with Nativity and Easter traditions (crèches, santons, blé de la Sainte-Barbe, Star of the Magi); daily 9:00–18:00.",
    "confidence": "high",
    "region": "marseille"
   },
@@ -8108,28 +8549,6 @@
    "confidence": "high"
   },
   {
-   "title": "Vernissage – PETZI POLITICUS",
-   "venue": "Galerie La Nave Va",
-   "category": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "18:00",
-   "url": "https://p-a-c.fr/les-membres/galerie-la-nave-va/evenements/petzi-politicus",
-   "note": "Opening of the drawing and painting show running to 26 Dec.",
-   "confidence": "high"
-  },
-  {
-   "title": "Opinión general – Laura Astorga-Monestel",
-   "venue": "Dos Mares",
-   "category": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "17:00",
-   "url": "https://p-a-c.fr/les-membres/dos-mares/evenements/opinion-general-laura-astorga-monestel",
-   "note": "Vernissage, 17:00–20:00, showing work from the Costa Rican artist's Dos Mares research residency (2 Nov–5 Dec).",
-   "confidence": "high"
-  },
-  {
    "title": "Sauter comme des ballons au CCO Bernard du Bois",
    "venue": "La Compagnie, lieu de création",
    "category": "exhibition",
@@ -8140,17 +8559,6 @@
    "confidence": "high"
   },
   {
-   "title": "Quels enjeux pour la Nature en Ville à Marseille !",
-   "venue": "Muséum d'histoire naturelle",
-   "category": "talk",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "18:30",
-   "url": "https://musees.marseille.fr/sites/default/files/2026-09/V7WEB_Prog'%20OCT-NOV-DEC%202026.pdf",
-   "note": "Talk by Jean-Baptiste Guy and Magali Deschamps Cottin (Société Linnéenne de Provence); 1h30, age 12+, free, booking advised at museum-publics@marseille.fr. No event page found; URL is the museums' Oct–Dec programme PDF.",
-   "confidence": "high"
-  },
-  {
    "title": "L'École du Louvre au Mucem – Cycle 2 : le Moyen Âge européen et byzantin (Ve–XVe siècle)",
    "venue": "Mucem",
    "category": "talk",
@@ -8158,17 +8566,6 @@
    "end": "2026-12-14",
    "url": "https://p-a-c.fr/les-membres/mucem/evenements/l-ecole-du-louvre-au-mucem-cycle-2-initiation-a-l-histoire-generale-de-l-art-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle",
    "note": "École du Louvre introductory art-history lecture series at the Mucem, covering European and Byzantine medieval art; cycle ends 14 Dec.",
-   "confidence": "medium"
-  },
-  {
-   "title": "Visite du samedi",
-   "venue": "Centre Photographique Marseille",
-   "category": "talk",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "15:00",
-   "url": "https://p-a-c.fr/les-membres/la-programmation/festivals/visite-du-samedi-12-decembre-2026",
-   "note": "PAC network Saturday guided visit (15:00–17:00), listed with the Centre Photographique Marseille.",
    "confidence": "medium"
   },
   {
@@ -8194,14 +8591,14 @@
    "region": "afield"
   },
   {
-   "title": "Exposition de Dominique Bosq",
+   "title": "Dominique Bosq – Le temps de voir",
    "venue": "Bibliothèque de l'Alcazar",
    "category": "exhibition",
-   "start": "2026-11-30",
+   "start": "2026-11-03",
    "end": "2027-01-02",
-   "url": "https://www.jds.fr/marseille/expos/exposition-de-dominique-bosq-a-la-bibliotheque-de-l-alcazar-de-marseille-1869913_A",
-   "note": "Exhibition by Dominique Bosq at the Alcazar library (possibly titled « Le temps de voir »), running to 2 January 2027.",
-   "confidence": "low"
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/le-temps-de-voir",
+   "note": "Dominique Bosq, « sculpteur d'images », reworks AFP and independent press photographs and video since 2017 (Aleppo, Lesbos, Lebanon, Ukraine, Gaza) into image-relief pieces, on the ground floor and the first-floor Société space; free.",
+   "confidence": "medium"
   },
   {
    "title": "L'École des femmes",
@@ -8248,27 +8645,6 @@
    "confidence": "high"
   },
   {
-   "title": "Répétitions publiques – Crossover",
-   "venue": "Ballet national de Marseille",
-   "category": "dance",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "url": "https://www.ballet-de-marseille.com/en/activites/repetitions-publiques",
-   "note": "Public rehearsal of Crossover, the Ballet national de Marseille's new creation, at its studios.",
-   "confidence": "medium"
-  },
-  {
-   "title": "Concert de Noël",
-   "venue": "Centre de culture provençale de Château-Gombert (Roudelet Felibren)",
-   "category": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "17:00",
-   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/concert-de-noel-marseille-13eme-fr-6880031/",
-   "note": "Traditional Provençal Christmas songs and music by the Roudelet Felibren musicians and choir, followed by a tasting of the thirteen desserts with vin cuit (45 bd Barra, 13e).",
-   "confidence": "medium"
-  },
-  {
    "title": "Veillée de Noël",
    "venue": "Divadlo Théâtre",
    "category": "family",
@@ -8289,39 +8665,6 @@
    "url": "https://www.marseille-tourisme.com/en/vivez-marseille/events-in-marseille/la-recette-marseille-15eme-en-6690747/",
    "note": "Comic play at the Théâtre de la Gare, 17 av. de Roquefavour (15e); full fare €15.",
    "confidence": "medium"
-  },
-  {
-   "title": "OSK FEST",
-   "venue": "Le Molotov",
-   "category": "music",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "19:00",
-   "url": "https://lemolotov.com/events/osk-fest/",
-   "note": "Multi-act concert night listed on the Molotov agenda, doors 19:00.",
-   "confidence": "medium"
-  },
-  {
-   "title": "Butch Party Marseille : Carte Blanche Shä Kazuko",
-   "venue": "Le Molotov",
-   "category": "music",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "21:00",
-   "url": "https://lemolotov.com/events/butch-party-marseille-carte-blanche-sha-kazuko/",
-   "note": "Butch Party club night with a carte blanche to DJ Shä Kazuko.",
-   "confidence": "high"
-  },
-  {
-   "title": "Butch Party soutien anti-rèp lycéenne",
-   "venue": "Le Molotov",
-   "category": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "21:00",
-   "url": "https://lemolotov.com/events/butch-party-soutien-anti-rep-lyceenne/",
-   "note": "Butch Party club night raising support for school students facing repression.",
-   "confidence": "high"
   },
   {
    "title": "Up Town Music Band #25",
@@ -8368,16 +8711,6 @@
    "confidence": "medium"
   },
   {
-   "title": "Élection Miss Cagole Nomade",
-   "venue": "Espace Julien",
-   "category": "music",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "url": "https://espace-julien.com/agenda/election-miss-cagole-nomade",
-   "note": "Élection-performance de Miss Cagole Nomade, listée à l'agenda de l'Espace Julien (salle non précisée).",
-   "confidence": "medium"
-  },
-  {
    "title": "Mariza",
    "venue": "Le Silo",
    "category": "music",
@@ -8397,16 +8730,6 @@
    "time": "22:30",
    "url": "https://www.marseille-tourisme.com/en/vivez-marseille/events-in-marseille/decius-live-afterparty-by-rasputin-marseille-5eme-en-6870962/",
    "note": "Live set by electronic band Decius followed by a Rasputin afterparty, until 03:30.",
-   "confidence": "medium"
-  },
-  {
-   "title": "Festival Les Passions Marseillaises",
-   "venue": "La Magalone (Cité de la Musique)",
-   "category": "festival",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "url": "https://www.citemusique-marseille.com/evenement/festival-les-passions-marseillaises/",
-   "note": "Two-day festival at La Magalone listed in the Cité de la Musique programme.",
    "confidence": "medium"
   },
   {
@@ -8450,39 +8773,6 @@
    "end": "2027-01-20",
    "url": "https://www.videodrome2.fr/coeurs-sombres-cycle-cinema/",
    "note": "Season-long cycle of dark romances; Scorsese's Le Temps de l'innocence screens 18 Dec at 19:30.",
-   "confidence": "high"
-  },
-  {
-   "title": "Double Vision : Carnets de Sanrizuka",
-   "venue": "Vidéodrome 2",
-   "category": "cinema",
-   "start": "2026-12-05",
-   "end": "2026-12-06",
-   "time": "19:30",
-   "url": "https://www.videodrome2.fr/double-vision-carnets-de-sanrizuka-4-les-recueils-dune-coupeuse-dherbe/",
-   "note": "Ogawa Productions' Sanrizuka documentaries: part 4 on 5 Dec 19:30, parts 2 and 3 on 6 Dec 18:00.",
-   "confidence": "high"
-  },
-  {
-   "title": "Festival RISC 17e édition – séances au Vidéodrome 2",
-   "venue": "Vidéodrome 2",
-   "category": "cinema",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "18:00",
-   "url": "https://www.videodrome2.fr/festival-risc-17e-edition/",
-   "note": "Two RISC science-and-cinema sessions: Fifi est parti + Hold My Hand + Dormir à Noailles depuis (18:00), In the Beginning + Singe (20:30).",
-   "confidence": "high"
-  },
-  {
-   "title": "Atelier autour de l'image 16mm",
-   "venue": "Vidéodrome 2",
-   "category": "family",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "14:00",
-   "url": "https://www.videodrome2.fr/%E2%98%85-jeune-public-atelier-autour-de-limage-16mm-%E2%98%85-2/",
-   "note": "Young-audience workshop on 16mm film images, ages 7+.",
    "confidence": "high"
   },
   {
@@ -8533,11 +8823,11 @@
    "title": "Écrans d'Aflam : courts-métrages de la 13e édition",
    "venue": "Vidéodrome 2",
    "category": "cinema",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "time": "18:00",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "time": "19:30",
    "url": "https://www.videodrome2.fr/ecrans-daflam-courts-metrages-de-la-13e-edition-du-festival/",
-   "note": "Short films from the 13th Aflam festival of Arab cinema.",
+   "note": "Now dated Fri 19 Feb 2027 on the venue page (no longer 17 Dec): four shorts from Aflam's 13th festival.",
    "confidence": "high"
   },
   {
@@ -8563,17 +8853,6 @@
    "confidence": "high"
   },
   {
-   "title": "Crimson Peak – séance spéciale",
-   "venue": "Les Variétés",
-   "category": "cinema",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "19:45",
-   "url": "https://lesvarietes-marseille.com/FR/fiche-film-cinema/MVPZPU/crimson-peak.html",
-   "note": "Special screening of Guillermo del Toro's gothic film in VOST.",
-   "confidence": "medium"
-  },
-  {
    "title": "Le banquet des images",
    "venue": "Mucem",
    "category": "family",
@@ -8592,50 +8871,6 @@
    "url": "https://p-a-c.fr/les-membres/mucem/evenements/atelier-jeune-public-le-gouter-des-images",
    "note": "Young-audience workshop in the Vacances gourmandes holiday programme.",
    "confidence": "medium"
-  },
-  {
-   "title": "Au-delà du virus : comprendre et faire face aux épidémies mondiales",
-   "venue": "Friche la Belle de Mai",
-   "category": "talk",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "18:00",
-   "url": "https://www.lafriche.org/evenements/au-dela-du-virus-comprendre-et-faire-face-aux-epidemies-mondiales/",
-   "note": "IRD evening on understanding and responding to global epidemics; free, Eventbrite sign-up.",
-   "confidence": "high"
-  },
-  {
-   "title": "De la banalité du bien",
-   "venue": "Friche la Belle de Mai",
-   "category": "talk",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "18:00",
-   "url": "https://www.lafriche.org/evenements/de-la-banalite-du-bien/",
-   "note": "Author talk at the Friche; free.",
-   "confidence": "high"
-  },
-  {
-   "title": "Produire la fête !",
-   "venue": "Friche la Belle de Mai – librairie",
-   "category": "talk",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "18:00",
-   "url": "https://www.lafriche.org/evenements/produire-la-fete/",
-   "note": "Book launch at the Friche bookshop; free.",
-   "confidence": "high"
-  },
-  {
-   "title": "Le Rigoloto de Marsatac",
-   "venue": "Friche la Belle de Mai",
-   "category": "family",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "14:30",
-   "url": "https://www.lafriche.org/evenements/le-rigoloto-de-marsatac/",
-   "note": "Marsatac's free Christmas lotto afternoon, 14:30–19:00.",
-   "confidence": "high"
   },
   {
    "title": "Nouvel An – Canailles Circus",
@@ -8672,18 +8907,6 @@
    "region": "afield"
   },
   {
-   "title": "Atelier de danse contemporaine autour d'Impressions",
-   "venue": "Pavillon Noir",
-   "category": "dance",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "11:00",
-   "url": "https://preljocaj.org/en/rdv/atelier-de-danse-contemporaine-impressions/",
-   "note": "Two-hour contemporary dance workshop (11:00–13:00) in the Pavillon Noir studio, built around the Impressions programme.",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
    "title": "Une heure, une œuvre — Van Gogh & inspirations",
    "venue": "Fondation Vincent van Gogh Arles",
    "category": "talk",
@@ -8692,30 +8915,6 @@
    "time": "12:30",
    "url": "https://www.fondation-vincentvangogh-arles.org/wp-content/uploads/2026/11/Programme_Exposition_Moissons_nov26—avril27.pdf",
    "note": "Half-hour talk on Van Gogh's La Résurrection de Lazare and Champ enneigé avec une herse and his image collection, followed by lunch (€15, booking required).",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Studio créatif — Embarquement pour le Japon : initiation à l'estampe",
-   "venue": "Fondation Vincent van Gogh Arles",
-   "category": "family",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "14:00",
-   "url": "https://www.fondation-vincentvangogh-arles.org/wp-content/uploads/2026/11/Programme_Exposition_Moissons_nov26—avril27.pdf",
-   "note": "Visit plus Japanese-print workshop for ages 7–12, 14:00–16:00 (€5, booking required).",
-   "confidence": "high",
-   "region": "afield"
-  },
-  {
-   "title": "Mini-mercredi — Collecter, assembler, superposer",
-   "venue": "Fondation Vincent van Gogh Arles",
-   "category": "family",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "15:30",
-   "url": "https://www.fondation-vincentvangogh-arles.org/wp-content/uploads/2026/11/Programme_Exposition_Moissons_nov26—avril27.pdf",
-   "note": "Hour-long layering and painting workshop for ages 4–6 inspired by Gaspar Willmann (€5, snack included, booking required).",
    "confidence": "high",
    "region": "afield"
   },
@@ -8732,28 +8931,6 @@
    "region": "afield"
   },
   {
-   "title": "Le livre d'artiste depuis 1960 — conférence de Françoise Lonardoni",
-   "venue": "Carré d'Art",
-   "category": "talk",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "url": "https://www.carreartmusee.com/fr/agenda/francoise-lonardoni-817336",
-   "note": "Lecture by Françoise Lonardoni on the artist's book since 1960.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Déambulation musicale (Festival des Volques)",
-   "venue": "Carré d'Art",
-   "category": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.carreartmusee.com/fr/agenda/deambulation-musicale-81557",
-   "note": "Musical walk-through performance in the museum, part of the Festival des Volques.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
    "title": "Workshop en public de Dimitri Chamblas",
    "venue": "Carré d'Art",
    "category": "dance",
@@ -8761,39 +8938,6 @@
    "end": "2026-12-19",
    "url": "https://www.carreartmusee.com/fr/agenda/workshop-en-public-de-dimitri-chamblas-825579",
    "note": "Choreographer Dimitri Chamblas leads a workshop open to watch, with the Théâtre de Nîmes.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "L'âme du romantisme",
-   "venue": "Palais Neptune, Toulon (Opéra de Toulon)",
-   "category": "classical",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "url": "https://www.operadetoulon.fr/spectacles/l-opera-et-son-territoire-festival-de-musique-de-toulon-et-sa-region/738.htm",
-   "note": "Opéra de Toulon concert within the Festival de musique de Toulon et sa région.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Trio violon, contrebasse, accordéon — Les Classiques du Pasino",
-   "venue": "Pasino de Hyères (Opéra de Toulon)",
-   "category": "classical",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.operadetoulon.fr/spectacles/musique-de-chambre-les-classiques-du-pasino/714.htm",
-   "note": "Chamber concert by Opéra de Toulon musicians: violin, double bass and accordion trio.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Jo & the Cox",
-   "venue": "Cargo de Nuit, Arles",
-   "category": "music",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://songkick.com/concerts/43358873-jo-and-the-cox-at-cargo-de-nuit",
-   "note": "Concert listed on Songkick for Cargo de Nuit, Saturday 12 Dec.",
    "confidence": "medium",
    "region": "afield"
   },
@@ -8806,30 +8950,6 @@
    "url": "https://www.songkick.com/pt/concerts/43285536-maxwell-farrington-and-le-superhomard-at-cargo-de-nuit",
    "note": "Crooner Maxwell Farrington with the Avignon pop group Le SuperHomard.",
    "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Afterwork #1 — France Duclairoir 4tet",
-   "venue": "AJMi, Avignon",
-   "category": "music",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "18:30",
-   "url": "https://avignon-tourisme.com/en/offres/afterwork-1-france-duclairoir-4tet-avignon-en-6694583/",
-   "note": "Early-evening jazz set by singer France Duclairoir's quartet at the AJMi club.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Jam session #2",
-   "venue": "AJMi, Avignon",
-   "category": "music",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "20:30",
-   "url": "https://avignon-tourisme.com/en/offres/jam-session-2-avignon-en-6694575/",
-   "note": "Open jazz jam session at the AJMi.",
-   "confidence": "high",
    "region": "afield"
   },
   {
@@ -8856,18 +8976,6 @@
    "region": "afield"
   },
   {
-   "title": "Le chemin de Noël en Provence",
-   "venue": "Centre historique, Istres",
-   "category": "family",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "16:30",
-   "url": "https://www.frequence-sud.fr/art-114623-le_chemin_de_noel_en_provence_istres",
-   "note": "Free evening walk through the old town with Provençal Christmas traditions, dance and a 19:00 concert at Notre-Dame de Beauvoir.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
    "title": "Grande parade de Noël d'Istres",
    "venue": "Centre-ville, Istres",
    "category": "family",
@@ -8886,18 +8994,6 @@
    "end": "2027-01-03",
    "url": "https://www.frequence-sud.fr/art-31519-les_festivites_de_noel_a_hyeres__le_programme_2026_hyeres",
    "note": "Christmas market to 31 Dec, 'Le chemin des étoiles' mapping on place Massillon, parades, fair from 20 Dec with fireworks at 18:30 that day.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
-   "title": "Natasha St Pier — concert de Noël",
-   "venue": "Église Saint-Louis, Hyères",
-   "category": "music",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "20:30",
-   "url": "https://www.frequence-sud.fr/art-31519-les_festivites_de_noel_a_hyeres__le_programme_2026_hyeres",
-   "note": "Natasha St Pier concert in the Église Saint-Louis, part of Hyères' Christmas programme.",
    "confidence": "medium",
    "region": "afield"
   },
@@ -8952,10 +9048,11 @@
    "category": "music",
    "start": "2027-01-11",
    "end": "2027-01-11",
-   "url": "https://theatre-lacriee.com/programmation/evenements/le-chant-des-oiseaux",
-   "note": "Le duo Birds on a Wire avec la Maîtrise du Conservatoire Pierre Barbizet ; coprogrammé avec Marseille Concerts.",
+   "url": "https://theatre-lacriee.com/programmation/evenements/2026-2027/le-chant-des-oiseaux",
+   "note": "Rosemary Standley and Dom La Nena (Birds on a Wire) with the Maîtrise du Conservatoire Pierre Barbizet: baroque airs, Latin American songs and pop standards; co-programmed with Marseille Concerts, salle Déméter (listed sold out).",
    "confidence": "high",
-   "region": "marseille"
+   "region": "marseille",
+   "time": "20:00"
   },
   {
    "title": "Quartett",
@@ -9015,18 +9112,6 @@
    "url": "https://lecarrerond.fr/lesjustes",
    "note": "La pièce d'Albert Camus ; ven.–sam. 20h30, dim. 10 janv. 16h.",
    "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Les Chérubins gospel à la bougie (Festival Sacrée Musique)",
-   "venue": "Église Saint-Vincent-de-Paul (Les Réformés)",
-   "category": "music",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "20:00",
-   "url": "https://www.frequence-sud.fr/art-114013-les_cherubins_gospel_a_la_bougie_marseille",
-   "note": "Concert gospel aux chandelles par une vingtaine de chanteurs et musiciens, dans le cadre du festival Sacrée Musique (3–13 déc.).",
-   "confidence": "medium",
    "region": "marseille"
   },
   {
@@ -9095,9 +9180,9 @@
    "start": "2026-12-31",
    "end": "2027-01-01",
    "time": "22:00",
-   "url": "https://r.shotgun.live/fr/events/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii",
-   "note": "Réveillon hard techno/industrial/hard trance à la Friche, 22h–6h sur deux scènes, avec Alt8, Daisy Guglielmi, Mr. Bassmeister, David Bouts et d'autres (18+).",
-   "confidence": "medium",
+   "url": "https://shotgun.live/en/events/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii",
+   "note": "New Year's Eve club night by Omerta and Cabaret Aléatoire from 22:00; listed on the venue's Shotgun page.",
+   "confidence": "high",
    "region": "marseille"
   },
   {
@@ -9173,42 +9258,6 @@
    "region": "marseille"
   },
   {
-   "title": "Petites îles, grands rêves – séance spéciale",
-   "venue": "Le Gyptis",
-   "category": "cinema",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "17:50",
-   "url": "https://cinemalegyptis.org/films/petites-iles-grands-reves/",
-   "note": "Séance spéciale en présence des réalisateurs Martin Kadem et Julien Soncarrieu.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Geographies of Solitude – rencontre",
-   "venue": "Le Gyptis",
-   "category": "cinema",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "19:45",
-   "url": "https://cinemalegyptis.org/films/geographies-of-solitude/",
-   "note": "Film de Jacquelyn Mills suivi d'une rencontre avec la paysagiste Eugénie Denarnaud et le philosophe Matthieu Duperrex, dans le cadre d'un colloque.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "On vient pour la visite – débat",
-   "venue": "Le Gyptis",
-   "category": "cinema",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "16:00",
-   "url": "https://cinemalegyptis.org/films/on-vient-pour-la-visite/",
-   "note": "Projection suivie d'un débat organisé par le collectif d'habitants CHO3.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
    "title": "The Fortress – rencontre",
    "venue": "Le Gyptis",
    "category": "cinema",
@@ -9229,42 +9278,6 @@
    "time": "19:00",
    "url": "https://cinemalegyptis.org/films/a-lassaut-du-ciel-cuba-ou-la-solidarite-anti-imperialiste/",
    "note": "Séance spéciale suivie d'un débat organisé par Le Cercle Manouchian.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "CinéFID – Mathieu Amalric : Morceaux choisis",
-   "venue": "FIDMarseille",
-   "category": "cinema",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "20:00",
-   "url": "https://fidmarseille.org/agenda/cinefid-mathieu-amalric",
-   "note": "Mathieu Amalric présente des extraits inédits de ses films en cours et répond au public (14 allée Léon Gambetta, 4 €).",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Festival Trans Gaze : Ecotransféminismes",
-   "venue": "Vidéodrome 2",
-   "category": "talk",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "18:00",
-   "url": "https://www.videodrome2.fr/festival-trans-gaze-ecotransfeminismes/",
-   "note": "Séance-discussion du festival Trans Gaze autour des écotransféminismes, traduite en LSF.",
-   "confidence": "high",
-   "region": "marseille"
-  },
-  {
-   "title": "Festival Trans Gaze : No Ordinary Man + Cherchez le garçon",
-   "venue": "Vidéodrome 2",
-   "category": "cinema",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "16:00",
-   "url": "https://www.videodrome2.fr/festival-trans-gaze-no-ordinary-man-cherchez-le-garcon-lsf/",
-   "note": "Double programme du festival Trans Gaze, séance traduite en LSF.",
    "confidence": "high",
    "region": "marseille"
   },
@@ -9502,18 +9515,6 @@
    "region": "afield"
   },
   {
-   "title": "Gustave Eiffel – En fer et contre tous",
-   "venue": "Théâtre Comœdia, Aubagne",
-   "category": "theatre",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "20:00",
-   "url": "https://www.myprovence.fr/agenda/theatre/aubagne/gustave-eiffel-en-fer-et-contre-tous-theatre",
-   "note": "Alexandre Delimoges's play set during the 1888 workers' strike, months before the Eiffel Tower opens.",
-   "confidence": "medium",
-   "region": "afield"
-  },
-  {
    "title": "Smile",
    "venue": "Théâtre Comœdia, Aubagne",
    "category": "theatre",
@@ -9524,12 +9525,813 @@
    "note": "Tcholélé Théâtres (Nicolas Nebot, Dan Menasche): how Charlie became Chaplin in 1910 London.",
    "confidence": "medium",
    "region": "afield"
+  },
+  {
+   "title": "Chromatic'imaginaire",
+   "venue": "Galerie Patrick Reygade",
+   "category": "exhibition",
+   "start": "2026-12-03",
+   "end": "2026-12-24",
+   "url": "https://www.myprovence.fr/agenda/exposition/marseille/chromaticimaginaire",
+   "note": "Noëlle Mas shows paintings, sculpted female figurines and digital works (mermaids, felines) drawing on nature and years in Brazil; 8 rue Fontange (6e), Tue–Sat 14:30–18:30, free.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "chimères résonnantxs – lxs réparatrices (sortie de résidence Méryll Ampe)",
+   "venue": "SOMA",
+   "category": "exhibition",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://soma-art.org/residents_soma/residence-meryll-ampe-dec/",
+   "note": "Showing at the end of Méryll Ampe's 11–19 December residency, with Jérémie Nicolas.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Gorfou-Tornade",
+   "venue": "Théâtre National de La Criée",
+   "category": "family",
+   "start": "2027-01-20",
+   "end": "2027-01-27",
+   "url": "https://theatre-lacriee.com/programmation/evenements/gorfou-tornade",
+   "note": "Text and staging by Héloïse Desrivières (Cie Delta Bergamote), a 'cartoon littéraire et théâtral' about a chorus of MiniGorfous in a frozen world; from age 8, salle Ouranos (then Astronef 29–30 Jan).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "La chair est triste hélas",
+   "venue": "Friche la Belle de Mai (Théâtre du Gymnase hors les murs)",
+   "category": "theatre",
+   "start": "2027-01-19",
+   "end": "2027-01-23",
+   "url": "https://www.lestheatres.net/fr/a/6133-la-chair-est-triste-helas",
+   "note": "Anna Mouglalis performs Ovidie's text, adapted and directed by Ovidie; presented by the Gymnase at the Friche; 16+.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Sublime(s)",
+   "venue": "Théâtre Joliette",
+   "category": "theatre",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "url": "https://theatrejoliette.fr/programmation/26-27/sublime-s",
+   "note": "Cie Parcelle112, written and directed by Vanessa Larré with Florence Janas and Julie Denisse: part testimony, part fiction about a woman imprisoned after an infanticide.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "J'étais parti·e, pardon (dans un autre univers)",
+   "venue": "Théâtre Joliette",
+   "category": "family",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "url": "https://www.theatrejoliette.fr/programmation/26-27/j-etais-parti-e-pardon-dans-un-autre-univers",
+   "note": "Text by Théophile Dubus staged by Collectif Mind the Gap: a science-fiction comedy about pupils lost in a parallel universe; from age 8; public shows 19 Jan 19:00 and 20 Jan 18:00.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Les doigts d'une main ne sont pas semblables…",
+   "venue": "Badaboum Théâtre",
+   "category": "family",
+   "start": "2027-01-13",
+   "end": "2027-01-23",
+   "url": "https://www.badaboum-theatre.com/les-doigts-d-une-main/",
+   "note": "Mediterranean folk tale from the oral tradition about a young woman who defies her uncle and travels the world with her cousin; from age 3, 50 min.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "École nationale de danse de Marseille",
+   "venue": "Opéra de Marseille",
+   "category": "dance",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "url": "https://opera-odeon.marseille.fr/programmation/ecole-nationale-de-danse-de-marseille-0",
+   "note": "Students of the École nationale supérieure de danse de Marseille on the Opéra stage; 22–23 Jan 20:00, 24 Jan 14:30.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "La Fille de Madame Angot",
+   "venue": "Théâtre de l'Odéon",
+   "category": "opera",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "time": "14:30",
+   "url": "https://opera-odeon.marseille.fr/programmation/la-fille-de-madame-angot",
+   "note": "Opéra-comique by Charles Lecocq, in the Odéon's operetta season.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Héritage anglais, regard contemporain",
+   "venue": "Opéra de Marseille – Foyer Ernest Reyer",
+   "category": "classical",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "17:00",
+   "url": "https://opera-odeon.marseille.fr/programmation/heritage-anglais-regard-contemporain",
+   "note": "Chamber concert in the Opéra foyer: music by Caroline Shaw, Holst and Vaughan Williams.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Foutoir Céleste",
+   "venue": "Village de chapiteaux de la BIAC",
+   "category": "family",
+   "start": "2027-01-22",
+   "end": "2027-02-07",
+   "url": "https://biennale-cirque.com/en/evenement/foutoir-celeste/",
+   "note": "Cirque Exalté (Sara Desprez, Angelos Matsakis): BMX, trapeze, juggling and acrobatics by seven artists to an electro score under the big top; ages 5+, 1h15 (BIAC).",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Tout va hyper bien",
+   "venue": "Village de chapiteaux de la BIAC",
+   "category": "family",
+   "start": "2027-01-22",
+   "end": "2027-02-07",
+   "url": "https://biennale-cirque.com/en/evenement/tout-va-hyper-bien/",
+   "note": "Collectif Malunés big-top circus show, ages 5+, 1h45 (BIAC 2027).",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "TRAXXx",
+   "venue": "Village de chapiteaux de la BIAC",
+   "category": "family",
+   "start": "2027-01-22",
+   "end": "2027-02-20",
+   "url": "https://biennale-cirque.com/en/evenement/traxxx/",
+   "note": "CirkVOST big-top circus show, ages 7+, 1h15 (BIAC 2027).",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Bleue Volute Minuit",
+   "venue": "Esplanade Gisèle Halimi",
+   "category": "family",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://biennale-cirque.com/en/evenement/bleue-volute/",
+   "note": "Minuit Compagnie, free outdoor circus show for all ages, 45 min; BIAC opening weekend.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Moon, cabinet de curiosités lunaires",
+   "venue": "Mucem",
+   "category": "family",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://biennale-cirque.com/en/evenement/moon-cabinet-de-curiosites-lunaires/",
+   "note": "Cie Barks – Bastien Dausse, free circus installation-show for all ages; BIAC opening weekend.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "RoZéO",
+   "venue": "Mucem",
+   "category": "family",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "url": "https://biennale-cirque.com/en/evenement/rozeo/",
+   "note": "Cie Gratte Ciel, free outdoor aerial piece for all ages, 20 min; BIAC opening weekend.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Réveillon au Divadlo avec Kristof et Liloo",
+   "venue": "Divadlo Théâtre",
+   "category": "family",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.myprovence.fr/agenda/spectacle/marseille/reveillon-au-divadlo-avec-kristof-et-liloo",
+   "note": "New Year's Eve magic show by Kristof with audience participation and songs, followed by a buffet; sessions 18:30, 20:30 and 22:45 (listing says programme awaiting validation).",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Abrapatatras",
+   "venue": "Archange Théâtre",
+   "category": "family",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "url": "https://www.jds.fr/marseille/spectacles/abrapatatras-1649617_A",
+   "note": "Participatory family magic show following a little monkey in search of Jacky's magic wand; 10:00 and 14:30.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Jouer le jeu",
+   "venue": "Théâtre Massalia, Friche la Belle de Mai",
+   "category": "family",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.marseille-tourisme.com/en/vivez-marseille/events-in-marseille/jouer-le-jeu-marseille-3eme-en-6672274/",
+   "note": "40-minute children's show at Théâtre Massalia, 11:00 and 17:00.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Drum & Bass Night XIV – Menace",
+   "venue": "Le Molotov",
+   "category": "music",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "22:00",
+   "url": "https://lemolotov.com/events/drum-bass-night-xiv-menace/",
+   "note": "Drum'n'bass and neurofunk club night.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "United for Jamaica : Melissa #2",
+   "venue": "Le Molotov",
+   "category": "music",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "20:30",
+   "url": "https://lemolotov.com/events/united-for-jamaica-melissa-2-%f0%9f%87%af%f0%9f%87%b2/",
+   "note": "Reggae, dub and dancehall night, second edition of the United for Jamaica benefit.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "LEVI.SCT",
+   "venue": "Espace Julien",
+   "category": "music",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "time": "20:00",
+   "url": "https://espace-julien.com/agenda/levisct",
+   "note": "Concert by LEVI.SCT.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Ngasa Ngasa invite Benjamin Melia",
+   "venue": "Friche la Belle de Mai",
+   "category": "music",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.lafriche.org/evenements/ngasa-ngasa-invite-benjamin-melia/",
+   "note": "Provençal and Italian traditional music with afrobeat, funk and jazz-rock, for the 30th anniversary of the Ethnopôle label; free; presented by AMI.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "55ASKY + 1ère partie",
+   "venue": "Petit Cab, Friche la Belle de Mai",
+   "category": "music",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "19:30",
+   "url": "https://www.lafriche.org/evenements/55asky-1ere-partie-petit-cab/",
+   "note": "Hyperpop, digicore and rap set by 55ASKY; marked sold out; presented by EXTRA.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "VOID.SESSIONS – Community Live Patching",
+   "venue": "GMEM, Friche la Belle de Mai",
+   "category": "music",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "time": "19:00",
+   "url": "https://en.gmem.org/saison/void-sessions",
+   "note": "GMEM live-electronics session by Void Structure in Le Module.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Voces de America",
+   "venue": "GMEM, Friche la Belle de Mai",
+   "category": "classical",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "time": "19:00",
+   "url": "https://gmem.org/saison/voces-de-america",
+   "note": "GMEM Modulation premiere with L'Itinéraire: works by Emilie Girard-Charest, Daniel Alvarado Bonilla and Rodrigo Lima; Petit Plateau.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Club Cabaret : Winter Wonderland x Toupie Sound",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/18-12-club-cabaret-winter-wonderland-x-toupie-sound",
+   "note": "Club night 23:00–05:00 with DJ Koyla, Stargurl, AFEKT.ION, La Rouz' and PEPSYKIWII.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Jetlag Gang Marseille – Reggaeton y Perreo",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/19-12-jetlag-gang-marseille-reggaeton-y-perreo",
+   "note": "Reggaeton and perreo club night, 23:00–05:00.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Trust #6 w/ Traumer, Dawad & Remain",
+   "venue": "Petit Cab, Friche la Belle de Mai",
+   "category": "music",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "18:00",
+   "url": "https://shotgun.live/en/events/trust-6",
+   "note": "Six-hour techno and house session with Traumer, daWad and Remain, 18:00–00:00.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Techno Resistance • Shdw",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/techno-resistance-shdw-cabaret-aleatoire-marseille",
+   "note": "Techno night with Shdw.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Drakhard présente Raid 10 : Bennchor",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/drakhard-presente-raid-10",
+   "note": "Hard music night by the Drakhard collective with Bennchor.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Club Cabaret x Enter The Void w/ Krista Bourgeois",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/22-01-club-cabaret-x-enter-the-void-w-krista-bourgeois",
+   "note": "Club night with Krista Bourgeois.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Insane Tour : Insane Teknology, Ciklo vs Moldetek",
+   "venue": "Cabaret Aléatoire",
+   "category": "music",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/insane-tour-insane-teknology-ciklo-vs-moldetek-and-more",
+   "note": "Tekno night with Insane Teknology, Ciklo vs Moldetek and others.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Glitch Club w/ Luxie, Geiste, Yaje",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "19:30",
+   "url": "https://shotgun.live/en/events/glitch-club-w-luxie-geiste-yaje",
+   "note": "Electro-pop night with Luxie, Geiste and Yaje.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Kemia Party #4 ans",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "time": "20:00",
+   "url": "https://shotgun.live/en/events/zefeerryh",
+   "note": "Fourth-anniversary Kemia party: rock, raï and electro.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Blasta Collective",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "20:00",
+   "url": "https://shotgun.live/en/events/blasta-collective",
+   "note": "Funk and afro concert by Blasta Collective.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Soul Train w/ Selecter The Punisher & Dj Oil",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "23:00",
+   "url": "https://shotgun.live/en/events/soul-train-w-selecter-the-punisher-dj-oil",
+   "note": "Disco, funk and soul DJ night with Selecter The Punisher and DJ Oil.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "La Boum du 31",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": "22:30",
+   "url": "https://shotgun.live/en/events/la-boum-du-31",
+   "note": "New Year's Eve party: pop, R&B and funk.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Rabie Houti",
+   "venue": "Le Makeda",
+   "category": "music",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time": "20:00",
+   "url": "https://shotgun.live/en/events/tiwiza-rabie-houti",
+   "note": "Rock raï concert by Rabie Houti.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Carte Blanche à Manu Theron avec Damien Toumi",
+   "venue": "La Meson",
+   "category": "music",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "19:00",
+   "url": "https://lameson.com/evenements/1071/",
+   "note": "Manu Theron carte blanche concert with Damien Toumi.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Carte Blanche à Manu Theron avec Malik Ziad",
+   "venue": "La Meson",
+   "category": "music",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "19:00",
+   "url": "https://lameson.com/evenements/carte-blanche-a-manu-theron-avec-malil-ziad/",
+   "note": "Manu Theron carte blanche concert with Malik Ziad.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Ino Casablanca",
+   "venue": "Le Silo",
+   "category": "music",
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "time": "20:00",
+   "url": "https://www.cepacsilo-marseille.fr/evenement/ino-casablanca/",
+   "note": "Two concerts by Ino Casablanca; 20 Jan sold out, 21 Jan on sale.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Atome Keṛmous",
+   "venue": "Cité de la Musique",
+   "category": "music",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "20:00",
+   "url": "https://www.citemusique-marseille.com/evenement/atom-ke%e1%b9%9bmous/",
+   "note": "Concert in the Cité de la Musique auditorium.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Les chants de Noël de la mer – Radio Babel Marseille",
+   "venue": "Église de la Valentine",
+   "category": "music",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.myprovence.fr/agenda/concert/marseille/les-chants-de-noel-de-la-mer",
+   "note": "Radio Babel Marseille's polyphonic take on maritime Christmas songs from Provence, Corsica, Brittany and the Antilles; free; part of the département's Chants de Noël.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Les chants de Noël de la mer – Radio Babel Marseille",
+   "venue": "Église Saint-Barthélémy",
+   "category": "music",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "time": "18:30",
+   "url": "https://www.myprovence.fr/agenda/concert/marseille/les-chants-de-noel-de-la-mer",
+   "note": "Radio Babel Marseille's polyphonic take on maritime Christmas songs from Provence, Corsica, Brittany and the Antilles; free; part of the département's Chants de Noël.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Marcel Ophuls, cinéaste et historien : Un voyageur [sous réserve]",
+   "venue": "Vidéodrome 2",
+   "category": "cinema",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "19:00",
+   "url": "https://www.videodrome2.fr/marcel-ophuls-cineaste-et-historien-un-voyageur-sous-reserve/",
+   "note": "Screening of Marcel Ophuls's Un voyageur (2013, 1h46); the venue marks it 'sous réserve'.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Une grande famille – séance spéciale",
+   "venue": "Les Variétés",
+   "category": "cinema",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "url": "https://lesvarietes-marseille.com/FR/fiche-film-cinema/MCSBGO/une-grande-famille.html",
+   "note": "Special screening of the documentary on the history of soft drinks.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "The Colors Within – séance spéciale",
+   "venue": "Les Variétés",
+   "category": "cinema",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "url": "https://lesvarietes-marseille.com/FR/fiche-film-cinema/MSN0RC/the-colors-within.html",
+   "note": "Special screening of the animated feature.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Le Temps des animaux – avant-première",
+   "venue": "Les Variétés",
+   "category": "cinema",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://lesvarietes-marseille.com/FR/fiche-film-cinema/MW2LHH/le-temps-des-animaux.html",
+   "note": "Preview of Vincent Chabloz's documentary on the Derborence valley.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Résister pour exister – rencontre",
+   "venue": "Alhambra",
+   "category": "cinema",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": "20:00",
+   "url": "https://www.alhambracine.com/evenement/resister-pour-exister/",
+   "note": "Documentary screened with director Yacine Hellali, with the Collectif l'Estaque pour Gaza.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "100 litres – Ciné Bières",
+   "venue": "Alhambra",
+   "category": "cinema",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "time": "20:30",
+   "url": "https://www.alhambracine.com/evenement/100-litres/",
+   "note": "Finnish film with a tasting by La Bière de la Plaine.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Avant-première surprise #4",
+   "venue": "Alhambra",
+   "category": "cinema",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "time": "20:30",
+   "url": "https://www.alhambracine.com/evenement/courts-femmes/",
+   "note": "Undisclosed AFCAE preview film; ciné-resto dinner at 19:00.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "La chenille qui fait des trous – Mercredi des Minots",
+   "venue": "Alhambra",
+   "category": "family",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "time": "10:30",
+   "url": "https://www.alhambracine.com/evenement/la-chenille-qui-fait-des-trous/",
+   "note": "Children's animated programme in the Mercredi des Minots series, shown as a preview.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Les filles d'Abraham – rencontre",
+   "venue": "Alhambra",
+   "category": "cinema",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "time": "20:30",
+   "url": "https://www.alhambracine.com/evenement/les-filles-dabraham/",
+   "note": "Screening with director Hanaël El Yousfi.",
+   "confidence": "high",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival Cinéma Télérama-AFCAE 2027",
+   "venue": "Alhambra",
+   "category": "festival",
+   "start": "2027-01-20",
+   "end": "2027-01-26",
+   "url": "https://www.alhambracine.com/wp-content/uploads/2026/12/ALH_4_26_27_planche.pdf",
+   "note": "National art-house festival of the year's films at €4 with the Télérama pass; ciné-resto each evening at the Alhambra.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Nuits de la Lecture 2027",
+   "venue": "Marseille libraries and bookshops",
+   "category": "festival",
+   "start": "2027-01-20",
+   "end": "2027-01-24",
+   "url": "https://www.jds.fr/actu/les-nuits-de-la-lecture-la-11e-edition-autour-du-theme-de-l-enfance-1539695_A",
+   "note": "11th national edition on the theme 'L'enfance', organised by the Centre national du livre; Marseille programme not yet published.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Festival Parallèle 2027",
+   "venue": "Marseille, various venues",
+   "category": "festival",
+   "start": "2027-01-26",
+   "end": "2027-02-06",
+   "url": "https://plateformeparallele.com/en",
+   "note": "Festival of emerging international performance; dates from the organiser's 'save the date'.",
+   "confidence": "medium",
+   "region": "marseille"
+  },
+  {
+   "title": "Le Baiser de la fée",
+   "venue": "Opéra Comédie, Montpellier",
+   "category": "opera",
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "time": "19:00",
+   "url": "https://www.opera-orchestre-montpellier.fr/evenements/le-baiser-de-la-fee/",
+   "note": "Création mondiale de l'opéra de Théodore Akimenko composé en 1914 et jamais joué ; 22, 23 et 27 décembre, en français surtitré; times: 19:00 (27 Dec 17:00).",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Concert du Nouvel An",
+   "venue": "Opéra Orchestre national Montpellier",
+   "category": "classical",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "url": "https://www.opera-orchestre-montpellier.fr/evenements/concert-du-nouvel-an-2027/",
+   "note": "Concert symphonique du Nouvel An de l'Orchestre national Montpellier Occitanie, les 31 décembre et 1er janvier.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Festival Flamenco 2027",
+   "venue": "Théâtre de Nîmes",
+   "category": "festival",
+   "start": "2027-01-08",
+   "end": "2027-01-17",
+   "url": "https://theatredenimes.com/festival-flamenco/",
+   "note": "Dix jours de danse et de musique flamenca avec notamment Andrés Marín, Rafaela Carrasco, Israel Fernández & Diego del Morao, Mayte Martín et Manuel Liñán.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Tierra Bendita — Ballet Flamenco de Andalucía",
+   "venue": "Théâtre de Nîmes",
+   "category": "dance",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "time": "21:00",
+   "url": "https://theatredenimes.com/spectacle/ballet-flamenco-de-andalucia-3/",
+   "note": "Pièce de Patricia Guerrero pour 13 danseurs et cinq musiciens, dans le cadre du Festival Flamenco.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Ma bonne étoile — Étienne Prost (Aper'Opéra)",
+   "venue": "Opéra Grand Avignon",
+   "category": "classical",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "time": "17:30",
+   "url": "https://www.operagrandavignon.fr/etienne-prost",
+   "note": "Le baryton Étienne Prost et le pianiste Alan Woodbridge dans des lieder de Schubert, Cornelius, Wagner et Bach ; récital d'une heure suivi d'une rencontre.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Jazz à Porquerolles",
+   "venue": "Le Liberté, Toulon",
+   "category": "music",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "time": "12:15",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/jazz-a-porquerolles-2027/",
+   "note": "Concert de 45 minutes du festival Jazz à Porquerolles à l'heure du déjeuner (série Mardi Liberté), suivi d'un repas.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Juste la fin du monde",
+   "venue": "L'Usine – Scènes et Cinés",
+   "category": "theatre",
+   "start": "2027-01-19",
+   "end": "2027-01-20",
+   "url": "https://www.frequence-sud.fr/art-112764-juste_la_fin_du_monde_istres",
+   "note": "La pièce de Jean-Luc Lagarce mise en scène par Guillaume Barbot (Cie Coup de Poker).",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Vagabondages et Conversations",
+   "venue": "Châteauvallon, Ollioules",
+   "category": "dance",
+   "start": "2027-01-19",
+   "end": "2027-01-21",
+   "time": "19:30",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/vagabondages-et-conversations/",
+   "note": "Le chorégraphe Christian Ubl et le jardinier-écrivain Gilles Clément croisent danse et parole sur le vivant.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Dans le couloir",
+   "venue": "Théâtre d'Arles",
+   "category": "theatre",
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "time": "20:00",
+   "url": "https://www.theatre-arles.com/evenement/dans-le-couloir/",
+   "note": "Pièce de Jean-Claude Grumberg mise en scène par Charles Tordjman, avec Christine Murillo et Jean-Pierre Darroussin.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "L'Enquête — Lonely Circus",
+   "venue": "Théâtre des Halles, Avignon",
+   "category": "theatre",
+   "start": "2027-01-21",
+   "end": "2027-01-22",
+   "url": "https://biennale-cirque.com/en/evenement/lenquete/",
+   "note": "BIAC 2027 : le fildefériste Sébastien Le Guen enquête sur la vie du clown Punch (Pierre Bonvallet), théâtre d'objets sans paroles, dès 7 ans.",
+   "confidence": "medium",
+   "region": "afield"
+  },
+  {
+   "title": "Le Pas du Monde",
+   "venue": "Le Liberté, Toulon",
+   "category": "dance",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "time": "20:00",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/le-pas-du-monde/",
+   "note": "Collectif XY : portés acrobatiques et chant live avec 22 interprètes et trois chanteurs, dans le cadre de la BIAC 2027; times: 22 Jan 20:00, 23 Jan 18:00, 24 Jan 17:00.",
+   "confidence": "high",
+   "region": "afield"
+  },
+  {
+   "title": "Hip-hop Convict",
+   "venue": "Châteauvallon, Ollioules",
+   "category": "music",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": "20:00",
+   "url": "https://www.chateauvallon-liberte.fr/evenement/hip-hop-convict/",
+   "note": "Concert debout avec Fianso, Hugo TSR, Guizmo et Typhée au profit de l'association Fu-Jo, qui organise ateliers et concerts hip-hop en prison.",
+   "confidence": "high",
+   "region": "afield"
   }
  ],
  "changelog": [
-  "+53 added: Festival FOTOMATON – Bateau 1, Nicolas Daubanes (Galerie Territoires Partagés), Marseille, mon pays – Buscalex (Sole (place de Lenche)), Alexandre Imbert – « L'Amour, la paix et la poésie » (Agnès b. (cours d'Estienne d'Orves)), Alter Ego, histoires de portraits. Marseille 1850-2000 (Archives municipales de Marseille), Le Chant des Oiseaux (Théâtre National de La Criée), Quartett (Théâtre de Lenche (Théâtre Joliette)), Bientôt le jour (Le ZEF), Guerre et douceurs – Orchestre Philharmonique de Marseille (Opéra de Marseille), Imperial Heritage Ballet – Le Lac des cygnes (Le Silo), Les Justes (Théâtre du Carré Rond), Les Chérubins gospel à la bougie (Festival Sacrée Musique) (Église Saint-Vincent-de-Paul (Les Réformés)), Les Heures d'orgue de Saint-Victor – Michel Pellegrin (Abbaye Saint-Victor), and 41 more",
-  "116 expired",
-  "6 dates changed: Ecologia de Guerrilha – Alex Oliveira (Friche la Belle de Mai): 2026-11-27–2026-12-07 → 2026-11-27–2027-01-16; Un soir avec Pierre Arditi (Le Silo): 2026-12-14–2026-12-14 → 2027-04-12–2027-04-12; Le Noël Marseillais – Village des enfants (Parvis de l'Opéra et bas de La Canebière): 2026-12-05–2026-12-19 → 2026-12-12–2026-12-19; Camille Henrot — In the Veins (LUMA Arles, Parc des Ateliers): 2026-05-01–2027-01-10 → 2026-05-01–2027-04-04; Verena Paravel — Delta (LUMA Arles, Parc des Ateliers): 2026-05-01–2027-01-10 → 2026-05-01–2027-04-04; Julianknxx — In Search of… Incredible (LUMA Arles, Parc des Ateliers): 2026-05-01–2027-01-10 → 2026-05-01–2027-04-04"
+  "+69 added: Chromatic'imaginaire (Galerie Patrick Reygade), chimères résonnantxs – lxs réparatrices (sortie de résidence Méryll Ampe) (SOMA), Gorfou-Tornade (Théâtre National de La Criée), La chair est triste hélas (Friche la Belle de Mai (Théâtre du Gymnase hors les murs)), Sublime(s) (Théâtre Joliette), J'étais parti·e, pardon (dans un autre univers) (Théâtre Joliette), Les doigts d'une main ne sont pas semblables… (Badaboum Théâtre), École nationale de danse de Marseille (Opéra de Marseille), La Fille de Madame Angot (Théâtre de l'Odéon), Héritage anglais, regard contemporain (Opéra de Marseille – Foyer Ernest Reyer), Foutoir Céleste (Village de chapiteaux de la BIAC), Tout va hyper bien (Village de chapiteaux de la BIAC), and 57 more",
+  "94 expired",
+  "4 dates changed: Dominique Bosq – Le temps de voir (Bibliothèque de l'Alcazar): 2026-11-30–2027-01-02 → 2026-11-03–2027-01-02; Populaire ? Les trésors des collections du Mucem (Mucem): 2023-12-13–2026-12-31 → 2023-12-13–2030-09-01; Écrans d'Aflam : courts-métrages de la 13e édition (Vidéodrome 2): 2026-12-17–2026-12-17 → 2027-02-19–2027-02-19; L'héritage cézannien, collections contemporaines des musées d'Aix-en-Provence (Musée Granet): 2026-12-08–2026-12-08 → 2026-12-08–2027-06-18"
  ],
  "sources": [
   {
@@ -9765,5 +10567,5 @@
    "url": "https://festivalrisc.org/programme-2026/"
   }
  ],
- "collected": "2026-12-07"
+ "collected": "2026-12-14"
 }
