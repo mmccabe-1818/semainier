@@ -273,7 +273,7 @@
    "cats": [
     "music"
    ],
-   "note": "2026-11-23: Nothing 20 Dec–9 Jan; next 10 Jan 2027. | 2026-11-16: Agenda fetches after allowed_domains search; covers to 19 Dec, nothing yet for 20–27 Dec. | 2026-11-09: /agenda/ covers Molotov and Le Dodu to 20 Dec with own-page links; /events/ shows past events."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-11-23: Nothing 20 Dec–9 Jan; next 10 Jan 2027. | 2026-11-16: Agenda fetches after allowed_domains search; covers to 19 Dec, nothing yet for 20–27 Dec. | 2026-11-09: /agenda/ covers Molotov and Le Dodu to 20 Dec with own-page links; /events/ shows past events."
   },
   {
    "name": "Espace Julien / Makeda",
@@ -283,7 +283,7 @@
     "music",
     "talk"
    ],
-   "note": "2026-11-23: Nothing new in window; Acid Arab 9 Jan 2027. | 2026-11-16: Page 1 now runs to 9 Jan 2027; also lists stand-up (out of scope). Les Fatals Picards 12 Dec confirmed. | 2026-11-09: Agenda is fetchable (second page ?page=1) and covers Café Julien and co-productions; Le Makeda has its own programme on lemakeda.com (JS-rendered): use tourist-office or myprovence event pages."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-11-23: Nothing new in window; Acid Arab 9 Jan 2027. | 2026-11-16: Page 1 now runs to 9 Jan 2027; also lists stand-up (out of scope). Les Fatals Picards 12 Dec confirmed. | 2026-11-09: Agenda is fetchable (second page ?page=1) and covers Café Julien and co-productions; Le Makeda has its own programme on lemakeda.com (JS-rendered): use tourist-office or myprovence event pages."
   },
   {
    "name": "Le Silo",
@@ -853,7 +853,7 @@
    "cats": [
     "music"
    ],
-   "note": "Added 2026-11-02: Le Dodu concerts are listed in the Molotov agenda."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | Added 2026-11-02: Le Dodu concerts are listed in the Molotov agenda."
   },
   {
    "name": "Les Théâtres – Aix (GTP, Jeu de Paume)",
@@ -914,7 +914,7 @@
    "cats": [
     "music"
    ],
-   "note": "Added 2026-11-09: fetchable; event pages give doors and concert times and line-ups."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | Added 2026-11-09: fetchable; event pages give doors and concert times and line-ups."
   },
   {
    "name": "L'Affranchi (via Marseille Tourisme)",
@@ -1213,7 +1213,7 @@
    "cats": [
     "music"
    ],
-   "note": "2026-12-07: added; club nights incl. NYE with own event pages."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-12-07: added; club nights incl. NYE with own event pages."
   },
   {
    "name": "Archives municipales de Marseille – expositions (myprovence)",
@@ -1272,7 +1272,18 @@
    "cats": [
     "music"
    ],
-   "note": "2026-12-14: added; club line-ups appear only on Shotgun/RA/dice."
+   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-12-14: added; club line-ups appear only on Shotgun/RA/dice."
+  },
+  {
+   "name": "Marseille Tourisme – où fêter le Jour de l'An",
+   "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/",
+   "type": "aggregator",
+   "cats": [
+    "music",
+    "theatre",
+    "festival"
+   ],
+   "note": "2026-12-21: added; NYE round-up, updated 18 Dec 2026. Read in December only."
   }
  ]
 }
