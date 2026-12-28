@@ -71,7 +71,7 @@
    "cats": [
     "exhibition"
    ],
-   "note": "2026-11-23: Homepage refused; fracsud.org/Trafic-3-2189 fetched after a site search. No exhibition announced after 15 Nov until 30 Jan 2027. | 2026-11-09: fracsud.org returned client errors; only Trafic #3 (4–6 Dec) is listed after 15 Nov (PAC agenda, tourist office). Next exhibition 30 Jan 2027."
+   "note": "2026-12-28: homepage errors again; 30 Jan 2027 show still unidentified. | 2026-11-23: Homepage refused; fracsud.org/Trafic-3-2189 fetched after a site search. No exhibition announced after 15 Nov until 30 Jan 2027. | 2026-11-09: fracsud.org returned client errors; only Trafic #3 (4–6 Dec) is listed after 15 Nov (PAC agenda, tourist office). Next exhibition 30 Jan 2027."
   },
   {
    "name": "Marseille Expos / PAC – agenda du réseau",
@@ -88,7 +88,8 @@
    "type": "venue",
    "cats": [
     "exhibition"
-   ]
+   ],
+   "note": "2026-12-28: redirect loop."
   },
   {
    "name": "Château de Servières",
@@ -106,7 +107,7 @@
     "exhibition",
     "family"
    ],
-   "note": "2026-11-16: Only the homepage fotokino.org/en/ fetches (all dated events with links); /en/agenda/ and event pages refused. | 2026-11-09: fotokino.org/en/ is fetchable and lists all dated events with own-page links."
+   "note": "2026-12-28: not fetched (permission timed out). | 2026-11-16: Only the homepage fotokino.org/en/ fetches (all dated events with links); /en/agenda/ and event pages refused. | 2026-11-09: fotokino.org/en/ is fetchable and lists all dated events with own-page links."
   },
   {
    "name": "La Compagnie",
@@ -226,7 +227,7 @@
     "opera",
     "classical"
    ],
-   "note": "2026-12-14: ?page=0 covers 12 Dec–30 Jan; ?page=1 starts 30 Jan. | 2026-11-23: Nothing 14 Dec–10 Jan except La Périchole (27 Dec–5 Jan); Concerts du Nouvel An 10 Jan 2027. | 2026-11-16: ?page=0 to 12 Dec, ?page=1 from 13 Dec; La Périchole opens 27 Dec 14:30. | 2026-11-09: Listing is paginated from ?page=0; ?page=1 covers 12 Dec to end of January."
+   "note": "2026-12-28: read; Feb items Clairs-obscurs (6 Feb), OPM at Pharo (7 Feb). | 2026-12-14: ?page=0 covers 12 Dec–30 Jan; ?page=1 starts 30 Jan. | 2026-11-23: Nothing 14 Dec–10 Jan except La Périchole (27 Dec–5 Jan); Concerts du Nouvel An 10 Jan 2027. | 2026-11-16: ?page=0 to 12 Dec, ?page=1 from 13 Dec; La Périchole opens 27 Dec 14:30. | 2026-11-09: Listing is paginated from ?page=0; ?page=1 covers 12 Dec to end of January."
   },
   {
    "name": "GMEM",
@@ -273,7 +274,7 @@
    "cats": [
     "music"
    ],
-   "note": "2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-11-23: Nothing 20 Dec–9 Jan; next 10 Jan 2027. | 2026-11-16: Agenda fetches after allowed_domains search; covers to 19 Dec, nothing yet for 20–27 Dec. | 2026-11-09: /agenda/ covers Molotov and Le Dodu to 20 Dec with own-page links; /events/ shows past events."
+   "note": "2026-12-28: fetched OK after allowed_domains search; events /events/<slug>/ to 7 Feb. | 2026-12-21: fetch refused (URL must first be surfaced by a WebSearch). | 2026-11-23: Nothing 20 Dec–9 Jan; next 10 Jan 2027. | 2026-11-16: Agenda fetches after allowed_domains search; covers to 19 Dec, nothing yet for 20–27 Dec. | 2026-11-09: /agenda/ covers Molotov and Le Dodu to 20 Dec with own-page links; /events/ shows past events."
   },
   {
    "name": "Espace Julien / Makeda",
@@ -319,7 +320,7 @@
    "cats": [
     "cinema"
    ],
-   "note": "2026-12-14: Fetch blocked both with and without ?type=evenement; nothing after 12 Dec. | 2026-12-07: ?type=evenement URL refused; the URL without the parameter works. | 2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
+   "note": "2026-12-28: /films/<slug>/ pages fetch; January events listed. | 2026-12-14: Fetch blocked both with and without ?type=evenement; nothing after 12 Dec. | 2026-12-07: ?type=evenement URL refused; the URL without the parameter works. | 2026-11-23: Events published to 12 Dec only. | 2026-11-16: Own site found: cinemalegyptis.org/seances-et-evenements/?type=evenement lists special screenings with dates, times and guests (~3 weeks, 'Voir les événements suivants' continues); film pages /films/<slug>/. | 2026-11-09: No special screenings found via the Friche (cinema-video filter empty); not reached on its own site."
   },
   {
    "name": "Alhambra Cinémarseille",
@@ -458,7 +459,7 @@
     "dance"
    ],
    "region": "afield",
-   "note": "2026-11-16: /spectacles/ refused; /en/calendar/ fetches after allowed_domains search and includes public rehearsals and workshops."
+   "note": "2026-12-28: calendar refused. | 2026-11-16: /spectacles/ refused; /en/calendar/ fetches after allowed_domains search and includes public rehearsals and workshops."
   },
   {
    "name": "Collection Lambert",
@@ -1193,7 +1194,7 @@
     "dance"
    ],
    "region": "afield",
-   "note": "Added 2026-11-23: fetches cleanly; dates and cancellations for the Arena (no times)."
+   "note": "2026-12-28: refused. | Added 2026-11-23: fetches cleanly; dates and cancellations for the Arena (no times)."
   },
   {
    "name": "Noël à Aix (Aix tourism)",
@@ -1284,6 +1285,17 @@
     "festival"
    ],
    "note": "2026-12-21: added; NYE round-up, updated 18 Dec 2026. Read in December only."
+  },
+  {
+   "name": "Festival Parallèle – calendrier 2027",
+   "url": "https://plateformeparallele.com/en/festival/2027/calendrier",
+   "type": "venue",
+   "cats": [
+    "theatre",
+    "dance",
+    "festival"
+   ],
+   "note": "Added 2026-12-28: one page per show with dates, venues, times."
   }
  ]
 }

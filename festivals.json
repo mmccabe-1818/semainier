@@ -26,7 +26,7 @@
    ],
    "url": "https://ampmetropole.lectureparnature.fr/",
    "region": "marseille",
-   "note": "2026-12-21: no 2027 dates found. | Métropole public-reading festival across ~70 libraries; 20 Jan–14 Feb 2026"
+   "note": "2026-12-28: 2027 edition #10 Photofolies, 26 Jan–20 Feb. | 2026-12-21: no 2027 dates found. | Métropole public-reading festival across ~70 libraries; 20 Jan–14 Feb 2026"
   },
   {
    "name": "Nuits de la Lecture",
@@ -52,7 +52,7 @@
    ],
    "url": "https://www.plateformeparallele.com",
    "region": "marseille",
-   "note": "2026-12-21: search returned only past editions; 26 Jan–6 Feb 2027 not re-checked. | Emerging international performance festival, Marseille and Aix; Parallèle 16 ran 28 Jan–7 Feb 2026"
+   "note": "2026-12-28: 2027 edition 26 Jan–6 Feb confirmed; calendar at plateformeparallele.com/en/festival/2027/calendrier. | 2026-12-21: search returned only past editions; 26 Jan–6 Feb 2027 not re-checked. | Emerging international performance festival, Marseille and Aix; Parallèle 16 ran 28 Jan–7 Feb 2026"
   },
   {
    "name": "Les Élancées (Istres)",
@@ -66,7 +66,7 @@
    ],
    "url": "https://www.scenesetcines.fr",
    "region": "afield",
-   "note": "2026-12-21: no 2027 dates found. | Circus and movement arts; 3–15 Feb 2026"
+   "note": "2026-12-28: 29th edition 2–21 Feb 2027 (programme PDF on scenesetcines.fr). | 2026-12-21: no 2027 dates found. | Circus and movement arts; 3–15 Feb 2026"
   },
   {
    "name": "Les Hivernales d'Avignon",
@@ -78,7 +78,7 @@
    ],
    "url": "https://www.hivernales-avignon.com",
    "region": "afield",
-   "note": "CDCN contemporary dance festival; 7–27 Feb 2027"
+   "note": "2026-12-28: 49th edition 7–27 Feb 2027 confirmed. | CDCN contemporary dance festival; 7–27 Feb 2027"
   },
   {
    "name": "Arles se livre",
@@ -1120,6 +1120,14 @@
    ],
    "url": "https://www.frequence-sud.fr/art-31284-24eme_edition_des_chants_de_noe",
    "region": "marseille"
+  },
+  {
+   "name": "Zefestival (Vidéodrome 2)",
+   "from": "01-15",
+   "to": "02-05",
+   "url": "https://www.videodrome2.fr/",
+   "region": "marseille",
+   "note": "Added 2026-12-28: 19th edition 22–31 Jan 2027, Vidéodrome 2 and other venues."
   }
  ]
 }
